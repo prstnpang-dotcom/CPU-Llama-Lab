@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "pilot_allowed": true,
+  "formal_allowed": false,
+  "stage": "mechanism-pilot",
+  "schedule_hash": "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+  "expected_rows": 8,
+  "allowed_tiles": [
+    32
+  ],
+  "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+  "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+  "runner_hash": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+  "client_hash": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+  "kernel_id": "decode-fallback-v2",
+  "mode": "fp32-storage-fp64-linear-v1",
+  "scope": "Only first two frozen development articles, 8 measured requests; same-instance two warmups per shape/path; serial execution; formal not authorized",
+  "evidence": [
+    "docs/reviews/2026-12-04/kernel-v2-asan.json",
+    "evidence/verification/natural-fourpath-kernel-v2/report.json",
+    "docs/reviews/2026-12-04/tile-schedule-review.json",
+    "docs/reviews/2026-12-04/tile-selection-result-review.json"
+  ],
+  "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+  "selection_review_sha256": "29bc1113eeb3ea69bedf5fa27cca6fc307ab207baa7a7cc2f1136eb86b97c8f9",
+  "position_counts": {
+    "A": {
+      "0": 2,
+      "1": 2
+    },
+    "B00": {
+      "1": 2,
+      "0": 2
+    }
+  },
+  "metadata_correction_sha256": "9762bd40037cb2162b98eb8e2010d7837465504f8111f45406cb3035ed887310"
+}

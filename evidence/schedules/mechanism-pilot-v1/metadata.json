@@ -1,0 +1,11 @@
+{
+  "stage": "mechanism-pilot",
+  "phase": "pilot",
+  "rows": 8,
+  "seed": 20261203,
+  "manifest_sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+  "schedule_sha256": "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+  "formal_execution_enabled": false,
+  "pre_registered_rules": "docs/development-selection-v1.2.md",
+  "warmups": "same persistent model; two per shape/path/tile before measured blocks, using development inputs"
+}

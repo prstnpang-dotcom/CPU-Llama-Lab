@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "exe_sha256": "a4185f50b725e0845ad72cf077eb5a30eb8c09692d76a0948769a33f877a869f",
+  "source_sha256": {
+    "src\\cli.cpp": "97601559cc644eaffc8a18653bf587a5838837e79d3462aa61fdd930886fa592",
+    "src\\tensor.cpp": "abd17631fab81b08e99c01a78ebb5bd204f71a1d9dc05c1ce138068d0441ae77",
+    "include\\cpulab\\tensor.hpp": "72577657bea01d4d5f7f7c6aca969db86f424d3a313d566b24140804f4204c7c",
+    "tests\\test_tensor.cpp": "e82e386ebe4744b156ac57894c72db55518abdedac6a4e390c2934f92c9bd353",
+    "scripts\\build.ps1": "c7ddb2740b70c24dc7ad11a87eaa9ae3831366fdda1f10ce95e256ad474d574d",
+    "scripts\\doctor.py": "0dc9023b7fc94d05c9b5634c4f4b05e1f1b98a380d823f013521a98f2882ef0f",
+    "scripts\\verify.py": "dae389f3fef5446f2bfc2ee1f7c10e38d23bd589ad5a2aca535d0311a43e3bc8"
+  },
+  "records": [
+    {
+      "input": "2 3 2 1 2 3 4 5 6 7 8 9 10 11 12",
+      "expected": [
+        58,
+        64,
+        139,
+        154
+      ],
+      "exit": 0,
+      "stdout": "[58,64,139,154]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 -3 -5",
+      "expected": [
+        15
+      ],
+      "exit": 0,
+      "stdout": "[15]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "2 7 3 -3 -1 -1 -1 -4 3 0 -3 -4 5 3 1 2 5 -3 1 -1 -3 3 -1 3 2 3 -3 5 1 -5 1 3 2 -5 2 -5 4 2",
+      "expected": [
+        38,
+        -32,
+        -6,
+        1,
+        21,
+        42
+      ],
+      "exit": 0,
+      "stdout": "[38,-32,-6,1,21,42]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "3 2 4 -3 -1 -1 4 -1 -1 0 -1 1 -4 -4 1 -3 -4",
+      "expected": [
+        4,
+        2,
+        0,
+        16,
+        -16,
+        5,
+        -13,
+        -12,
+        4,
+        0,
+        2,
+        8
+      ],
+      "exit": 0,
+      "stdout": "[4,2,0,16,-16,5,-13,-12,4,0,2,8]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "5 11 7 -1 -4 4 0 -3 -1 -1 4 2 4 -5 -4 4 -5 2 1 -4 -4 5 -5 -2 4 1 2 -3 -2 1 1 4 4 -3 2 -1 3 -2 -4 -3 -5 3 -3 -3 5 0 -2 -1 -2 -2 4 -4 -3 -5 4 -3 0 -2 0 -1 4 3 1 3 1 2 0 -3 0 0 -2 4 4 -5 -4 4 3 2 -5 -3 -4 0 -4 2 5 -5 -3 4 -5 3 -1 2 1 0 -1 3 -5 -3 3 5 -5 -3 -3 0 -4 2 4 4 4 4 -2 3 -1 4 3 5 -5 -3 -5 -4 2 1 3 -1 -4 4 -1 3 -3 3 0 1 -1 -4 0",
+      "expected": [
+        63,
+        -4,
+        9,
+        -26,
+        44,
+        6,
+        -17,
+        -10,
+        42,
+        34,
+        0,
+        40,
+        -37,
+        -4,
+        -13,
+        17,
+        25,
+        -11,
+        4,
+        6,
+        72,
+        28,
+        22,
+        40,
+        -36,
+        -39,
+        -26,
+        26,
+        26,
+        -8,
+        67,
+        -25,
+        63,
+        6,
+        -48
+      ],
+      "exit": 0,
+      "stdout": "[63,-4,9,-26,44,6,-17,-10,42,34,0,40,-37,-4,-13,17,25,-11,4,6,72,28,22,40,-36,-39,-26,26,26,-8,67,-25,63,6,-48]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "0 1 1",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    },
+    {
+      "input": "-1 2 3",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    },
+    {
+      "input": "4097 1 1",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 2",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid values\n",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 2 3 garbage",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "trailing data\n",
+      "passed": true
+    },
+    {
+      "input": "18446744073709551615 2 2",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    }
+  ],
+  "scope": "integer-valued FP32 matmul; no real model"
+}

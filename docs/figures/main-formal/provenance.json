@@ -1,0 +1,15 @@
+{
+  "source_report_sha256": "fefb8bb4c0ce3a4865f2829bf1d0ab7665cd8945f3683ce2efe6aaab1f19c89e",
+  "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+  "script_sha256": "f1a61c1cfb2eefc08ff79ad9c10f9b7ef7439fdf1015fb99c76277a8ce5296d0",
+  "python_executable": "D:\\tools\\python\\python.exe",
+  "python_version": "3.12.0",
+  "matplotlib_version": "3.11.2",
+  "outputs": {
+    "interaction.png": "bac625cdb16e2e7af6792ff32a3577253a1b1b47088a30dd72a2b4bab85ec4b5",
+    "plotted-values.csv": "9acaa8f031dede9b54542329cf6c3174dbae7d2f6cfe7b95f9a247459100e7b1",
+    "primary-sessions.png": "c374fbab9dcdd620c17bef9c6f3d08b27286631e7b89781fcb67de483af17679",
+    "workload-speedups.png": "445bab8951f0cf3ab26e63ecdf92aab9a245412e11d827e1bc559fe9c695714c"
+  },
+  "caption_scope": "Article bootstrap95% intervals conditional on observed sessions/device; secondary intervals exploratory and not simultaneous;1.05 is a practical reference, not an achieved target."
+}

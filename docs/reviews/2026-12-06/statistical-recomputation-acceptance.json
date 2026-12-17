@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-12-05T20:59:42.916786+00:00",
+  "evidence": "evidence\\verification\\formal-analysis-recompute\\comparison.json",
+  "evidence_sha256": "e488db2d00e7a348a3e91d47b8ca475f245917dce381f9bfe4c57bfbb550b8a2",
+  "scope": "Independent recomputation of all main and E2 paired geometric ratios, article means, per-session/leave-one-session-out and interactions, with identical seeded bootstrap indices. No project summarizer imports.",
+  "values_compared": 214,
+  "relative_tolerance": 1e-12,
+  "max_relative_error_main": 6.342765696333898e-13,
+  "max_relative_error_mechanism": 5.461065901764015e-16,
+  "primary_interpretation": "B11/B00 L128 O128 = 0.9942916653, CI [0.9875875436,1.0008510795]; no demonstrated primary speedup. CI conditional on one device and recorded sessions.",
+  "secondary_seed_caveat": "Exploratory L128 O32 interaction upper CI endpoint changes from +0.0000997407 to -0.0001416501 with sensitivity seed20261206. This near-zero crossing is Monte Carlo-sensitive; no seed selection or replacement of registered interval.",
+  "mechanism_interpretation": "A/B00 compares different end-to-end computation paths, not an isolated causal KV effect.",
+  "memory_acceptance": "docs/reviews/2026-12-06/memory-result-acceptance.json"
+}

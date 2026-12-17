@@ -1,0 +1,7 @@
+{
+  "exit": 0,
+  "stdout": "PASS W=0 K=0 tile=16\nPASS W=0 K=1 tile=16\nPASS W=1 K=0 tile=16\nPASS W=1 K=1 tile=16\nPASS W=0 K=0 tile=32\nPASS W=0 K=1 tile=32\nPASS W=1 K=0 tile=32\nPASS W=1 K=1 tile=32\nPASS W=0 K=0 tile=64\nPASS W=0 K=1 tile=64\nPASS W=1 K=0 tile=64\nPASS W=1 K=1 tile=64\n",
+  "stderr": "",
+  "exe_sha256": "09915b5f09d2cc8302ed328ffe7e12e9cac5685fabeaceb6f8496940197508e5",
+  "unchanged": true
+}

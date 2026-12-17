@@ -1,0 +1,13 @@
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  1>Checking Build System
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  tensor.cpp
+  ops.cpp
+  model.cpp
+  sampler.cpp
+  正在生成代码...
+  cpulab.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\session\Release\cpulab.lib
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_session.cpp
+  test_session.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\session\Release\test_session.exe

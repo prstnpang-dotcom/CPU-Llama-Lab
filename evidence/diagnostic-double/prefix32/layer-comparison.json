@@ -1,0 +1,446 @@
+{
+  "status": "PASS",
+  "scope": "exploratory synthetic fixed-prefix trace; not formal tolerance freeze",
+  "atol": 0.001,
+  "rtol": 0.0001,
+  "positions": 32,
+  "exe_sha256": "a32e313bba867fd90849fdacd781912e71db656b8d0667844c119990f166540b",
+  "reference_hidden_sha256": "534387cff7e0f9d75f01df27efac9b889032898e55b6c11cf13e3b4f28cddfe1",
+  "source_sha256": {
+    "src\\cli.cpp": "44f50a9649d1f1bd4e567a254e956159df3f2a9c3b17f2ae13f421ce3a4a2e74",
+    "src\\infer.cpp": "54a91ace9dc74d3b409a008882a7f38707aefab909904ed3a6fbdedec7865561",
+    "src\\model.cpp": "57fa9eb6c95571d400f3fd037beb24c390bd34ba9ae7faa78c552ff71210b8ed",
+    "src\\ops.cpp": "6641c7cbd2d6b609d647f4f5959512fbfdd775a02abf4cae8a39dd2e4b152341",
+    "src\\ops_probe.cpp": "0c3abac240a59baead2b1e2602847b37bc03dd5daaa8cd1ed6c595255da0d140",
+    "src\\sampler.cpp": "8910e4085c4dcfb6cc495299c2bd860f3da073a906f9f8fadfd3d510c3b257b0",
+    "src\\server.cpp": "c9dc45a95a51e8cf9a12d468411c2ce5b92d7e3f893e3eba1f9004baa016b8da",
+    "src\\tensor.cpp": "abd17631fab81b08e99c01a78ebb5bd204f71a1d9dc05c1ce138068d0441ae77",
+    "src\\trace.cpp": "ecee64437b52435676058951f29b5a4c2484dec239bd550535a41180dde4eb77",
+    "include\\cpulab\\model.hpp": "5d62b9f5462cfa6b3bfee8051fb03527f25428f13bbbfb3f467c75861f05fe05",
+    "include\\cpulab\\ops.hpp": "c9082ed96fe1b13c12420a3313937c8b18943bbdd381401de588d1a0869cef72",
+    "include\\cpulab\\sampler.hpp": "e9c2db0a7051403961fd88cc8eba475fa6c412a1bef06cb029e408549993c90a",
+    "include\\cpulab\\tensor.hpp": "95826663e5add8ec1e5596ea98cee5b15e163142914027b9890681269a25fd85"
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "boundary": "embedding",
+      "finite": true,
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "max_error_index": [
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "layer": 1,
+      "boundary": "after_block_0",
+      "finite": true,
+      "max_abs": 5.340576171875e-05,
+      "relative_l2": 8.727719639064042e-07,
+      "max_error_index": [
+        31,
+        308
+      ],
+      "passed": true
+    },
+    {
+      "layer": 2,
+      "boundary": "after_block_1",
+      "finite": true,
+      "max_abs": 0.0003662109375,
+      "relative_l2": 1.1046732722555342e-06,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 3,
+      "boundary": "after_block_2",
+      "finite": true,
+      "max_abs": 0.000640869140625,
+      "relative_l2": 9.290990714156799e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 4,
+      "boundary": "after_block_3",
+      "finite": true,
+      "max_abs": 0.000640869140625,
+      "relative_l2": 9.340641513881822e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 5,
+      "boundary": "after_block_4",
+      "finite": true,
+      "max_abs": 0.000640869140625,
+      "relative_l2": 9.52868987972308e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 6,
+      "boundary": "after_block_5",
+      "finite": true,
+      "max_abs": 0.0006256103515625,
+      "relative_l2": 9.483410328035563e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 7,
+      "boundary": "after_block_6",
+      "finite": true,
+      "max_abs": 0.0006103515625,
+      "relative_l2": 9.367569942819326e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 8,
+      "boundary": "after_block_7",
+      "finite": true,
+      "max_abs": 0.0006103515625,
+      "relative_l2": 9.203977818826128e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 9,
+      "boundary": "after_block_8",
+      "finite": true,
+      "max_abs": 0.000457763671875,
+      "relative_l2": 8.384832747309755e-07,
+      "max_error_index": [
+        9,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 10,
+      "boundary": "after_block_9",
+      "finite": true,
+      "max_abs": 0.0003662109375,
+      "relative_l2": 9.925807465700183e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 11,
+      "boundary": "after_block_10",
+      "finite": true,
+      "max_abs": 0.00011444091796875,
+      "relative_l2": 9.543893141991983e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 12,
+      "boundary": "after_block_11",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.299796045122003e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 13,
+      "boundary": "after_block_12",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.303509965660505e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 14,
+      "boundary": "after_block_13",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.307642911196949e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 15,
+      "boundary": "after_block_14",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.312257908839484e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 16,
+      "boundary": "after_block_15",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.317873442549944e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 17,
+      "boundary": "after_block_16",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.323201206107492e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 18,
+      "boundary": "after_block_17",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.329637816851232e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 19,
+      "boundary": "after_block_18",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.332889675531203e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 20,
+      "boundary": "after_block_19",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.337896520173987e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 21,
+      "boundary": "after_block_20",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.344137736708399e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 22,
+      "boundary": "after_block_21",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.346666561478512e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 23,
+      "boundary": "after_block_22",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.359001155391987e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 24,
+      "boundary": "after_block_23",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.371258430771349e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 25,
+      "boundary": "after_block_24",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.383505311802065e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 26,
+      "boundary": "after_block_25",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.391669681598761e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 27,
+      "boundary": "after_block_26",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.411336927095477e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 28,
+      "boundary": "after_block_27",
+      "finite": true,
+      "max_abs": 0.017578125,
+      "relative_l2": 7.490177319037807e-07,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 29,
+      "boundary": "after_block_28",
+      "finite": true,
+      "max_abs": 0.015625,
+      "relative_l2": 1.7290332886296292e-06,
+      "max_error_index": [
+        0,
+        507
+      ],
+      "passed": true
+    },
+    {
+      "layer": 30,
+      "boundary": "final_norm",
+      "finite": true,
+      "max_abs": 6.961822509765625e-05,
+      "relative_l2": 1.5029819224353058e-06,
+      "max_error_index": [
+        16,
+        17
+      ],
+      "passed": true
+    }
+  ],
+  "first_failed_layer": null,
+  "logits": {
+    "max_abs": 8.392333984375e-05,
+    "relative_l2": 1.3444697864453209e-06,
+    "top1_matches": 32,
+    "finite": true,
+    "passed": true,
+    "atol": 0.0001,
+    "rtol": 0.001
+  },
+  "command": [
+    "D:\\AI-Projects\\CPU-Llama-Lab\\build\\diagnostic-double\\Release\\trace.exe",
+    "models/smollm2-fp32",
+    "evidence\\diagnostic-double\\prefix32\\trace-logits.bin",
+    "evidence\\diagnostic-double\\prefix32\\trace-hidden.bin",
+    "504",
+    "3575",
+    "282",
+    "4649",
+    "314",
+    "7042",
+    "30",
+    "7042",
+    "314",
+    "260",
+    "257",
+    "253",
+    "198",
+    "100",
+    "42",
+    "2",
+    "504",
+    "3575",
+    "282",
+    "4649",
+    "314",
+    "7042",
+    "30",
+    "7042",
+    "314",
+    "260",
+    "257",
+    "253",
+    "198",
+    "100",
+    "42",
+    "2"
+  ]
+}

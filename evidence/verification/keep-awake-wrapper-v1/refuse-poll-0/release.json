@@ -1,0 +1,5 @@
+{
+    "status":  "REFUSED_NOT_ACQUIRED",
+    "reason":  "PollSeconds must be within 1..60",
+    "utc":  "2026-12-05T12:12:37.8844367Z"
+}

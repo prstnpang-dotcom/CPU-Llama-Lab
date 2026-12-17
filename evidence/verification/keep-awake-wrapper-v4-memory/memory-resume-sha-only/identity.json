@@ -1,0 +1,18 @@
+{
+    "pid":  1588,
+    "process_creation_utc":  "2026-12-05T20:48:07.7317173Z",
+    "mode":  "selftest",
+    "script":  "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+    "script_sha256":  "bb750e766b601f6dcb96812883b68a87c512d8915ba4d687c0d097f3ee02eab4",
+    "bound_parameters":  {
+                             "LogDir":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v4-memory\\memory-resume-sha-only",
+                             "Mode":  "selftest",
+                             "MaxSeconds":  10,
+                             "LauncherMode":  "memory",
+                             "ExpectedResumePermitSha256":  "0000000000000000000000000000000000000000000000000000000000000000"
+                         },
+    "requested_flags":  "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+    "display_required":  false,
+    "power_settings_changed":  false,
+    "limitation":  "Cannot block explicit user or application sleep requests."
+}

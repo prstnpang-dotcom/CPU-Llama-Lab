@@ -1,0 +1,32 @@
+[
+  {
+    "case": "duplicate",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 4, in <module>\n    from safetensors import safe_open\nModuleNotFoundError: No module named 'safetensors'\n"
+  },
+  {
+    "case": "overlap",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 4, in <module>\n    from safetensors import safe_open\nModuleNotFoundError: No module named 'safetensors'\n"
+  },
+  {
+    "case": "wrong-schema",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 4, in <module>\n    from safetensors import safe_open\nModuleNotFoundError: No module named 'safetensors'\n"
+  },
+  {
+    "case": "changed-config",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 4, in <module>\n    from safetensors import safe_open\nModuleNotFoundError: No module named 'safetensors'\n"
+  },
+  {
+    "case": "changed-revision",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 4, in <module>\n    from safetensors import safe_open\nModuleNotFoundError: No module named 'safetensors'\n"
+  }
+]

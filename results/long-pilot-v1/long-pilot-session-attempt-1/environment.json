@@ -1,0 +1,22 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "python_exe": "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+  "git": "D:\\tools\\Git\\Git\\cmd\\git.EXE",
+  "visual_studio": "D:\\tool\\VS2022-BuildTools",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "leak_sanitizer": "NOT_RUN",
+  "git_version": "git version 2.54.0.windows.1",
+  "cmake_version": "cmake version 3.31.6-msvc6\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+  "compiler_version": "\u9422\u3126\u7876: cl [ \u95ab\u5910\u300d... ] \u93c2\u56e6\u6b22\u935a\ufffd... [ /link \u95be\u70ac\u5e34\u95ab\u5910\u300d... ]\n\u9422\u3124\u7c2c x64 \u9428\ufffd Microsoft (R) C/C++ \u6d7c\u6a3a\u5bf2\u7f02\u682c\u7627\u9363\ufffd 19.44.35230 \u9417\ufffd\n\u9417\u581f\u6f48\u93b5\ufffd\u93c8\ufffd(C) Microsoft Corporation\u9286\u5099\u7e5a\u9423\u6b10\u588d\u93c8\u590b\u6f48\u9352\u253f\ufffd\ufffd",
+  "hardware": "{\n    \"TotalPhysicalMemory\":  16844877824,\n    \"Model\":  \"82WM\"\n}",
+  "captured_utc": "2026-12-03T20:15:22.913268+00:00",
+  "cpu_state": "{\n    \"Name\":  \"AMD Ryzen 9 7945HX with Radeon Graphics        \",\n    \"NumberOfCores\":  16,\n    \"NumberOfLogicalProcessors\":  32,\n    \"CurrentClockSpeed\":  2501,\n    \"MaxClockSpeed\":  2501,\n    \"LoadPercentage\":  50\n}",
+  "power_scheme": "\u9422\u57ab\u7c2e\u93c2\u89c4\ufffd\ufffd GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (\u9a9e\u5ba0\u3000)",
+  "temperature": "NOT_AVAILABLE: no calibrated CPU temperature sensor queried",
+  "disk": {
+    "total": 807072165888,
+    "used": 568445202432,
+    "free": 238626963456
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "command": [
+      "powershell.exe",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.agents\\skills\\verify-cpu-llama\\scripts\\runner-doctor.ps1"
+    ],
+    "started_utc": "2026-12-04T13:41:16.978877+00:00",
+    "ended_utc": "2026-12-04T13:41:17.789952+00:00",
+    "exit_code": 0,
+    "stdout": "{\n    \"observed_at_utc\":  \"2026-12-04T13:41:17.7485931Z\",\n    \"repository\":  \"D:\\\\AI-Projects\\\\CPU-Llama-Lab\",\n    \"excluded_own_chain\":  [\n                               \"41656:powershell.exe\",\n                               \"75024:python.exe\",\n                               \"16152:python.exe\",\n                               \"31784:bash.exe\",\n                               \"33648:bash.exe\",\n                               \"36012:bash.exe\",\n                               \"55764:claude.exe\",\n                               \"34368:pwsh.exe\",\n                               \"45164:codex.exe\",\n                               \"20272:ChatGPT.exe\",\n                               \"79324:ChatGPT.exe\",\n                               \"11708:sihost.exe\",\n                               \"3416:svchost.exe\",\n                               \"1876:services.exe\",\n                               \"1744:wininit.exe\"\n                           ],\n    \"execution_type_processes_outside_own_chain\":  [\n\n                                                   ],\n    \"text_match_only_processes_outside_own_chain\":  [\n\n                                                    ],\n    \"lock\":  null,\n    \"file_sha256\":  {\n                        \"build/kernel-v2/Release/benchmark_server.exe\":  \"0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7\",\n                        \"build/kernel-v2/build-manifest.json\":  \"099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c\",\n                        \"scripts/run_experiments.py\":  \"6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f\",\n                        \"scripts/run_policy.py\":  \"f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8\",\n                        \"scripts/persistent_benchmark.py\":  \"eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880\",\n                        \"scripts/session_validation.py\":  \"7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56\",\n                        \"scripts/formal_gate.py\":  \"eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8\",\n                        \"scripts/freeze_study.py\":  \"82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d\",\n                        \"scripts/analyze_formal.py\":  \"455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55\",\n                        \"scripts/measure_memory.py\":  \"43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07\",\n                        \"docs/operational-amendment-v1.3.md\":  \"10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0\"\n                    },\n    \"execution_slot_idle\":  true,\n    \"authorization\":  \"NOT_CHECKED\",\n    \"note\":  \"execution_slot_idle only means no competing execution-type process and no run lock. It is never experiment permission: a run additionally needs a Codex-issued acceptance/freeze authorization binding the exact current hashes.\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "started_utc": "2026-12-04T13:41:17.789952+00:00",
+    "ended_utc": "2026-12-04T13:41:17.810498+00:00",
+    "exit_code": 0,
+    "stdout": "989a21c0a6730ba92efbf709486f2cf3e2219fbd\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "status",
+      "--porcelain"
+    ],
+    "started_utc": "2026-12-04T13:41:17.810498+00:00",
+    "ended_utc": "2026-12-04T13:41:17.843017+00:00",
+    "exit_code": 0,
+    "stdout": " M .agents/skills/verify-cpu-llama/SKILL.md\n M .agents/skills/verify-cpu-llama/features/README.md\n M docs/WORK_LOG.md\n M docs/numerics.md\n M docs/pilot-runner.md\n M docs/related-work.md\n M docs/report-evidence-map.md\n M docs/research-support.md\n M scripts/analyze_formal.py\n M scripts/formal_gate.py\n M scripts/freeze_study.py\n M scripts/measure_memory.py\n M scripts/run_experiments.py\n M scripts/session_validation.py\n M tests/test_formal_analysis.py\n M tests/test_formal_gate.py\n?? .agents/skills/verify-cpu-llama/features/measurement-path-invariance.md\n?? .agents/skills/verify-cpu-llama/features/runner-lock.md\n?? .agents/skills/verify-cpu-llama/features/runner-orphan-recovery.md\n?? .agents/skills/verify-cpu-llama/features/runner-timeout-policy.md\n?? .agents/skills/verify-cpu-llama/features/session-cooldown-validation.md\n?? .agents/skills/verify-cpu-llama/scripts/\n?? THIRD_PARTY_NOTICES.md\n?? docs/architecture.md\n?? docs/claims.csv\n?? docs/coordination/\n?? docs/cv-project-descriptions.md\n?? docs/formal-runbook.md\n?? docs/operational-amendment-v1.3.md\n?? docs/report-en.md\n?? docs/reproduce.md\n?? docs/reviews/2026-12-04/long-pilot-acceptance-v2.json\n?? docs/reviews/2026-12-04/long-pilot-acceptance.json\n?? docs/reviews/2026-12-04/long-pilot-attempt-2-result-review.json\n?? docs/reviews/2026-12-04/long-pilot-budget-review.json\n?? docs/reviews/2026-12-04/long-pilot-resume-permit-attempt-2.json\n?? docs/reviews/2026-12-04/mechanism-pilot-acceptance-v2.json\n?? docs/reviews/2026-12-04/mechanism-pilot-acceptance.json\n?? docs/reviews/2026-12-04/operational-v1.3-partial-review.json\n?? docs/reviews/2026-12-04/tile-selection-acceptance.json\n?? docs/reviews/2026-12-04/tile-selection-result-review.json\n?? evidence/budget-runs/\n?? evidence/claude/\n?? evidence/harness-snapshots/\n?? evidence/launches/\n?? evidence/recovery/\n?? evidence/schedules/long-pilot-v1/\n?? evidence/schedules/mechanism-pilot-v1/\n?? evidence/verification/allocation-kernel-v2/\n?? evidence/verification/build/kernel-v2-final.txt\n?? evidence/verification/long-pilot-preflight-rejection.json\n?? evidence/verification/operational-v1.3-codex-partial-review/\n?? evidence/verification/runner-hardening-v1.3/\n?? evidence/verification/tile-selection-research/\n?? presentation/\n?? results/derived/long-pilot-v1/\n?? results/derived/tile-selection-v1/\n?? results/long-pilot-v1/\n?? results/mechanism-pilot-v1/\n?? results/tile-selection-v1/\n?? scripts/run_policy.py\n?? tests/test_measurement_path_invariance.py\n?? tests/test_runner_policy.py\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_analysis.py"
+    ],
+    "started_utc": "2026-12-04T13:41:17.848012+00:00",
+    "ended_utc": "2026-12-04T13:41:18.134110+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.111s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_budget.py"
+    ],
+    "started_utc": "2026-12-04T13:41:18.135111+00:00",
+    "ended_utc": "2026-12-04T13:41:18.320431+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.013s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_chat_utils.py"
+    ],
+    "started_utc": "2026-12-04T13:41:18.320431+00:00",
+    "ended_utc": "2026-12-04T13:41:18.404681+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_development_analysis.py"
+    ],
+    "started_utc": "2026-12-04T13:41:18.404681+00:00",
+    "ended_utc": "2026-12-04T13:41:18.580113+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_formal_analysis.py"
+    ],
+    "started_utc": "2026-12-04T13:41:18.580113+00:00",
+    "ended_utc": "2026-12-04T13:41:18.894637+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.137s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_formal_gate.py"
+    ],
+    "started_utc": "2026-12-04T13:41:18.894637+00:00",
+    "ended_utc": "2026-12-04T13:41:19.649250+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.653s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_margins.py"
+    ],
+    "started_utc": "2026-12-04T13:41:19.649250+00:00",
+    "ended_utc": "2026-12-04T13:41:19.828226+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_measurement_path_invariance.py"
+    ],
+    "started_utc": "2026-12-04T13:41:19.828226+00:00",
+    "ended_utc": "2026-12-04T13:41:20.008292+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.072s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_mechanism_analysis.py"
+    ],
+    "started_utc": "2026-12-04T13:41:20.008292+00:00",
+    "ended_utc": "2026-12-04T13:41:20.208776+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.025s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_runner_policy.py"
+    ],
+    "started_utc": "2026-12-04T13:41:20.208776+00:00",
+    "ended_utc": "2026-12-04T13:41:20.769634+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "...........................\n----------------------------------------------------------------------\nRan 27 tests in 0.434s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "tests\\test_session_validation.py"
+    ],
+    "started_utc": "2026-12-04T13:41:20.769634+00:00",
+    "ended_utc": "2026-12-04T13:41:20.900644+00:00",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.027s\n\nOK\n"
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "scripts/run_experiments.py",
+      "--out",
+      "journey-cli-probe",
+      "--acceptance",
+      "journey-cli-probe.json",
+      "--timeout",
+      "5"
+    ],
+    "started_utc": "2026-12-04T13:41:20.900644+00:00",
+    "ended_utc": "2026-12-04T13:41:21.065958+00:00",
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "usage: run_experiments.py [-h]\n                          [--stage {tile-selection,long-pilot,mechanism-pilot,formal}]\n                          [--phase {pilot,formal}] [--schedule SCHEDULE] --out\n                          OUT [--manifest MANIFEST]\n                          [--private-dir PRIVATE_DIR]\n                          [--build-manifest BUILD_MANIFEST]\n                          [--weights WEIGHTS] [--protocol PROTOCOL]\n                          --acceptance ACCEPTANCE [--freeze FREEZE]\n                          [--tile {16,32,64}] [--resume]\n                          [--resume-permit RESUME_PERMIT]\n                          [--orphan-record ORPHAN_RECORD]\nrun_experiments.py: error: unrecognized arguments: --timeout 5\n"
+  },
+  {
+    "command": [
+      "powershell.exe",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.agents\\skills\\verify-cpu-llama\\scripts\\runner-doctor.ps1"
+    ],
+    "started_utc": "2026-12-04T13:41:21.118596+00:00",
+    "ended_utc": "2026-12-04T13:41:21.917554+00:00",
+    "exit_code": 0,
+    "stdout": "{\n    \"observed_at_utc\":  \"2026-12-04T13:41:21.8739914Z\",\n    \"repository\":  \"D:\\\\AI-Projects\\\\CPU-Llama-Lab\",\n    \"excluded_own_chain\":  [\n                               \"75808:powershell.exe\",\n                               \"75024:python.exe\",\n                               \"16152:python.exe\",\n                               \"31784:bash.exe\",\n                               \"33648:bash.exe\",\n                               \"36012:bash.exe\",\n                               \"55764:claude.exe\",\n                               \"34368:pwsh.exe\",\n                               \"45164:codex.exe\",\n                               \"20272:ChatGPT.exe\",\n                               \"79324:ChatGPT.exe\",\n                               \"11708:sihost.exe\",\n                               \"3416:svchost.exe\",\n                               \"1876:services.exe\",\n                               \"1744:wininit.exe\"\n                           ],\n    \"execution_type_processes_outside_own_chain\":  [\n\n                                                   ],\n    \"text_match_only_processes_outside_own_chain\":  [\n\n                                                    ],\n    \"lock\":  null,\n    \"file_sha256\":  {\n                        \"build/kernel-v2/Release/benchmark_server.exe\":  \"0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7\",\n                        \"build/kernel-v2/build-manifest.json\":  \"099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c\",\n                        \"scripts/run_experiments.py\":  \"6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f\",\n                        \"scripts/run_policy.py\":  \"f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8\",\n                        \"scripts/persistent_benchmark.py\":  \"eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880\",\n                        \"scripts/session_validation.py\":  \"7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56\",\n                        \"scripts/formal_gate.py\":  \"eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8\",\n                        \"scripts/freeze_study.py\":  \"82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d\",\n                        \"scripts/analyze_formal.py\":  \"455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55\",\n                        \"scripts/measure_memory.py\":  \"43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07\",\n                        \"docs/operational-amendment-v1.3.md\":  \"10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0\"\n                    },\n    \"execution_slot_idle\":  true,\n    \"authorization\":  \"NOT_CHECKED\",\n    \"note\":  \"execution_slot_idle only means no competing execution-type process and no run lock. It is never experiment permission: a run additionally needs a Codex-issued acceptance/freeze authorization binding the exact current hashes.\"\n}\n",
+    "stderr": ""
+  }
+]

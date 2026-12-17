@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Independent read-only document arithmetic; no new experiments, no new CI, no original test rerun",
+  "original100files_unchanged": true,
+  "checks": [
+    "18 phase ratios independently calculated using difference of logs and fsum",
+    "Actual three paired rows and run IDs verified; all30 article mean logs verified",
+    "One fixed seeded bootstrap draw verified; no full bootstrap or new interval generated",
+    "Primary percentage and reversed CI transform verified",
+    "Observed/hypothetical interaction, KV arithmetic and hypothetical Amdahl bound verified",
+    "Observed margin values and secondary-seed evidence match retained records"
+  ],
+  "inputs": {
+    "evidence/final/manifest.json": "b189c47aaefdfb3535a6e964f37df775b1dbee54e0b8fedeefb23a60b4ab88d5",
+    "evidence/report-v2/examples.json": "793497b810469c6cb6c999bf09b455b2c21035e82cd5a35bbec799c9fab9057f",
+    "tools/report-v2/compute_examples.py": "50c997596d525cf604baa865ce6391ed04b95d462620445c7b6ac8d751941859",
+    "results/main-formal-v1/accepted_sessions.json": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+    "results/derived/main-formal/report.json": "fefb8bb4c0ce3a4865f2829bf1d0ab7665cd8945f3683ce2efe6aaab1f19c89e",
+    "evidence/numerical-margin-kernel-v2/report.json": "197ff3b28de80597d3c6b4179eccf73b461918d384640b63ea39ecdce8d69d80",
+    "evidence/verification/formal-analysis-recompute/comparison.json": "e488db2d00e7a348a3e91d47b8ca475f245917dce381f9bfe4c57bfbb550b8a2"
+  },
+  "script_sha256": "efcf88a20238dd87e097ecf17e8a84317c92d719530e021cd6d3248abdd8ba3c"
+}

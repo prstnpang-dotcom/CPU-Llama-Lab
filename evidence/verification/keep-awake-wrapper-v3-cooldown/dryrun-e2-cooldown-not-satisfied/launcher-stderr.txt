@@ -1,0 +1,7 @@
+cross-study cooldown not satisfied: 1.2 s elapsed, 598.8 s remaining
+所在位置 D:\AI-Projects\CPU-Llama-Lab\tools\launch_frozen_study.ps1:89 字符: 40
++ ... nSeconds) { throw ("cross-study cooldown not satisfied: {0:N1} s elap ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (cross-study coo...8.8 s remaining:String) [], RuntimeException
+    + FullyQualifiedErrorId : cross-study cooldown not satisfied: 1.2 s elapsed, 598.8 s remaining
+ 

@@ -1,0 +1,51 @@
+{
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "kernel_id": "decode-fallback-v2",
+    "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+    "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+    "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "model_revision": "5a33ba103645800d7b3790c4448546c1b73efc71",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "threads": 1,
+    "schedule_hash": "fef5ba896d13f07fbc065740f846441aac9a5f022718b79bd1ed209da60fe5b0",
+    "acceptance_hash": "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+    "runner_hash": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "analysis_hash": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+    "client_hash": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "tile": 32,
+    "timeout_seconds": 1200,
+    "amendment_hash": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+    "run_policy_hash": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "session_validation_hash": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56"
+  },
+  "accepted_sessions": {
+    "session-1": "results\\mechanism-formal-v1\\session-1-attempt-1\\report.json",
+    "session-2": "results\\mechanism-formal-v1\\session-2-attempt-1\\report.json",
+    "session-3": "results\\mechanism-formal-v1\\session-3-attempt-1\\report.json"
+  },
+  "attempts": [
+    {
+      "session_id": "session-1",
+      "attempt_id": "session-1-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-2",
+      "attempt_id": "session-2-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-3",
+      "attempt_id": "session-3-attempt-1",
+      "status": "PASS"
+    }
+  ],
+  "last_process_end_utc": "2026-12-05T19:49:40.865256+00:00"
+}

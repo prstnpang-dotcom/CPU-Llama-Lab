@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "exe_sha256": "80521a1b343d74abc99e32112557070b0567b2c7ccb2b4149f72f9c4a975a25f",
+  "source_sha256": {
+    "src\\cli.cpp": "44f50a9649d1f1bd4e567a254e956159df3f2a9c3b17f2ae13f421ce3a4a2e74",
+    "src\\infer.cpp": "54a91ace9dc74d3b409a008882a7f38707aefab909904ed3a6fbdedec7865561",
+    "src\\model.cpp": "cc476c7943ad4b79dca10e2bca57af06b63034aaa6129de9eb958b0873728b96",
+    "src\\ops.cpp": "6641c7cbd2d6b609d647f4f5959512fbfdd775a02abf4cae8a39dd2e4b152341",
+    "src\\ops_probe.cpp": "0c3abac240a59baead2b1e2602847b37bc03dd5daaa8cd1ed6c595255da0d140",
+    "src\\sampler.cpp": "2a7c1012d94046fe7bfca04e9f51fdfd67e6b819cca9645700c420ffde9e9ca3",
+    "src\\server.cpp": "0cdf47efc0d4da9dfe59924a37065d1a6b38c57de45217f3ca475fb813dc5da0",
+    "src\\tensor.cpp": "abd17631fab81b08e99c01a78ebb5bd204f71a1d9dc05c1ce138068d0441ae77",
+    "src\\trace.cpp": "5fbce18bbac04f91246ae58f28339e9e3c1133d7f120237495056b2463da69c6",
+    "include\\cpulab\\model.hpp": "5d62b9f5462cfa6b3bfee8051fb03527f25428f13bbbfb3f467c75861f05fe05",
+    "include\\cpulab\\ops.hpp": "c9082ed96fe1b13c12420a3313937c8b18943bbdd381401de588d1a0869cef72",
+    "include\\cpulab\\sampler.hpp": "e9c2db0a7051403961fd88cc8eba475fa6c412a1bef06cb029e408549993c90a",
+    "include\\cpulab\\tensor.hpp": "95826663e5add8ec1e5596ea98cee5b15e163142914027b9890681269a25fd85",
+    "tests\\test_chat_utils.py": "c26218e83866c7ed22a529ef3c932b2015010ef66e7b51fd74844a8e1f37de57",
+    "tests\\test_model.cpp": "284688fe5d6f33c1a797ef307dea634b7b33407c8af36ff06e2e1f16630b2fba",
+    "tests\\test_ops.cpp": "39dbd512b3015d19519261ab9ca7dd72d017858e4c0e2e9e219cf53887bc1d78",
+    "tests\\test_sampler.cpp": "cbabbc9660d666680a67302a9cb6eee04ef4e7728d389602f8c855135025c0c1",
+    "tests\\test_tensor.cpp": "e82e386ebe4744b156ac57894c72db55518abdedac6a4e390c2934f92c9bd353",
+    "scripts\\build.ps1": "3cb7defdbf4200c7563c49732294e6cb71ab5d0d7ea79d9ecc15fd10530eb81d",
+    "scripts\\chat.py": "e9fb3f8de7cddf69f6fb9fbe2ec231d812cfa02e1445e296c4f434e19c6a0611",
+    "scripts\\chat_utils.py": "ba311a6abbd9c361abbea7ae675ac08ac3614e3b060ca28038f7ef5c2cc3df91",
+    "scripts\\compare_layers.py": "83f41897c0a5141e6f92211d48d117696a1b93e04d2dc9e1eb93aba1e3dd7f21",
+    "scripts\\compare_ops.py": "292bbf915cf790462f44b188e1cf07c74176a861deeaa1a7ff824ffcad9a3e3a",
+    "scripts\\compare_reference.py": "c7b5eca5a2b924d591050c0071aa4005d597d0b4325070dcbba7a8eaec0ad3be",
+    "scripts\\doctor.py": "2909815b5526375006399bd872325f5d730b63e8685f720e27d7e9feebb97915",
+    "scripts\\export_weights.py": "27a8fcd7fea762091f35fe574b88b226de9da51e20a3714ce04a0531597792e1",
+    "scripts\\reference_model.py": "2fd5af30f9868522e2d0c0b1b7bd9c66546126bc56a8e63f8de03946510d7844",
+    "scripts\\verify.py": "c2af978ad102ebffca1af658a8ce420999ea658b09b0399b2766ddc2eb4b6e75",
+    "scripts\\verify_model.py": "5724f6f353881490c6bd179034d67241525fd0445e95f66b5d51e2c489cac157"
+  },
+  "records": [
+    {
+      "input": "2 3 2 1 2 3 4 5 6 7 8 9 10 11 12",
+      "expected": [
+        58,
+        64,
+        139,
+        154
+      ],
+      "exit": 0,
+      "stdout": "[58,64,139,154]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 -3 -5",
+      "expected": [
+        15
+      ],
+      "exit": 0,
+      "stdout": "[15]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "2 7 3 -3 -1 -1 -1 -4 3 0 -3 -4 5 3 1 2 5 -3 1 -1 -3 3 -1 3 2 3 -3 5 1 -5 1 3 2 -5 2 -5 4 2",
+      "expected": [
+        38,
+        -32,
+        -6,
+        1,
+        21,
+        42
+      ],
+      "exit": 0,
+      "stdout": "[38,-32,-6,1,21,42]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "3 2 4 -3 -1 -1 4 -1 -1 0 -1 1 -4 -4 1 -3 -4",
+      "expected": [
+        4,
+        2,
+        0,
+        16,
+        -16,
+        5,
+        -13,
+        -12,
+        4,
+        0,
+        2,
+        8
+      ],
+      "exit": 0,
+      "stdout": "[4,2,0,16,-16,5,-13,-12,4,0,2,8]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "5 11 7 -1 -4 4 0 -3 -1 -1 4 2 4 -5 -4 4 -5 2 1 -4 -4 5 -5 -2 4 1 2 -3 -2 1 1 4 4 -3 2 -1 3 -2 -4 -3 -5 3 -3 -3 5 0 -2 -1 -2 -2 4 -4 -3 -5 4 -3 0 -2 0 -1 4 3 1 3 1 2 0 -3 0 0 -2 4 4 -5 -4 4 3 2 -5 -3 -4 0 -4 2 5 -5 -3 4 -5 3 -1 2 1 0 -1 3 -5 -3 3 5 -5 -3 -3 0 -4 2 4 4 4 4 -2 3 -1 4 3 5 -5 -3 -5 -4 2 1 3 -1 -4 4 -1 3 -3 3 0 1 -1 -4 0",
+      "expected": [
+        63,
+        -4,
+        9,
+        -26,
+        44,
+        6,
+        -17,
+        -10,
+        42,
+        34,
+        0,
+        40,
+        -37,
+        -4,
+        -13,
+        17,
+        25,
+        -11,
+        4,
+        6,
+        72,
+        28,
+        22,
+        40,
+        -36,
+        -39,
+        -26,
+        26,
+        26,
+        -8,
+        67,
+        -25,
+        63,
+        6,
+        -48
+      ],
+      "exit": 0,
+      "stdout": "[63,-4,9,-26,44,6,-17,-10,42,34,0,40,-37,-4,-13,17,25,-11,4,6,72,28,22,40,-36,-39,-26,26,26,-8,67,-25,63,6,-48]\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 3e38 3e38",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "nonfinite result\n",
+      "passed": true
+    },
+    {
+      "input": "0 1 1",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    },
+    {
+      "input": "-1 2 3",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    },
+    {
+      "input": "4097 1 1",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 2",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid values\n",
+      "passed": true
+    },
+    {
+      "input": "1 1 1 2 3 garbage",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "trailing data\n",
+      "passed": true
+    },
+    {
+      "input": "18446744073709551615 2 2",
+      "expected": null,
+      "exit": 2,
+      "stdout": "",
+      "stderr": "invalid dimensions\n",
+      "passed": true
+    }
+  ],
+  "scope": "integer-valued FP32 matmul; no real model"
+}

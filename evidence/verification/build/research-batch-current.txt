@@ -1,0 +1,54 @@
+Preset CMake variables:
+
+  CPULAB_ASAN="OFF"
+  CPULAB_DOUBLE_ACCUM="ON"
+
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/research
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  1>Checking Build System
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  model.cpp
+  cpulab.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\cpulab.lib
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  batch_trace.cpp
+  batch_trace.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\batch_trace.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  cpu_llama.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\cpu_llama.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  infer.cpp
+  infer.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\infer.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  ops_probe.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\ops_probe.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_model.cpp
+  test_model.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\test_model.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_ops.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\test_ops.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_sampler.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\test_sampler.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_tensor.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\test_tensor.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  server.cpp
+  token_server.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\token_server.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  trace.cpp
+  trace.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\research\Release\trace.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+Test project D:/AI-Projects/CPU-Llama-Lab/build/research
+    Start 1: tensor
+1/4 Test #1: tensor ...........................   Passed    0.01 sec
+    Start 2: cli_invalid
+2/4 Test #2: cli_invalid ......................   Passed    0.01 sec
+    Start 3: ops
+3/4 Test #3: ops ..............................   Passed    0.01 sec
+    Start 4: sampler
+4/4 Test #4: sampler ..........................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.04 sec

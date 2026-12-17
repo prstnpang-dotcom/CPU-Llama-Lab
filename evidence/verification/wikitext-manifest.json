@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "development": 12,
+  "formal": 30,
+  "unique_titles": 42,
+  "unique_documents": 42,
+  "prefix_hashes_checked": 126,
+  "formal_performance_observed": false,
+  "manifest_sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc"
+}

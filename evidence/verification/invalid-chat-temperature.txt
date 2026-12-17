@@ -1,0 +1,4 @@
+usage: chat.py [-h] [--model-dir MODEL_DIR] [--weights WEIGHTS] [--exe EXE]
+               [--max-new-tokens MAX_NEW_TOKENS] [--sampling {greedy,sample}]
+               [--temperature TEMPERATURE] [--top-k TOP_K] [--seed SEED]
+chat.py: error: temperature must be finite and positive; use --sampling greedy

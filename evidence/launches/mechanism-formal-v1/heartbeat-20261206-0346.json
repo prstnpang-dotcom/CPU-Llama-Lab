@@ -1,0 +1,72 @@
+{
+  "checked_at_utc": "2026-12-05T19:46:45.9042248Z",
+  "attempts": [
+    {
+      "session_id": "session-1",
+      "attempt_id": "session-1-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-2",
+      "attempt_id": "session-2-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-3",
+      "attempt_id": "session-3-attempt-1",
+      "status": "RUNNING"
+    }
+  ],
+  "runner_pid": 83412,
+  "runner_creation_matches": true,
+  "children": [
+    {
+      "ProcessId": 10632,
+      "Name": "benchmark_server.exe",
+      "CreationDate": "2026-12-06T02:54:55.904137+08:00"
+    }
+  ],
+  "wrapper_pid": 70236,
+  "wrapper_creation_matches": true,
+  "release_exists": false,
+  "files": [
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\mechanism-formal-v1\\session-1-attempt-1\\raw.jsonl",
+      "bytes": 72059,
+      "lines": 24,
+      "last_write_utc": "2026-12-05T17:40:07.4350736Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\mechanism-formal-v1\\session-1-attempt-1\\warmups.jsonl",
+      "bytes": 5880,
+      "lines": 8,
+      "last_write_utc": "2026-12-05T17:00:42.4888045Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\mechanism-formal-v1\\session-2-attempt-1\\raw.jsonl",
+      "bytes": 72070,
+      "lines": 24,
+      "last_write_utc": "2026-12-05T18:44:53.8380800Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\mechanism-formal-v1\\session-2-attempt-1\\warmups.jsonl",
+      "bytes": 5877,
+      "lines": 8,
+      "last_write_utc": "2026-12-05T18:03:43.9372235Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\mechanism-formal-v1\\session-3-attempt-1\\raw.jsonl",
+      "bytes": 60052,
+      "lines": 20,
+      "last_write_utc": "2026-12-05T19:42:45.7636980Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\mechanism-formal-v1\\session-3-attempt-1\\warmups.jsonl",
+      "bytes": 5881,
+      "lines": 8,
+      "last_write_utc": "2026-12-05T19:08:31.7645636Z"
+    }
+  ],
+  "stderr_bytes": 0,
+  "action": "Lightweight monitoring; not result acceptance"
+}

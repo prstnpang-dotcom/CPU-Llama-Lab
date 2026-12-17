@@ -1,0 +1,29 @@
+{
+  "status": "NEEDS_FIX",
+  "cases": [
+    {
+      "name": "explicit_null_anchor_bypasses_known_previous_end",
+      "extra": {
+        "prev_session_end_utc": "2026-12-04T10:55:00Z",
+        "prev_attempt_end_utc": "2026-12-04T10:55:00Z",
+        "cooldown_anchor_utc": null,
+        "cooldown_seconds": null
+      },
+      "observed": "ACCEPTED",
+      "finding": "Validator can accept explicit anchor inconsistent with known end; analyzer has a separate nominal-session check, but standalone acceptance gate is incomplete",
+      "expected": "REJECTED because known preceding end is only300s before start"
+    },
+    {
+      "name": "older_explicit_anchor_bypasses_later_known_end",
+      "extra": {
+        "prev_session_end_utc": "2026-12-04T10:55:00Z",
+        "prev_attempt_end_utc": "2026-12-04T10:55:00Z",
+        "cooldown_anchor_utc": "2026-12-04T10:00:00Z",
+        "cooldown_seconds": 3600.0
+      },
+      "observed": "ACCEPTED",
+      "finding": "Validator can accept explicit anchor inconsistent with known end; analyzer has a separate nominal-session check, but standalone acceptance gate is incomplete",
+      "expected": "REJECTED because known preceding end is only300s before start"
+    }
+  ]
+}

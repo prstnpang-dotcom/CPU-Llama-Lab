@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-12-05T13:44:07.9076544Z",
+  "attempt_status": "RUNNING",
+  "runner_pid": 17876,
+  "runner_creation_matches": true,
+  "children": [
+    {
+      "ProcessId": 14368,
+      "Name": "benchmark_server.exe",
+      "CreationDate": "2026-12-05T20:16:07.340229+08:00"
+    }
+  ],
+  "wrapper_pid": 60356,
+  "wrapper_creation_matches": true,
+  "release_exists": false,
+  "files": [
+    {
+      "name": "raw.jsonl",
+      "bytes": 726149,
+      "lines": 241,
+      "last_write_utc": "2026-12-05T13:44:03.5164256Z"
+    },
+    {
+      "name": "warmups.jsonl",
+      "bytes": 35680,
+      "lines": 48,
+      "last_write_utc": "2026-12-05T12:30:46.0418323Z"
+    }
+  ],
+  "stderr_bytes": 0,
+  "action": "Lightweight monitoring; not result acceptance"
+}

@@ -1,0 +1,36 @@
+{
+    "schema":  "detached-launch-survival-v1",
+    "status":  "RUNNING_SURVIVED_LAUNCHING_CALL",
+    "checked_at_utc":  "2026-12-04T19:44:36.6074388Z",
+    "launch_json":  "evidence/launches/main-formal-v1/launch.json",
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1",
+    "launcher":  {
+                     "pid":  18580,
+                     "creation_utc":  "2026-12-04T19:44:10.9715860Z"
+                 },
+    "runner_interpreter":  {
+                               "pid":  27216,
+                               "creation_utc":  "2026-12-04T19:44:11.0330240Z",
+                               "command_line":  "\"D:\\tools\\python\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 "
+                           },
+    "child_processes":  [
+                            {
+                                "pid":  61156,
+                                "name":  "benchmark_server.exe",
+                                "creation_utc":  "2026-12-04T19:44:15.2513960Z"
+                            }
+                        ],
+    "lock":  {
+                 "schema":  "cpulab-run-lock-v1",
+                 "token":  "fcc4a427dceb4b5a8965031573ebbefb",
+                 "pid":  27216,
+                 "process_creation_utc":  "2026-12-04T19:44:11.033024+00:00",
+                 "acquired_utc":  "2026-12-04T19:44:13.251829+00:00",
+                 "stage":  "formal",
+                 "out":  "results\\main-formal-v1",
+                 "identity_hash":  "24b2dfefa4c668f14aef6ec0586213648a07d9f3a1dd26c91a606155a1135c3d",
+                 "runner_hash":  "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f"
+             },
+    "lock_matches_interpreter":  true,
+    "note":  "A NOT_RUNNING status means stop and review: never relaunch automatically."
+}

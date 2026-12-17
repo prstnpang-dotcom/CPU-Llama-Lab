@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "results\\mechanism-memory-v1\\raw.jsonl": "63fbc301a54d6fc9e8bc5be8d0a03ffef9f4aaebcd03494979eaf754c0dc863d",
+    "results\\mechanism-memory-v1\\report.json": "c69aee9e2b517c42a032aebe24ebdf68e81b5c4e264cefd2d1e2e3a949feb35f",
+    "results/derived/mechanism-formal/report.json": "6bb5d8e24f238d5e4baafa2787e08f25538e156865b5a8f77a9a032a017e1f9c"
+  },
+  "script_sha256": "8d30a2322b8b49ab6a7d40f4a4972f7ffe1759781f409707fc186b3fa79e3613",
+  "python_executable": "D:\\tools\\python\\python.exe",
+  "python_version": "3.12.0",
+  "matplotlib_version": "3.11.2",
+  "scope": "E2 six-article paired study; memory is one separate article and one fresh process per path/shape; engine reserves unused KV for A. Memory bars are observations, not uncertainty intervals.",
+  "outputs": {
+    "cache-mechanism.png": "a4d3f162b1387577a33d9b1ca4825f03ae320e8ca08486129f8d3f4ca9bb1fd0",
+    "cache-memory.png": "596211ff660bc11d05e0c02e063051846458efe8e3efed08c0cf713526a77528",
+    "plotted-values.json": "2d2a2c9d59c2bdcab04939602fd4aec2a5dd1fc55915911cf89f2d7cf83e4b01"
+  }
+}

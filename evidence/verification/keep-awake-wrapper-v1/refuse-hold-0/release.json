@@ -1,0 +1,5 @@
+{
+    "status":  "REFUSED_NOT_ACQUIRED",
+    "reason":  "SelfTestHoldSeconds must be within 1..120",
+    "utc":  "2026-12-05T12:12:38.2434277Z"
+}

@@ -1,0 +1,10 @@
+{
+    "status":  "HELD",
+    "identified_utc":  "2026-12-05T12:16:05.7689456Z",
+    "watched_pid":  17876,
+    "watched_creation_utc":  "2026-12-05T12:16:03.2002360Z",
+    "method":  "lock pid+creation matched, parent is launcher",
+    "launcher_pid":  1092,
+    "launch_json":  "evidence\\launches\\main-formal-v1-session3-attempt2\\launch.json",
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 --resume --resume-permit docs/reviews/2026-12-05/main-session3-resume-permit.json"
+}

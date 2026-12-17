@@ -1,0 +1,17 @@
+{
+    "pid":  82148,
+    "process_creation_utc":  "2026-12-05T16:45:00.0479994Z",
+    "mode":  "selftest",
+    "script":  "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+    "script_sha256":  "4044692eeb7fe0af9c638f7a662ba50d88ea1e4f3e2664720120759505286b5e",
+    "bound_parameters":  {
+                             "LogDir":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v3-cooldown\\selftest-sanity",
+                             "Mode":  "selftest",
+                             "MaxSeconds":  30,
+                             "SelfTestHoldSeconds":  2
+                         },
+    "requested_flags":  "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+    "display_required":  false,
+    "power_settings_changed":  false,
+    "limitation":  "Cannot block explicit user or application sleep requests."
+}

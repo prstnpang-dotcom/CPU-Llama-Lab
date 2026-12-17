@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "freeze_sha256": null,
+  "accepted_sessions": {
+    "mechanism-pilot-session": {
+      "raw": "results\\mechanism-pilot-v2\\mechanism-pilot-session-attempt-1\\raw.jsonl",
+      "report": "results\\mechanism-pilot-v2\\mechanism-pilot-session-attempt-1\\report.json"
+    }
+  }
+}

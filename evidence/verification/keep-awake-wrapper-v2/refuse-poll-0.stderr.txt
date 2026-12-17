@@ -1,0 +1,1 @@
+PollSeconds must be within 1..60

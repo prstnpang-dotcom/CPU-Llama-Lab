@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "stdout": "{\"status\": \"EXPORT_VERIFIED\", \"tensors\": 272, \"bytes\": 538060032}\nCPU chat. /reset clears history; /quit exits.\nYou: Assistant: Hello, I'm\nYou: ",
+  "stderr": ""
+}

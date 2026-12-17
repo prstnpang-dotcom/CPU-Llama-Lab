@@ -1,0 +1,87 @@
+{
+  "schema": "main-report-validation-v1",
+  "scope": "read-only structural/identity validation of accepted main-study reports; no effect statistics computed",
+  "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+  "authorization_sha256": "6b6fe73ac2e47e29d19e200d07fa3b245cc7aa215b6b10dd20d64f95c39692d6",
+  "top_report_status": "PASS",
+  "top_report_rows": 2160,
+  "top_report_raw_sha256": "616eabb89158a847a5c1a8beae0a1c61c4334b3426252f0bc7d25baf850a3fd1",
+  "derived_raw_sha256_actual": "616eabb89158a847a5c1a8beae0a1c61c4334b3426252f0bc7d25baf850a3fd1",
+  "derived_raw_equals_concatenated_accepted_raws": true,
+  "top_raw_hash_matches": true,
+  "accepted_sessions_json_sha256": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+  "state_sha256": "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333",
+  "state_attempts": [
+    [
+      "session-1-attempt-1",
+      "PASS"
+    ],
+    [
+      "session-2-attempt-1",
+      "PASS"
+    ],
+    [
+      "session-3-attempt-1",
+      "INVALIDATED"
+    ],
+    [
+      "session-3-attempt-2",
+      "PASS"
+    ]
+  ],
+  "sessions": {
+    "session-1": {
+      "report": "results\\main-formal-v1\\session-1-attempt-1\\report.json",
+      "report_sha256": "c7b435c77495537c6751563e245decfc6c8e427d804c32a4f0e7859c5d5d64d3",
+      "raw_sha256": "84d32e4eab3456c55a9b40da16fb751fd488981fe6e254a2588fac6abdb0ee3c",
+      "validate_session": "PASS",
+      "rows": 720,
+      "warmup_rows": 48,
+      "attempt_id": "session-1-attempt-1",
+      "process_id": 61156,
+      "start": "2026-12-04T19:44:13.257829+00:00",
+      "end": "2026-12-05T00:02:16.613421+00:00",
+      "cooldown_anchor_utc": null,
+      "cooldown_seconds": null,
+      "resume_permit_hash": null
+    },
+    "session-2": {
+      "report": "results\\main-formal-v1\\session-2-attempt-1\\report.json",
+      "report_sha256": "d840a11fdd4ead9b7a1341e826c656555d4c8d6d67a88725aac1d0d9ec224c56",
+      "raw_sha256": "f85cd2854fcd8f54134aee85ff746a7dc3faf904b7a08c9f8eb6df9d763747c9",
+      "validate_session": "PASS",
+      "rows": 720,
+      "warmup_rows": 48,
+      "attempt_id": "session-2-attempt-1",
+      "process_id": 51820,
+      "start": "2026-12-05T00:12:16.629742+00:00",
+      "end": "2026-12-05T04:03:36.589384+00:00",
+      "cooldown_anchor_utc": "2026-12-05T00:02:16.613421+00:00",
+      "cooldown_seconds": 600.016321,
+      "resume_permit_hash": null
+    },
+    "session-3": {
+      "report": "results\\main-formal-v1\\session-3-attempt-2\\report.json",
+      "report_sha256": "cd8cdaf021427584e5236000fdbe791162bfef3b1118aa51445f6f9d81cb2cc0",
+      "raw_sha256": "be051f6454d2760ab89665877bd4a616aea708773647b21ef3fe16552457cc96",
+      "validate_session": "PASS",
+      "rows": 720,
+      "warmup_rows": 48,
+      "attempt_id": "session-3-attempt-2",
+      "process_id": 14368,
+      "start": "2026-12-05T12:16:05.352360+00:00",
+      "end": "2026-12-05T16:16:20.936408+00:00",
+      "cooldown_anchor_utc": "2026-12-05T11:44:20.287536+00:00",
+      "cooldown_seconds": 1905.064824,
+      "resume_permit_hash": "9b0368cfdc327e092dcdb3ccd7c9049f571947f83adff1d31a0d65223ccad161"
+    }
+  },
+  "validate_accepted": "PASS",
+  "validate_accepted_rows": 2160,
+  "expected_rows": 2160,
+  "invalidated_attempt_retained": {
+    "report_sha256": "d6668116d93869b9ee745e6625fc7a1b36461ca12e9f3a34c00fb7e9e2ffc0e1",
+    "raw_sha256": "914b9294d040a2da6e48fd7e96244da40731ee7f8891ade14306663473e870e1",
+    "excluded_from_accepted": true
+  }
+}

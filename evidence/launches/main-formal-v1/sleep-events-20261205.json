@@ -1,0 +1,32 @@
+[
+  {
+    "TimeCreated": "2026-12-05T19:42:00.0460957+08:00",
+    "Id": 1,
+    "ProviderName": "Microsoft-Windows-Power-Troubleshooter",
+    "Message": "系统已从低功耗状态中恢复。\r\n\r\n睡眠时间:  ‎2026‎-‎12‎-‎05T05:37:09.187721200Z\r\n唤醒时间: ‎2026‎-‎12‎-‎05T11:41:59.388862500Z\r\n\r\n唤醒源: Device -USB Input Device"
+  },
+  {
+    "TimeCreated": "2026-12-05T19:41:57.500544+08:00",
+    "Id": 1,
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Message": "系统时间已从 ‎2026‎-‎12‎-‎05T05:37:14.691166700Z.\r\n时间增量更改为 ‎2026‎-‎12‎-‎05T11:41:57.500000000Z： 21882808 ms\r\n\r\n更改原因： System time synchronized with the hardware clock.\r\n进程： '' (PID 4).\r\n\r\nRTC 时间： ‎2026‎-‎12‎-‎05T19:41:57.500000000Z\r\n当前时区偏差 -480\r\nRTC 时间以 UTC： false\r\n系统时间基于 RTC 时间： false"
+  },
+  {
+    "TimeCreated": "2026-12-05T13:37:14.6918326+08:00",
+    "Id": 107,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "系统已从睡眠状态恢复。"
+  },
+  {
+    "TimeCreated": "2026-12-05T13:37:11.3473822+08:00",
+    "Id": 1,
+    "ProviderName": "Microsoft-Windows-Kernel-General",
+    "Message": "系统时间已从 ‎2026‎-‎12‎-‎05T05:37:11.346045400Z.\r\n时间增量更改为 ‎2026‎-‎12‎-‎05T05:37:09.500000000Z： -1846 ms\r\n\r\n更改原因： System time synchronized with the hardware clock.\r\n进程： '' (PID 4).\r\n\r\nRTC 时间： ‎2026‎-‎12‎-‎05T13:37:09.500000000Z\r\n当前时区偏差 -480\r\nRTC 时间以 UTC： false\r\n系统时间基于 RTC 时间： false"
+  },
+  {
+    "TimeCreated": "2026-12-05T13:37:11.3427477+08:00",
+    "Id": 42,
+    "ProviderName": "Microsoft-Windows-Kernel-Power",
+    "Message": "系统正在进入睡眠状态。\r\n\r\n睡眠原因: Application API"
+  }
+]

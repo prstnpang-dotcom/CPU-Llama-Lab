@@ -1,0 +1,2 @@
+{"utc": "2026-12-05T12:03:37.658563+00:00", "event": "start", "pid": 73360}
+{"utc": "2026-12-05T12:03:37.662612+00:00", "event": "refused", "reason": "--watch-pid requires --watch-creation-utc to guard against PID reuse"}

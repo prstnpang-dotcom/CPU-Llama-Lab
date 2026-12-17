@@ -1,0 +1,5 @@
+{
+  "status": "REFUSED_NOT_ACQUIRED",
+  "reason": "need --stop-file and/or --watch-pid (plus the finite --max-seconds)",
+  "utc": "2026-12-05T12:03:37.577364+00:00"
+}

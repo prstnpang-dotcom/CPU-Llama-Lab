@@ -1,0 +1,4770 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-12-05T20:59:28.898514+00:00",
+  "seed": 20261203,
+  "secondary_seed": 20261206,
+  "bootstrap_draws": 10000,
+  "relative_tolerance": 1e-12,
+  "absolute_tolerance": 0,
+  "implementation": "Scalar log ratios and arithmetic means plus NumPy seeded cluster indices/quantiles; no summarize/project module imports",
+  "source_sha256": "1b63d98b6eb9a7631efd50d4c15083bf8edd943e3a9512d6d7b0b456423fcb1a",
+  "numpy_version": "2.4.2",
+  "studies": {
+    "main": {
+      "status": "PASS",
+      "rows": 2160,
+      "source_hashes": {
+        "results/main-formal-v1/accepted_sessions.json": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+        "results\\main-formal-v1\\session-1-attempt-1\\raw.jsonl": "84d32e4eab3456c55a9b40da16fb751fd488981fe6e254a2588fac6abdb0ee3c",
+        "results\\main-formal-v1\\session-1-attempt-1\\report.json": "c7b435c77495537c6751563e245decfc6c8e427d804c32a4f0e7859c5d5d64d3",
+        "results\\main-formal-v1\\session-2-attempt-1\\raw.jsonl": "f85cd2854fcd8f54134aee85ff746a7dc3faf904b7a08c9f8eb6df9d763747c9",
+        "results\\main-formal-v1\\session-2-attempt-1\\report.json": "d840a11fdd4ead9b7a1341e826c656555d4c8d6d67a88725aac1d0d9ec224c56",
+        "results\\main-formal-v1\\session-3-attempt-2\\raw.jsonl": "be051f6454d2760ab89665877bd4a616aea708773647b21ef3fe16552457cc96",
+        "results\\main-formal-v1\\session-3-attempt-2\\report.json": "cd8cdaf021427584e5236000fdbe791162bfef3b1118aa51445f6f9d81cb2cc0"
+      },
+      "reference_sha256": "fefb8bb4c0ce3a4865f2829bf1d0ab7665cd8945f3683ce2efe6aaab1f19c89e",
+      "numerical_values_compared": 192,
+      "max_relative_error": 6.342765696333898e-13,
+      "discrepancies": [],
+      "primary_results": [
+        {
+          "L": 32,
+          "O": 32,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9983956320007417,
+              "ci95": [
+                0.9933073131377944,
+                1.0035043156571517
+              ],
+              "per_session": {
+                "session-1": 0.9984089820981701,
+                "session-2": 0.9994309710233512,
+                "session-3": 0.9973480294259707
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9983889570189686,
+                "session-2": 0.9978783647603545,
+                "session-3": 0.9989198458619238
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.9664436479217278,
+              "ci95": [
+                0.9606267381130835,
+                0.9726746504534226
+              ],
+              "per_session": {
+                "session-1": 0.9652775806801142,
+                "session-2": 0.972451050319643,
+                "session-3": 0.9616336204634115
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9670272096700927,
+                "session-2": 0.9634538778071221,
+                "session-3": 0.9688576764326022
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9625511386060409,
+              "ci95": [
+                0.9563745138861462,
+                0.968972813508288
+              ],
+              "per_session": {
+                "session-1": 0.9483695505152013,
+                "session-2": 0.97578431320808,
+                "session-3": 0.9636958806861957
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9697212605057369,
+                "session-2": 0.9560020027174203,
+                "session-3": 0.9619792775922625
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": 0.002430139496939919,
+            "ci95": [
+              -0.003399029544118781,
+              0.008035712220209087
+            ]
+          }
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9987663114000104,
+              "ci95": [
+                0.9929929115740144,
+                1.0046224242587172
+              ],
+              "per_session": {
+                "session-1": 0.9955673409957624,
+                "session-2": 1.0024424506965304,
+                "session-3": 0.9983011336530567
+              },
+              "leave_one_session_out": {
+                "session-1": 1.000369649155898,
+                "session-2": 0.996933300248331,
+                "session-3": 0.9989989815516431
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.9867753162771591,
+              "ci95": [
+                0.974172366541695,
+                0.9964353581036738
+              ],
+              "per_session": {
+                "session-1": 0.9929782955919809,
+                "session-2": 0.9784914031236854,
+                "session-3": 0.9889129443983848
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9836883726727437,
+                "session-2": 0.9909435352317283,
+                "session-3": 0.9857082355977164
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9900527890358617,
+              "ci95": [
+                0.9834259350721947,
+                0.9967487282980699
+              ],
+              "per_session": {
+                "session-1": 0.9885124296781905,
+                "session-2": 0.992862177757249,
+                "session-3": 0.988789743988156
+              },
+              "leave_one_session_out": {
+                "session-1": 0.990823868586195,
+                "session-2": 0.9886510771099216,
+                "session-3": 0.9906849164443747
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": -0.004550343749793825,
+            "ci95": [
+              -0.018308734377113525,
+              0.006767051417922102
+            ]
+          }
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9882211484064166,
+              "ci95": [
+                0.9807126442752298,
+                0.9957678861230767
+              ],
+              "per_session": {
+                "session-1": 0.9990791051055218,
+                "session-2": 0.9869212299537973,
+                "session-3": 0.9787686801578911
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9828365019990256,
+                "session-2": 0.9888717495597994,
+                "session-3": 0.9929815603685099
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.9872843831072258,
+              "ci95": [
+                0.9813327456148728,
+                0.993555205684309
+              ],
+              "per_session": {
+                "session-1": 0.9798622568712159,
+                "session-2": 0.9975147516979685,
+                "session-3": 0.9845605852028719
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9910165022239789,
+                "session-2": 0.9822086117741644,
+                "session-3": 0.9886491065393738
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9862081699893962,
+              "ci95": [
+                0.9782953908231771,
+                0.9942388404532786
+              ],
+              "per_session": {
+                "session-1": 0.9786636187685499,
+                "session-2": 0.995353442470288,
+                "session-3": 0.9846797829197136
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9900022281086204,
+                "session-2": 0.9816670920838882,
+                "session-3": 0.9869732529109924
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": -0.010758103216891189,
+            "ci95": [
+              -0.021388369562951384,
+              9.974071216462446e-05
+            ]
+          }
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9925267335069639,
+              "ci95": [
+                0.9860768929264673,
+                0.9989738684038633
+              ],
+              "per_session": {
+                "session-1": 0.9950180197010292,
+                "session-2": 0.9971535759343161,
+                "session-3": 0.9854478419978137
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9912834304803418,
+                "session-2": 0.9902213693226971,
+                "session-3": 0.9960852255022976
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.992487775307208,
+              "ci95": [
+                0.9873097144520508,
+                0.997411403490383
+              ],
+              "per_session": {
+                "session-1": 0.9931907651091925,
+                "session-2": 0.9941280623170359,
+                "session-3": 0.9901488616066941
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9921364670217911,
+                "session-2": 0.9916686469941199,
+                "session-3": 0.9936593031966117
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9942916653447905,
+              "ci95": [
+                0.987587543560621,
+                1.0008510794576406
+              ],
+              "per_session": {
+                "session-1": 0.9957796936865748,
+                "session-2": 1.0008008664667958,
+                "session-3": 0.9863486589501093
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9935484852364435,
+                "session-2": 0.9910529579581021,
+                "session-3": 0.9982871231522344
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": -0.009317225361296068,
+            "ci95": [
+              -0.01700598336481389,
+              -0.001737978868375176
+            ]
+          }
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 1.0097189066576187,
+              "ci95": [
+                1.002906021058069,
+                1.016732474235301
+              ],
+              "per_session": {
+                "session-1": 1.0049315386197184,
+                "session-2": 1.00899060262309,
+                "session-3": 1.015261382906042
+              },
+              "leave_one_session_out": {
+                "session-1": 1.0121211363064793,
+                "session-2": 1.0100832557888244,
+                "session-3": 1.0069590253564733
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 1.2795375455863034,
+              "ci95": [
+                1.2701252814324557,
+                1.2881947159276992
+              ],
+              "per_session": {
+                "session-1": 1.2478210580703597,
+                "session-2": 1.3053127281785992,
+                "session-3": 1.2861517664375668
+              },
+              "leave_one_session_out": {
+                "session-1": 1.2956968283901695,
+                "session-2": 1.2668414494462938,
+                "session-3": 1.2762432015836667
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 1.285945030409853,
+              "ci95": [
+                1.2758196404905602,
+                1.296150972662758
+              ],
+              "per_session": {
+                "session-1": 1.2471455125559388,
+                "session-2": 1.3154275990586126,
+                "session-3": 1.2962331840032044
+              },
+              "leave_one_session_out": {
+                "session-1": 1.305795123690327,
+                "session-2": 1.2714524759721428,
+                "session-3": 1.2808316154975958
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": 0.004676821741680068,
+            "ci95": [
+              -0.003883011003605767,
+              0.012863148528503076
+            ]
+          }
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 1.0059126481709841,
+              "ci95": [
+                1.0003146650217782,
+                1.0120664143550346
+              ],
+              "per_session": {
+                "session-1": 1.0048950020675842,
+                "session-2": 1.0057093328786137,
+                "session-3": 1.0071348871649806
+              },
+              "leave_one_session_out": {
+                "session-1": 1.006421857617108,
+                "session-2": 1.0060143212300654,
+                "session-3": 1.0053020850184502
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 1.21105504821049,
+              "ci95": [
+                1.204554967949324,
+                1.2179694375581605
+              ],
+              "per_session": {
+                "session-1": 1.1879738707207155,
+                "session-2": 1.22181611043207,
+                "session-3": 1.2237111500963236
+              },
+              "leave_one_session_out": {
+                "session-1": 1.2227632631474683,
+                "session-2": 1.2057101109404482,
+                "session-3": 1.2047761676008184
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 1.2095641911365942,
+              "ci95": [
+                1.2029258530841973,
+                1.2162983777717828
+              ],
+              "per_session": {
+                "session-1": 1.1958982179277262,
+                "session-2": 1.2221666163004028,
+                "session-3": 1.2107713281974375
+              },
+              "leave_one_session_out": {
+                "session-1": 1.2164556289880066,
+                "session-2": 1.203311794053936,
+                "session-3": 1.2089610739988328
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": 0.0071270353060885,
+            "ci95": [
+              -0.0003076499542519314,
+              0.014969128138741721
+            ]
+          }
+        }
+      ],
+      "per_article_mean_log_ratios": [
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.024133085743960957
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.007905542264709508
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.01340845494943072
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.0037065224542755207
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.009030211536057613
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.002398567960257977
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.009618815406738826
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.03702939811201776
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.011689676349596244
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.009414344092440588
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.029947882232700267
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.010014782622308802
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.019820801906039336
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 0.018499065939059745
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.010607918228325755
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.021880779043293944
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.027895898068094605
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.002626478804477753
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.0033647736750398653
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.005293525301175081
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.014143159037491826
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.0032673942959169813
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.004918309652675557
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.007945484177531806
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.00037857528559181314
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.0056536499828425514
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.007124354053917187
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.008845765654613614
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.001637338397281159
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.011219934305644275
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.015607258825382714
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.04623913821228202
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.06154284731624051
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": -0.034766340155656945
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.042305907335022784
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.002461446202376427
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.047012354216376624
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.05028727705765934
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.02184259184564522
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.03384373171683844
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.012824611368558914
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.03425930462042152
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.045046401614022895
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.017911961441050474
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.03517767103872341
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.03347208654982272
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.06264558211437786
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.0324112351917648
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.00636979184631848
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.06646054693635242
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.024148439861322705
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.02671069559896316
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.0326370566350227
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.02092238789402447
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.04507960700294155
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.043147443641935734
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.03454916968668683
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.006321820344175436
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.05389310690350527
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.046810390707041544
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.00605811258093248
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.026024447349477287
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.06365378375547652
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": -0.0453360969911946
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.05046263613481955
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.0226816258747056
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.04816562739895694
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.06511371063182403
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.008571248647906737
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.02940545724933331
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.0007500963371046242
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.056755304219162805
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.06290964510165321
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.017817460009855932
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.03156928684578501
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.03860030065248314
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.07763725004818435
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.038569156631145504
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.017283182935797992
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.033122229054154094
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.03910239189119004
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.03264001696754035
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.041099764692734214
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.02446160394100518
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.04301560486570949
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.036673268035953416
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.03556728756959122
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.03046649231131494
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.05721495015159097
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.06431445749353071
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.002697546758202992
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.0017649569650163104
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.0028053285677092535
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.006645814080842014
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.007092112954533106
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.00040750314337814814
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.010223398314439523
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.006493108529033546
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.02776709494009373
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.003198595612114807
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.0020419539547149256
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.009401850639092742
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.01894305357245277
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.0016719192176152965
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.008038765007966436
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.011594802000257066
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.008267182251364094
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.02099422896008092
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.009329297829099638
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.014968665515569446
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.027122738783178585
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.013458547342098268
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.004937367519070022
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.012878309806750879
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.0004882344524071106
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.045880404353155664
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.014804375786847354
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.0065076816370733545
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.003361394984527611
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.045894580542025505
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.00578879343109183
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.0011708079323673292
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.022079609342925317
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": -0.008152283658152805
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.010021234199489661
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.00578272605296231
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.012351119020616199
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.00903803499818993
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.1536211605080415
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.005623604270886591
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.007052925555394811
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.019696804405517986
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.02725678968168692
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.0062296411402327076
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.012505045926808801
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.0585767481438525
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.0012758773752349604
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.015896070759015682
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.010546364930299012
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.00017788724991367466
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.0321775382200385
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.021807836345611745
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.013397857678834993
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.012354210081443094
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.008540779010664168
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.055248874272094885
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.028379025167554233
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.0012114142512072116
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.0014704658300194091
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.012143836788498076
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.002372524883336054
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.0061448961126425545
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.025118491401070638
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": -0.0035868233860164266
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.015304484573345436
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.009869154508333908
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.009500255189515057
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.003569459562815381
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.04512731378212028
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.00816106094864854
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.0033696998531839075
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.012822128427685625
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.009128120788305875
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.010658321416857214
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.007191886111553689
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.022582585680795648
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.0033399162744733035
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.015562876958102212
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.013776930072109181
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.009786754910096446
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.03392343654554963
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.04913029377261141
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.0031010330994993528
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.001981556295661962
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.04138945465999483
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.028695161547285814
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.028566375467323202
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.005094046273952007
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.011980703334354683
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.04121668040430423
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.002828559227734999
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.05089933643398267
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.01266867169747677
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.02389583081075404
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.031675931681097516
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.017292497332598886
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.004934437634935371
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.01153307693540795
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.0005110225112050955
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.020687382529160196
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.015930669059382344
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.02172396763626504
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.008526982237882877
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.041572521243682777
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.00700666816494104
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.010985003518406679
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.03719867185870897
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.02669463722610858
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.033515014990274324
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.020266825362762746
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.011442664873407294
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.002618796605937818
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.00027649498116744483
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.03963919920592789
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.017460397365459488
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.00857806055281071
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.03802076938759665
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.0005980605517359149
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.01594051442413841
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.04620313009091811
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.025601565667652693
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.041060460759848004
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.008441711758440532
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.019655133628487264
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.015155457998874291
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.03776143903861263
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.028712382818600737
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.014109413506778884
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.009291910749152657
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.019508083027633964
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.011664771252103459
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.025760445395119427
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.016887572174156585
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -7.11744846797734e-05
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.0013618273738292463
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.01914407926979017
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.014113359798547128
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.015903171145398423
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.01580979787768966
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.026192193078365986
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.007836901794361197
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.001162125487977442
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.008432929549864155
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.018804264371789604
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.020128165194850476
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.02169497675440435
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.039421339456829886
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.01086057489684205
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.017309556337735028
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.038084872087240505
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.01544633986075764
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.014480775143743041
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.04070141092395347
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.020713996280233484
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.027390644225062235
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.01799855824875768
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.025239359030282196
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.01954379442393751
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.0009379124689984098
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.00236101246995815
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.006030794527500977
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.04350689256753748
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.02416502460762365
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.027717015397052583
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.0005993588206889439
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.024608588956488948
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.055108863044590846
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.019500541256592355
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.03145811209420272
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.019114565375028567
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.0003862628083938369
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.02577222747087467
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.0127123354364206
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.0101638693032666
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.004027309900648565
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.002618104646806653
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.05586024011223787
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.027666647626280193
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.020439205573407206
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.04811199666794056
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.013192580087837814
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.019160694747533246
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.021393131702508672
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.007883901525515965
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.011093659112095535
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.007981640994327412
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.00212615422359543
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.004046230925149515
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.006813621311765204
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.0012214462107571894
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.010812078312139985
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.032270842030108195
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.022675725643929723
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.0009061284487744148
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.004761228288749276
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.058189274971553795
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.015018297241219836
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.01917519458644375
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.016827178312542754
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.004895932893825613
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.024062510270733778
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.03073638169795584
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.006140498781631234
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.03225860950581036
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.006608723806849094
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.034757045759701344
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.017136356546955795
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.003005210663957862
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.005949556242097295
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.007888086370064525
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.010561945251325344
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.023212229173762908
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.007209262161732493
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.011325722054193877
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": 0.00020013475110796167
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.02299486587957178
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.01583740192312594
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.00815639393858283
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.0011401039686672147
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.0009211569886930724
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.015097751017024602
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.032499341668882326
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.0015634800117877857
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.03510891475837191
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.03633070511917529
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.017661922465099487
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.0006161242761029058
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.0019268668963252748
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.005463452896745913
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.003425288778955369
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.020912573834374847
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.0071622012792725885
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.016693448598022968
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.014236730601555142
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.011614754056458032
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": -0.004275236422925026
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.011169958656240042
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": -0.0010203744591959808
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.011959596390222739
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.01383231458913156
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": -0.004850447741511227
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.015994417809592036
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": -0.006782729432378267
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.01680766987345852
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.010544510857768329
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.003704236643555401
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.0117280663822756
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.0036255488884790452
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.02870051705428218
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": -0.0077075732211913635
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": -0.014295574320224881
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": -0.019050891838241896
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": -0.027470085077072437
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.02703560155828748
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.021865277144579573
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": -0.015862583051613303
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": -0.005044735504243233
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": -0.0011847040031601637
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": -0.05471365123074748
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.0058447953803237715
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.029252826916080485
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.0004758694575255795
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": -0.017601734877059128
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.024211757641092378
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": -0.00031177874144682274
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.018107048766141734
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.039599280579293884
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.007942850576859124
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.005457685409007915
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": -0.0013320495410260459
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.026300604519178983
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": -0.0033781291376840613
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.0023745653229568634
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.02159991991837745
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": 0.011710633147364362
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.050006186781112495
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": -0.0050150133232756905
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.03338869524612894
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": -0.0033725871642964005
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.011513476973379184
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.012347334475717965
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.016914276472214038
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.005859375285733728
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": -0.0033662373523216382
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.01770864788099567
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.03442236391214314
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.0014613731868554183
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.03068409290294732
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.005252985145119723
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": -0.02852171225651808
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": -0.0193180144754606
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": -0.004617792678619703
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.002047186772451493
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": -0.0002517801706382287
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.003575040101403056
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.056237223790504186
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": 0.026474204281782928
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.0024135688995589647
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.02402540233209015
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B10/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.009734370206113478
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.23451796199276062
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.23277089785269492
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.24324850663641676
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.2619549224639393
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": 0.2430934142047276
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.25587404028827637
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": 0.19457677435456203
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.25715424828591826
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.2596321653178789
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.23698847121034708
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.2869487683867162
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.2646788054391898
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.19798143962174974
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 0.2542634986738705
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.2511128582482825
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.22928565243624197
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.24515127081978264
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.253981820687817
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.25476925586797217
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.21261411981824943
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.24504700578399216
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": 0.2492864096644248
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.24981816016445438
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.25036374926163224
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.24918791525531922
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.2775296205272019
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": 0.2635986041175871
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.23924865933216577
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.24054682628649396
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B01/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.2597357611681869
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.2569931121006996
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.24673127382943394
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.25247979755710565
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.2553661202471894
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": 0.2619567239596264
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.2932709490223934
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": 0.23827796213175959
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.2820735584490068
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.26739147067239954
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.23402097275247993
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.2498072453017713
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.24230223615376964
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.23270395820201442
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 0.26185024573406757
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.24788310903160093
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.2830094595079129
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.2572585834099464
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.27204243821223134
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.2619530742241763
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.1973512331515858
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.2556255751729122
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": 0.21525374989540347
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.24158202586623334
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.22216741815741792
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.25513492835597357
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.299952375498719
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": 0.23998489985094726
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.23819401074340193
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.21698090259756456
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparison": "B11/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.2652169984598414
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.008096000440570522
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.0027063917346116795
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.0046657487170573475
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": -0.010515897305911551
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": -0.005987610185105877
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": -0.014870004411768216
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": 0.02547066612284615
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": -0.01372671362040319
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.005554962431986357
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.0019876346201985863
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.0028195966735138126
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.04612920884821977
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.0012209879632775731
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 0.004651639821773056
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": -0.0007423618900030997
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.015219360037610692
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.00843728824006011
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.0038485327862014186
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.014949541473461848
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.0007002128406972778
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.014034955513073313
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": 0.015323006206443885
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.054878935146533046
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.003196459318009231
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.012986280657467182
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.007332835480152848
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": -0.015088255932791644
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.0037523698158192426
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": -0.031081856823306674
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B10/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.010907197187087056
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.18443939826895187
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.19491471388394702
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.19463272546233015
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.1814441694471658
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": 0.1918628129688662
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.2018012402400863
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": 0.23010177639683557
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.20402474550916727
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.19052614710335933
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.1877330397032163
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.17585944148236457
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.2217014618926907
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.19865133549985195
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 0.19211312042243356
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.16772049169499034
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.18951989123156057
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.18801643186255945
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.17859195299199548
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.18771044863665354
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.18846691216125475
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.21780752960951086
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": 0.19238299403010387
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.21364174320330243
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.17958338917038455
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.18482529594715977
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.18610530446477724
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": 0.17704779938380463
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.1894717818303656
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.15450779970877873
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B01/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.19955171656270662
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-00",
+          "mean_log_ratio": 0.18999428249790326
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 0.17126738869328118
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-02",
+          "mean_log_ratio": 0.2105788435083522
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-03",
+          "mean_log_ratio": 0.1878480296640345
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-04",
+          "mean_log_ratio": 0.1848982408024071
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-05",
+          "mean_log_ratio": 0.19557315017694052
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-06",
+          "mean_log_ratio": 0.20892123024823125
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 0.18609660500000877
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-08",
+          "mean_log_ratio": 0.18205442125300006
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 0.1890542557798612
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-10",
+          "mean_log_ratio": 0.17634132671109692
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-11",
+          "mean_log_ratio": 0.22623765688368955
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-12",
+          "mean_log_ratio": 0.19927754064333358
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 0.18417055300417182
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-14",
+          "mean_log_ratio": 0.19200473354467282
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-15",
+          "mean_log_ratio": 0.17666905268462774
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-16",
+          "mean_log_ratio": 0.19901324251486605
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-17",
+          "mean_log_ratio": 0.19179558986070608
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-18",
+          "mean_log_ratio": 0.21519411604391483
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-19",
+          "mean_log_ratio": 0.1833400881629648
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-20",
+          "mean_log_ratio": 0.2058822748959418
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-21",
+          "mean_log_ratio": 0.16209929900315886
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-22",
+          "mean_log_ratio": 0.21036680132642238
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 0.1887987431177598
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 0.19483000587071078
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-25",
+          "mean_log_ratio": 0.19967464869157492
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-26",
+          "mean_log_ratio": 0.1785501630373774
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-27",
+          "mean_log_ratio": 0.1874405709340834
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-28",
+          "mean_log_ratio": 0.14938483173640124
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparison": "B11/B00",
+          "doc_id": "formal-29",
+          "mean_log_ratio": 0.18044597720440644
+        }
+      ],
+      "secondary_seed_sensitivity": [
+        {
+          "L": 32,
+          "O": 32,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9983956320007417,
+              "ci95": [
+                0.9931934165347087,
+                1.003530423373873
+              ],
+              "per_session": {
+                "session-1": 0.9984089820981701,
+                "session-2": 0.9994309710233512,
+                "session-3": 0.9973480294259707
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9983889570189686,
+                "session-2": 0.9978783647603545,
+                "session-3": 0.9989198458619238
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.9664436479217278,
+              "ci95": [
+                0.9606795619518906,
+                0.9725703769401856
+              ],
+              "per_session": {
+                "session-1": 0.9652775806801142,
+                "session-2": 0.972451050319643,
+                "session-3": 0.9616336204634115
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9670272096700927,
+                "session-2": 0.9634538778071221,
+                "session-3": 0.9688576764326022
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9625511386060409,
+              "ci95": [
+                0.9562852350685145,
+                0.9688882575349212
+              ],
+              "per_session": {
+                "session-1": 0.9483695505152013,
+                "session-2": 0.97578431320808,
+                "session-3": 0.9636958806861957
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9697212605057369,
+                "session-2": 0.9560020027174203,
+                "session-3": 0.9619792775922625
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": 0.002430139496939919,
+            "ci95": [
+              -0.003276352938498027,
+              0.008137458781919495
+            ]
+          }
+        },
+        {
+          "L": 32,
+          "O": 128,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9987663114000104,
+              "ci95": [
+                0.9927837457461658,
+                1.0047357082254593
+              ],
+              "per_session": {
+                "session-1": 0.9955673409957624,
+                "session-2": 1.0024424506965304,
+                "session-3": 0.9983011336530567
+              },
+              "leave_one_session_out": {
+                "session-1": 1.000369649155898,
+                "session-2": 0.996933300248331,
+                "session-3": 0.9989989815516431
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.9867753162771591,
+              "ci95": [
+                0.9740454441600859,
+                0.9965907455455861
+              ],
+              "per_session": {
+                "session-1": 0.9929782955919809,
+                "session-2": 0.9784914031236854,
+                "session-3": 0.9889129443983848
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9836883726727437,
+                "session-2": 0.9909435352317283,
+                "session-3": 0.9857082355977164
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9900527890358617,
+              "ci95": [
+                0.9835097471718753,
+                0.99694337005005
+              ],
+              "per_session": {
+                "session-1": 0.9885124296781905,
+                "session-2": 0.992862177757249,
+                "session-3": 0.988789743988156
+              },
+              "leave_one_session_out": {
+                "session-1": 0.990823868586195,
+                "session-2": 0.9886510771099216,
+                "session-3": 0.9906849164443747
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": -0.004550343749793825,
+            "ci95": [
+              -0.01829702906830202,
+              0.006641649188068251
+            ]
+          }
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9882211484064166,
+              "ci95": [
+                0.9808372633010933,
+                0.9957849546327758
+              ],
+              "per_session": {
+                "session-1": 0.9990791051055218,
+                "session-2": 0.9869212299537973,
+                "session-3": 0.9787686801578911
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9828365019990256,
+                "session-2": 0.9888717495597994,
+                "session-3": 0.9929815603685099
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.9872843831072258,
+              "ci95": [
+                0.9813757588270886,
+                0.9934675975236117
+              ],
+              "per_session": {
+                "session-1": 0.9798622568712159,
+                "session-2": 0.9975147516979685,
+                "session-3": 0.9845605852028719
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9910165022239789,
+                "session-2": 0.9822086117741644,
+                "session-3": 0.9886491065393738
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9862081699893962,
+              "ci95": [
+                0.9782873798312351,
+                0.994120269860404
+              ],
+              "per_session": {
+                "session-1": 0.9786636187685499,
+                "session-2": 0.995353442470288,
+                "session-3": 0.9846797829197136
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9900022281086204,
+                "session-2": 0.9816670920838882,
+                "session-3": 0.9869732529109924
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": -0.010758103216891189,
+            "ci95": [
+              -0.02106302915273979,
+              -0.00014165012199216775
+            ]
+          }
+        },
+        {
+          "L": 128,
+          "O": 128,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 0.9925267335069639,
+              "ci95": [
+                0.9861735888902512,
+                0.9988479075197816
+              ],
+              "per_session": {
+                "session-1": 0.9950180197010292,
+                "session-2": 0.9971535759343161,
+                "session-3": 0.9854478419978137
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9912834304803418,
+                "session-2": 0.9902213693226971,
+                "session-3": 0.9960852255022976
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 0.992487775307208,
+              "ci95": [
+                0.9874525255899677,
+                0.9974666356547165
+              ],
+              "per_session": {
+                "session-1": 0.9931907651091925,
+                "session-2": 0.9941280623170359,
+                "session-3": 0.9901488616066941
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9921364670217911,
+                "session-2": 0.9916686469941199,
+                "session-3": 0.9936593031966117
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 0.9942916653447905,
+              "ci95": [
+                0.9877126486752008,
+                1.0008641168876757
+              ],
+              "per_session": {
+                "session-1": 0.9957796936865748,
+                "session-2": 1.0008008664667958,
+                "session-3": 0.9863486589501093
+              },
+              "leave_one_session_out": {
+                "session-1": 0.9935484852364435,
+                "session-2": 0.9910529579581021,
+                "session-3": 0.9982871231522344
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": -0.009317225361296068,
+            "ci95": [
+              -0.017039280851377108,
+              -0.001754762958452865
+            ]
+          }
+        },
+        {
+          "L": 512,
+          "O": 32,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 1.0097189066576187,
+              "ci95": [
+                1.0029296990092555,
+                1.016715377510406
+              ],
+              "per_session": {
+                "session-1": 1.0049315386197184,
+                "session-2": 1.00899060262309,
+                "session-3": 1.015261382906042
+              },
+              "leave_one_session_out": {
+                "session-1": 1.0121211363064793,
+                "session-2": 1.0100832557888244,
+                "session-3": 1.0069590253564733
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 1.2795375455863034,
+              "ci95": [
+                1.2703238489394106,
+                1.2882514419115219
+              ],
+              "per_session": {
+                "session-1": 1.2478210580703597,
+                "session-2": 1.3053127281785992,
+                "session-3": 1.2861517664375668
+              },
+              "leave_one_session_out": {
+                "session-1": 1.2956968283901695,
+                "session-2": 1.2668414494462938,
+                "session-3": 1.2762432015836667
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 1.285945030409853,
+              "ci95": [
+                1.2756460771908356,
+                1.2963192554785057
+              ],
+              "per_session": {
+                "session-1": 1.2471455125559388,
+                "session-2": 1.3154275990586126,
+                "session-3": 1.2962331840032044
+              },
+              "leave_one_session_out": {
+                "session-1": 1.305795123690327,
+                "session-2": 1.2714524759721428,
+                "session-3": 1.2808316154975958
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": 0.004676821741680068,
+            "ci95": [
+              -0.0036212384331275023,
+              0.012931211706981088
+            ]
+          }
+        },
+        {
+          "L": 512,
+          "O": 128,
+          "comparisons": {
+            "B10/B00": {
+              "paired_geometric_speedup": 1.0059126481709841,
+              "ci95": [
+                1.0003250934744858,
+                1.0121942075174468
+              ],
+              "per_session": {
+                "session-1": 1.0048950020675842,
+                "session-2": 1.0057093328786137,
+                "session-3": 1.0071348871649806
+              },
+              "leave_one_session_out": {
+                "session-1": 1.006421857617108,
+                "session-2": 1.0060143212300654,
+                "session-3": 1.0053020850184502
+              }
+            },
+            "B01/B00": {
+              "paired_geometric_speedup": 1.21105504821049,
+              "ci95": [
+                1.2046621532337947,
+                1.2178123145667932
+              ],
+              "per_session": {
+                "session-1": 1.1879738707207155,
+                "session-2": 1.22181611043207,
+                "session-3": 1.2237111500963236
+              },
+              "leave_one_session_out": {
+                "session-1": 1.2227632631474683,
+                "session-2": 1.2057101109404482,
+                "session-3": 1.2047761676008184
+              }
+            },
+            "B11/B00": {
+              "paired_geometric_speedup": 1.2095641911365942,
+              "ci95": [
+                1.202736890696584,
+                1.216303479423992
+              ],
+              "per_session": {
+                "session-1": 1.1958982179277262,
+                "session-2": 1.2221666163004028,
+                "session-3": 1.2107713281974375
+              },
+              "leave_one_session_out": {
+                "session-1": 1.2164556289880066,
+                "session-2": 1.203311794053936,
+                "session-3": 1.2089610739988328
+              }
+            }
+          },
+          "interaction_log_latency": {
+            "estimate": 0.0071270353060885,
+            "ci95": [
+              -0.00020629056891517894,
+              0.015047588128418502
+            ]
+          }
+        }
+      ],
+      "secondary_scope": "Sensitivity only; does not replace the preregistered seed, intervals or result"
+    },
+    "mechanism": {
+      "status": "PASS",
+      "rows": 72,
+      "source_hashes": {
+        "results/mechanism-formal-v1/accepted_sessions.json": "cdb57e0f6fca0cd34c13f5a80177e3a8c7ab0791178999111f600c8e846e735e",
+        "results\\mechanism-formal-v1\\session-1-attempt-1\\raw.jsonl": "99d41d0af21778f1dff1510cc365a87e7f882ed3b08ab16cc8684c892396ff71",
+        "results\\mechanism-formal-v1\\session-1-attempt-1\\report.json": "ff730743cd117dbd084ff578e60f9d6b7aef970008a710fb6a2da1c3ce33cd19",
+        "results\\mechanism-formal-v1\\session-2-attempt-1\\raw.jsonl": "1240cca5c27d585984cd0210a55285d170744871702b4f5e22791ceab301ad17",
+        "results\\mechanism-formal-v1\\session-2-attempt-1\\report.json": "9c438e958cdbfb12c05db8315656412ae2fcceaa30916cb115ef081f5e48c392",
+        "results\\mechanism-formal-v1\\session-3-attempt-1\\raw.jsonl": "681ce4791520d4c9f8fe1e9a12508c9a27ed89e7c6836d5401439247defbc804",
+        "results\\mechanism-formal-v1\\session-3-attempt-1\\report.json": "b0159f80cdeadb855038071ce0a1dc05bca3c3d6b86f5924d5eb94bb8fe0d946"
+      },
+      "reference_sha256": "6bb5d8e24f238d5e4baafa2787e08f25538e156865b5a8f77a9a032a017e1f9c",
+      "numerical_values_compared": 22,
+      "max_relative_error": 5.461065901764015e-16,
+      "discrepancies": [],
+      "primary_results": [
+        {
+          "L": 32,
+          "O": 32,
+          "ci95": [
+            26.535090406663237,
+            26.834495403051466
+          ],
+          "per_session": {
+            "session-1": 26.67009226793442,
+            "session-2": 26.577715641672718,
+            "session-3": 26.78960079631889
+          },
+          "leave_one_session_out": {
+            "session-1": 26.683447905368066,
+            "session-2": 26.729779742058362,
+            "session-3": 26.623863890020452
+          },
+          "paired_geometric_speedup_B00_over_A": 26.6789952832633
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "ci95": [
+            38.92547293198679,
+            39.53190331599248
+          ],
+          "per_session": {
+            "session-1": 38.99536901587073,
+            "session-2": 39.68437830306742,
+            "session-3": 39.071046852995906
+          },
+          "leave_one_session_out": {
+            "session-1": 39.3765184343558,
+            "session-2": 39.03318959384372,
+            "session-3": 39.3383651934537
+          },
+          "paired_geometric_speedup_B00_over_A": 39.24905647849712
+        }
+      ],
+      "per_article_mean_log_ratios": [
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 3.2748529909248094
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 3.2849256849177464
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 3.284961257250457
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 3.2848329591638006
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 3.276362225135436
+        },
+        {
+          "L": 32,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 3.2973242563461818
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-01",
+          "mean_log_ratio": 3.675720552386212
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-07",
+          "mean_log_ratio": 3.66290601795642
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-09",
+          "mean_log_ratio": 3.6694935264469755
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-13",
+          "mean_log_ratio": 3.652727299289774
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-23",
+          "mean_log_ratio": 3.6767741126244253
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "comparison": "B00/A",
+          "doc_id": "formal-24",
+          "mean_log_ratio": 3.6819429223466584
+        }
+      ],
+      "secondary_seed_sensitivity": [
+        {
+          "L": 32,
+          "O": 32,
+          "ci95": [
+            26.535090406663237,
+            26.834495403051466
+          ],
+          "per_session": {
+            "session-1": 26.67009226793442,
+            "session-2": 26.577715641672718,
+            "session-3": 26.78960079631889
+          },
+          "leave_one_session_out": {
+            "session-1": 26.683447905368066,
+            "session-2": 26.729779742058362,
+            "session-3": 26.623863890020452
+          },
+          "paired_geometric_speedup_B00_over_A": 26.6789952832633
+        },
+        {
+          "L": 128,
+          "O": 32,
+          "ci95": [
+            38.92781166120764,
+            39.53190331599248
+          ],
+          "per_session": {
+            "session-1": 38.99536901587073,
+            "session-2": 39.68437830306742,
+            "session-3": 39.071046852995906
+          },
+          "leave_one_session_out": {
+            "session-1": 39.3765184343558,
+            "session-2": 39.03318959384372,
+            "session-3": 39.3383651934537
+          },
+          "paired_geometric_speedup_B00_over_A": 39.24905647849712
+        }
+      ],
+      "secondary_scope": "Sensitivity only; does not replace the preregistered seed, intervals or result"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "main_results_accepted": true,
+  "reviewed_at_utc": "2026-12-05T16:44:22.706608+00:00",
+  "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+  "accepted_sessions_sha256": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+  "rows": 2160,
+  "warmup_rows": 144,
+  "accepted_attempts": [
+    "session-1-attempt-1",
+    "session-2-attempt-1",
+    "session-3-attempt-2"
+  ],
+  "evidence_sha256": {
+    "docs/reviews/2026-12-06/main-data-review.json": "409999b138e1ba709d25c366c8dc262ce79e993a5ff00ad481f2695a564ff760",
+    "evidence/verification/main-formal-completion/power-events-session3-attempt2.json": "0ba296226bb590d8ede9e8bdfe9dbe1779091791b49d6d8d0c81dd668b3ba1d8",
+    "docs/reviews/2026-12-05/sleep-recovery-acceptance.json": "3f26702e5770fd329f2ed1a57854878ce131581d49e92bebca596b2868d89787",
+    "evidence/launches/main-formal-v1-session3-attempt2-keepawake/release.json": "c490ce9a19518061d71610017e3c4601018d226ccb2a6e90c7a664e179f5dca2"
+  },
+  "excluded": "Entire session-3-attempt-1, all223rows retained; none used in accepted dataset",
+  "checks": [
+    "All three complete sessions, exact schedule and hashes, token pairing, cooldown and reviewed resume passed",
+    "Power-event checks passed across all accepted session bounds; interrupted attempt positive control detected",
+    "Three fresh benchmark processes; runner and wrapper ended, no lock"
+  ],
+  "limits": [
+    "This accepts dataset integrity and protocol adherence, not performance conclusions",
+    "SingleCPU environment; later third session uses additional idle sleep inhibitor; disclose and report sensitivity",
+    "Formal statistical analysis and E2/memory/report remain pending"
+  ],
+  "next": "E2 only via reviewed wrapper and >=600s cross-study cooling"
+}

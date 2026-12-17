@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "identity": {
+    "exe_hash": "20c55f6024043355ddb76b6327a528e711701c50cb8bd8882aef17e0d9dc89f6",
+    "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "tile": 32,
+    "kernel_id": "decode-fallback-v2",
+    "scope": "cold five-token prefill and following 15 decodes; operator new/new[] calls, not warm full-request or OS allocation counts; no workspace growth instrumentation"
+  },
+  "rows": [
+    {
+      "variant": "B00",
+      "prefill_new_calls": 5599,
+      "decode_new_calls": 12660,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    },
+    {
+      "variant": "B10",
+      "prefill_new_calls": 5599,
+      "decode_new_calls": 12534,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    },
+    {
+      "variant": "B01",
+      "prefill_new_calls": 5599,
+      "decode_new_calls": 12660,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    },
+    {
+      "variant": "B11",
+      "prefill_new_calls": 5599,
+      "decode_new_calls": 12534,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    }
+  ]
+}

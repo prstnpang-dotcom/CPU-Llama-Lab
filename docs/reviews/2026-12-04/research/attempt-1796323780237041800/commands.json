@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "scripts/export_weights.py",
+      "--out",
+      "docs/reviews/manifest-cases/wrong-schema",
+      "--verify-only"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 61, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 38, in main\n    verify_export(pathlib.Path(a.out)); return\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 11, in verify_export\n    raise ValueError('unsupported manifest schema/type')\nValueError: unsupported manifest schema/type\n"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "EXPECTED_REJECTION",
+  "stage": "long-pilot",
+  "exit_code": 1,
+  "error": "ValueError: selected tile scope",
+  "reason": "review authorization used plural allowed_tiles instead of frozen runner singular allowed_tile",
+  "measurements_started": false,
+  "authorization_sha256": "c2d9a6ad6562948c641892a8099ff5d05bd075ab2daa313e33ca7e5a80d5866e",
+  "repair": "request corrected authorization; frozen code unchanged"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "LAUNCH_VERIFIED_NOT_RESULT_ACCEPTANCE",
+  "checked_at_utc": "2026-12-05T16:48:33.601750+00:00",
+  "runner_pid": 83412,
+  "server_pid": 32260,
+  "awake_wrapper_pid": 70236,
+  "cross_study_cooldown_seconds": 1859.9712831,
+  "checks": [
+    "All three live processes independently observed",
+    "Actual runner lock+creation matched; wrapper HELD/no release",
+    "Original launcher enforced600s cooldown and no competing execution",
+    "Main2160rows independently accepted beforeE2"
+  ],
+  "pending": [
+    "72measurements plus24warmups across3sessions",
+    "Power events and data review aftercompletion",
+    "Memory,statistics,report,CV"
+  ]
+}

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\run_experiments.py", line 162, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\run_experiments.py", line 138, in main
+    request_wall_start=time.monotonic();value=client.request(r['variant'],tile,r['O'],ids);tokens=value.pop('tokens');record.update(value,status='ok',correctness_status='PASS',numeric_gate_pass=True,token_equivalence='PENDING',token_output_hash=token_hash(tokens),load_ms=client.ready['load_ms'],warmup_count=2)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\persistent_benchmark.py", line 26, in request
+    self.process.stdin.write(command+'\n');self.process.stdin.flush();result=self.receive()
+                                                                             ^^^^^^^^^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\persistent_benchmark.py", line 20, in receive
+    if line is None:raise RuntimeError('resident process terminated')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: resident process terminated

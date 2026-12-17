@@ -1,0 +1,7 @@
+test_missing_matrix_or_stale_file (test_formal_gate.FreezeTests.test_missing_matrix_or_stale_file) ... ok
+test_valid_main_and_mechanism (test_formal_gate.FreezeTests.test_valid_main_and_mechanism) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.193s
+
+OK

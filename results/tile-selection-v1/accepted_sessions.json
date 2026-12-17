@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "freeze_sha256": null,
+  "accepted_sessions": {
+    "tile-selection-session": {
+      "raw": "results\\tile-selection-v1\\tile-selection-session-attempt-1\\raw.jsonl",
+      "report": "results\\tile-selection-v1\\tile-selection-session-attempt-1\\report.json"
+    }
+  }
+}

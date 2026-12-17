@@ -1,0 +1,19 @@
+{
+    "status":  "RELEASED",
+    "reason":  "runner_exited",
+    "detail":  null,
+    "acquired_utc":  "2026-12-05T20:49:50.4229602Z",
+    "released_utc":  "2026-12-05T20:57:13.9456241Z",
+    "held_seconds":  443.521,
+    "acquire_thread_id":  77520,
+    "release_thread_id":  77520,
+    "clear_call_returned_hex":  "0x80000001",
+    "last_error":  0,
+    "system_state_after_release":  {
+                                       "ntstatus":  0,
+                                       "flags_hex":  "0x0",
+                                       "system_required_bit":  false,
+                                       "display_required_bit":  false
+                                   },
+    "note":  null
+}

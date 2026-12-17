@@ -1,0 +1,797 @@
+{
+  "schema_version": 1,
+  "dataset": "Salesforce/wikitext",
+  "config": "wikitext-2-raw-v1",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "license_from_card": [
+    "cc-by-sa-3.0",
+    "gfdl"
+  ],
+  "source_files": {
+    "README.md": "d5aabf145d341366745ac703b5844c442c143943b6c77929481395c822b1c28c",
+    "test.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "train.parquet": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation.parquet": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+  },
+  "tokenizer_sha256": {
+    "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "tokenizer_config.json": "a27f638bd2831f5c3dea654a75838930f2b11fbe550c4d4e1d5d7bd07157b2ee"
+  },
+  "normalization": "NFC plus whitespace collapse; exclude top-level title, retain section headings; no BOS; add_special_tokens=False",
+  "selection": "sha256(20261203|split|article_id); article_id=row_start:casefolded normalized title; unique title/doc hashes; test first then validation if needed",
+  "counts": {
+    "train": {
+      "articles": 629,
+      "eligible": 600
+    },
+    "test": {
+      "articles": 62,
+      "eligible": 58
+    },
+    "validation": {
+      "articles": 60,
+      "eligible": 60
+    }
+  },
+  "formal_performance_observed": false,
+  "development": [
+    {
+      "article_id": "19436:eva perón",
+      "title": "Eva Perón",
+      "title_hash": "40250a17ed16198f245a9ecc0efe92f3622181cef4cf92d15a275c7c169b6590",
+      "doc_hash": "8e010c1e967c272aaf1b7cae1b8a1d830966165ecff9d7555a165f372596949e",
+      "row_start": 19436,
+      "row_end_exclusive": 19604,
+      "split": "train",
+      "token_count": 12815,
+      "selection_hash": "00036eef9420b289bdeb62f6dd2e570757940f234e619c20518a7828fdfd9728",
+      "id": "development-00",
+      "private_file": "development-00.json",
+      "prefix_hashes": {
+        "32": "288ed84d068f9b73b03a372369665297d925144d0d47b87886d1136a466d2feb",
+        "128": "79c0507e4639413e515375d0e7e6c6076e0faffef15727285b129a93436673f8",
+        "512": "39468664db84958db91ee45331e772c52cf683d46c47f197294c2488aa22fbbb"
+      }
+    },
+    {
+      "article_id": "18772:yoko shimomura",
+      "title": "Yoko Shimomura",
+      "title_hash": "c78eb5afec9cf5e4fd30be7d9e82461cb0dc07c8def5578ba534a6b0846f6212",
+      "doc_hash": "447e36042970d0133612f739d7e716042cdd14fe03aad1a749635d13581493ef",
+      "row_start": 18772,
+      "row_end_exclusive": 18840,
+      "split": "train",
+      "token_count": 3022,
+      "selection_hash": "003632b832dd393a6c7e28cb49deac98eedefda4feb70c1f3b3346cb2d3c91db",
+      "id": "development-01",
+      "private_file": "development-01.json",
+      "prefix_hashes": {
+        "32": "21a32b86ee8c2bdbda2e952a752801db06dc623fd33c3d3bd5a852f51fda53c4",
+        "128": "ca00a104c98998ed6fdd13fe4ea92bce92dbe78d90d5bd595c8af0fe37448944",
+        "512": "d1c7bea3031fb7a1c7138a1d38a50e3a5b622a52fec1f5c07721989f40360da2"
+      }
+    },
+    {
+      "article_id": "8106:old baltimore pike",
+      "title": "Old Baltimore Pike",
+      "title_hash": "62f997e9b6d1205434cfa987c2dd55b613a47239ea82dc3a48c365f5c2247d6e",
+      "doc_hash": "8d52876eb002b6e3ee3e671d334ebedc9c9a44c1c6fa532b140ea0fe089b4ec3",
+      "row_start": 8106,
+      "row_end_exclusive": 8125,
+      "split": "train",
+      "token_count": 771,
+      "selection_hash": "00461a5687a8048a1bbb595776f8b076051e24ada7accb1ac7096030daa03272",
+      "id": "development-02",
+      "private_file": "development-02.json",
+      "prefix_hashes": {
+        "32": "2bc7d34fe12df4927a8cbf400ef4f3827dcdd80194dec8e5336bd782f9a7b096",
+        "128": "7a1f4e83aba9c437b513e5b04cc51d648e0f3a631c7bfbf4af3feb4dbc48d511",
+        "512": "2f16f08dd62e8270886ef43fc214ce93b05c3bc189b411c4aa23991db21c77a2"
+      }
+    },
+    {
+      "article_id": "3733:nicole franklin",
+      "title": "Nicole Franklin",
+      "title_hash": "6fa86893be4b3a0f1e525a8b3eb6dc37c78762d31218eed0fc12fc394a193e8d",
+      "doc_hash": "c0aa9138b4b3dcb3eee9c1e2ba165a1ac8604a1f435cfe421f4a266039f1215b",
+      "row_start": 3733,
+      "row_end_exclusive": 3790,
+      "split": "train",
+      "token_count": 5671,
+      "selection_hash": "008b4710e8d27e6978221b67289deadec7f8e1a45e3c1913cdfeed95842d8b84",
+      "id": "development-03",
+      "private_file": "development-03.json",
+      "prefix_hashes": {
+        "32": "bf04fb02d41c4059649a6e1664a47c48413c442cebd1be2910141270c9f0db87",
+        "128": "969205961663b5dc3529e1165695d8d8cd47a3e819cb7f630c5365ec324511d8",
+        "512": "d39737cb4a335b033eb0435a1a546a191e16c5f150d433f13a4fae2841a1be43"
+      }
+    },
+    {
+      "article_id": "15239:the archaeology of ritual and magic",
+      "title": "The Archaeology of Ritual and Magic",
+      "title_hash": "c85461cf592365b72bd3262a644f8eb63bbc7738a339cf945382e113f713afbc",
+      "doc_hash": "89035799eac9756fcff8f34e4cbbcae0dcba9c67997abd5bef06ab294d2c24ad",
+      "row_start": 15239,
+      "row_end_exclusive": 15273,
+      "split": "train",
+      "token_count": 2488,
+      "selection_hash": "011c4625e109ad9441f21f4a853cef390dd0eb3cccb9929da0c1d73c2dd2cccb",
+      "id": "development-04",
+      "private_file": "development-04.json",
+      "prefix_hashes": {
+        "32": "1f94af6a0cff984eebc1cd471cd003558f8b6889bb7e5f2ad6351a3e9cd3ee24",
+        "128": "d26af87f1f5bca3d871c234d2a43909cce53f658b42523d04dab840f526e8dd3",
+        "512": "a5b82ff7084218a4eb4f05e3ce5b21727de065c327e09617430925944d3da7a1"
+      }
+    },
+    {
+      "article_id": "3475:joe nathan",
+      "title": "Joe Nathan",
+      "title_hash": "e8c242b3e090f1138769f0bec039c8e85974b21d9cb518ae44b636bc4a1210e4",
+      "doc_hash": "1cf6162f09e4ecd001c817182c0b12bef92433b160f8683f2fc3ba224aa9395a",
+      "row_start": 3475,
+      "row_end_exclusive": 3571,
+      "split": "train",
+      "token_count": 5477,
+      "selection_hash": "028a7f5dd9fd1135ac899b2aea9c34513b4a1949d092543af5fb1fd365dede98",
+      "id": "development-05",
+      "private_file": "development-05.json",
+      "prefix_hashes": {
+        "32": "ede4422ca13106eb2555e507ddb2808025af24dd88737ca439258f642785f8ea",
+        "128": "8c2226c147cdeec41661db95a70ccc8a59d6a80e889ea60da75adae0ebbe378d",
+        "512": "a4a88855bbcf4cb52e215bd63675c3eab976ea4a0fcc9427053d3bed62a01815"
+      }
+    },
+    {
+      "article_id": "25197:languedoc @-@ roussillon wine",
+      "title": "Languedoc @-@ Roussillon wine",
+      "title_hash": "6ab9450ab9e4264b8a8cfe6698fd8405b1f4e55c4b2008a47f209ca6b80be462",
+      "doc_hash": "d2ec4ff92b426cbbd02f71d0395456365ecd0aa0a587d47444421c43d4ff784a",
+      "row_start": 25197,
+      "row_end_exclusive": 25248,
+      "split": "train",
+      "token_count": 2931,
+      "selection_hash": "0348c615da1096978651905375922ea6843e68ec733b06c0806f53b24279dad8",
+      "id": "development-06",
+      "private_file": "development-06.json",
+      "prefix_hashes": {
+        "32": "bb31cbff10610c113856dce4b5ff90d2eaab70beff26e156ce39ef3454543cb4",
+        "128": "8418d07402c4b4ef8409bedb46a5ebfdd22fc13b505335afb26653125acc4a60",
+        "512": "fdc61a26bac3230c1392affa7fec54160a158cbf7eae95b27871b7cc2f0f894f"
+      }
+    },
+    {
+      "article_id": "14065:in bloom",
+      "title": "In Bloom",
+      "title_hash": "b9174b8ca01801ecac10a8eb4ea3c8ce08625949e81f4de1604273f0ea5193f5",
+      "doc_hash": "3191a107bf0cd3f001c1225202993f5420082cb8248a08d7cfa6a675928ab2ed",
+      "row_start": 14065,
+      "row_end_exclusive": 14112,
+      "split": "train",
+      "token_count": 2235,
+      "selection_hash": "034972cb229711f3ec3f0eab973a9e7286a68ceb35cc260ccd3d026420beb8b8",
+      "id": "development-07",
+      "private_file": "development-07.json",
+      "prefix_hashes": {
+        "32": "96d2a21342579299460a38195c77efefacdbd2517dd577415c8f35f811f5bf4b",
+        "128": "3898a40331c13381776b7628640a084f2ef982bb3f0ebbb209764058161794ec",
+        "512": "c4c8632aac7288b6026864742eebffdb5f3d2cb59ee4ac91af9163d0bff5bfbb"
+      }
+    },
+    {
+      "article_id": "17966:welsh national opera",
+      "title": "Welsh National Opera",
+      "title_hash": "4a0edf97feac82dad1fc8a56c90b9cb5ae47e84bd2e481ba47309fa8c3f89d38",
+      "doc_hash": "51d67a6092ce180f5ffd57a3fab9aa45515f2df37aa4c50382693cd790b56f49",
+      "row_start": 17966,
+      "row_end_exclusive": 18032,
+      "split": "train",
+      "token_count": 5874,
+      "selection_hash": "036fa15cde856a3bd9d4bd9c2f11e587969038f29957841d83dfe1eda354d800",
+      "id": "development-08",
+      "private_file": "development-08.json",
+      "prefix_hashes": {
+        "32": "e0f659813aa1101166d82163dccd301c402b0e794320f46a7c1b0dfac0c6460d",
+        "128": "cdf350c49f84c990895af203c39a9d17505c0c6377ebafcb2093813b8933368e",
+        "512": "9f1218286e0f9e7dacef7699fded1ec7a483b244062f63c9b3d51745610552e4"
+      }
+    },
+    {
+      "article_id": "10411:the food album",
+      "title": "The Food Album",
+      "title_hash": "42de8978164140ea92eaed8374c5efcbd1c984ce6b479030655494ecda4f3839",
+      "doc_hash": "0ea6cbca2cd753fbdc4da433ae6bcc5b35e7b01bb7ee06fdae3c4c819f68aea0",
+      "row_start": 10411,
+      "row_end_exclusive": 10452,
+      "split": "train",
+      "token_count": 1651,
+      "selection_hash": "03a25f93860ab01b15c6d9332ddff6567f4f0cd5047bf8e0904fd380b4efd397",
+      "id": "development-09",
+      "private_file": "development-09.json",
+      "prefix_hashes": {
+        "32": "76bed8167ffe6cd0f5b260b0107eb05f9dcf59aefe6dac660815713f5bfda399",
+        "128": "fd073ef61d7d131b28a3456574d55b49482c41e06a9143e3d71a80c41816654a",
+        "512": "f586b8e78fc182b74e186a279d1f5ea946c4a469e8ccc9e027b8fc5033b9493d"
+      }
+    },
+    {
+      "article_id": "913:sms zrínyi",
+      "title": "SMS Zrínyi",
+      "title_hash": "ad4184a2bce638ef2063a77791b9f5562b090d80b87e31af441df261c35f98fa",
+      "doc_hash": "00ddb0bf5ffa7bfd478eaedd195cf3fa5143de93c1dec623fdc44e7fc8388f28",
+      "row_start": 913,
+      "row_end_exclusive": 944,
+      "split": "train",
+      "token_count": 2796,
+      "selection_hash": "03c565f4843bacf14896547a263805720f8e6bdae9a708af284952214de2b43f",
+      "id": "development-10",
+      "private_file": "development-10.json",
+      "prefix_hashes": {
+        "32": "3b32391e71d48f1229aafc413c1344d5d9d457a7c86c472729ae639932e54050",
+        "128": "494fe9a091ac5c3f0f6429658f20dd425bd17ae2a5b962c818efed45620f83a9",
+        "512": "5b8b2822bbf30d793365f6b0fee5cf92601d56ca05ca3bac375449390b0ef377"
+      }
+    },
+    {
+      "article_id": "11983:truth in numbers ?",
+      "title": "Truth in Numbers ?",
+      "title_hash": "75b495005233102b1e138b911a30ccfbafe01dd89b5670b6eb0c091a5d39acf0",
+      "doc_hash": "25a6f81ece5450b7067bfd520f7325ce09c4c060968e0ad299c26f03b7381563",
+      "row_start": 11983,
+      "row_end_exclusive": 12023,
+      "split": "train",
+      "token_count": 2491,
+      "selection_hash": "0458ea8a26dfe9533e14d0be6dc09adb3f1074085941945e265f589dd4ee42d6",
+      "id": "development-11",
+      "private_file": "development-11.json",
+      "prefix_hashes": {
+        "32": "3dc145a4e1dcf992c44cfe076dd754ac664150bc1927485bc051b971cad34622",
+        "128": "694b82f473547bf8085a6361eb1ea36d5fcb0bc073cdc752d68f96f01e97e3d9",
+        "512": "55c8c54b231a1bcac3a08b47ca5911cc48114aa37e2608b31ad5d779452be3d7"
+      }
+    }
+  ],
+  "formal": [
+    {
+      "article_id": "1223:head vi",
+      "title": "Head VI",
+      "title_hash": "e9d24f2458f6f48d2c4da3264a3e7626425762b65d120d1b274581e589ab4b93",
+      "doc_hash": "5bd76aeab7660f5422ccb7fa9d4e93a72c9b4463fe4e633227b685d3259153a3",
+      "row_start": 1223,
+      "row_end_exclusive": 1265,
+      "split": "test",
+      "token_count": 4534,
+      "selection_hash": "06bb077ed2d683bfcbc26c555d24e2008348ae77faa3bd9e09023daa860101a5",
+      "id": "formal-00",
+      "private_file": "formal-00.json",
+      "prefix_hashes": {
+        "32": "18fa95eee04bc0404e00238d30f18126d1222d66187dea7bbb8a144c59c1b781",
+        "128": "feeae132a54adb3265ef166304d98b1c0a9e232058a32d8588de22891e72c291",
+        "512": "08b1058401c189bca957b56832bcd192e2a5b92ae56f827874aa611aa297d85b"
+      }
+    },
+    {
+      "article_id": "295:1933 treasure coast hurricane",
+      "title": "1933 Treasure Coast hurricane",
+      "title_hash": "28d12c627bbe9aa527bfdf931a996d1163986d1a5a0704ea1a876cdad1980540",
+      "doc_hash": "386d95b79036569c119dfb39e4fb8dfcdb53d5b7b6fe81c161fafe32b8fb37c3",
+      "row_start": 295,
+      "row_end_exclusive": 322,
+      "split": "test",
+      "token_count": 2960,
+      "selection_hash": "12a9ad023c47d1587bbe06a81fe937e5c60cdc072ac808932bdc7f74c03ea31b",
+      "id": "formal-01",
+      "private_file": "formal-01.json",
+      "prefix_hashes": {
+        "32": "04d2d49fd82aa8dafb78fdd21427e5788756fc5880db4b17a536af96419271ee",
+        "128": "fa30e259728c50732a4d70220e91d7d10a101ed3c8b460fec234dd70e192cc8b",
+        "512": "a195dea56efb95b3d805c39e481bdff0fea63273754d81028b0b265093db8112"
+      }
+    },
+    {
+      "article_id": "954:dvorak technique",
+      "title": "Dvorak technique",
+      "title_hash": "298ed8db7213437806331d9e8060e09872e15dae07025d5df8ee5851d1b4730c",
+      "doc_hash": "880a8451fa2b4ae92795466f51fa36c960123c2fc21b46c4533c1efa861f6ff5",
+      "row_start": 954,
+      "row_end_exclusive": 991,
+      "split": "test",
+      "token_count": 2671,
+      "selection_hash": "17e4dec94940297b658357c8ff6c42a4f3c82c972db8fff3621f254b216a7197",
+      "id": "formal-02",
+      "private_file": "formal-02.json",
+      "prefix_hashes": {
+        "32": "b1c689b9b20399a00126f91e25da794464ff3f4d05e8e40d946f6c77c7e2487b",
+        "128": "226f0108e4f58f9723d53d1ee8cdfae9636737ab5bbe916822c9601e713a1152",
+        "512": "ff574299be60b3c38dd0c99c6a398207214c970cfcd5f2d1ab79ce4c1a073cd5"
+      }
+    },
+    {
+      "article_id": "4224:nerva",
+      "title": "Nerva",
+      "title_hash": "12d9806348cc7e5ecaccce1e93b5104baface84e6e8964d9ce87b3d95b14ecb3",
+      "doc_hash": "b28a863732becd7e8c7ef8fba83a9e5d9afd878885f297c0900a4c90c0777ae4",
+      "row_start": 4224,
+      "row_end_exclusive": 4303,
+      "split": "test",
+      "token_count": 4824,
+      "selection_hash": "1f953532476a7aa27d3ccab1d028d985b4afb46ba4a2e14d1f32c3dde759ab0e",
+      "id": "formal-03",
+      "private_file": "formal-03.json",
+      "prefix_hashes": {
+        "32": "fdc8702554bab153fb9599dc8864a6381aee57cf36a2d1ae6c43887e9b107bdb",
+        "128": "0b6e89ca9f95126242a929a6f15c83627fc2a0d03af8270a2bf8637168d3093a",
+        "512": "6ab6b81dd481a6128f6ec2b05e7215baead0a59de8f77356d4e5b342a48491ad"
+      }
+    },
+    {
+      "article_id": "930:osbert de bayeux",
+      "title": "Osbert de Bayeux",
+      "title_hash": "19f47cd57bdff79e3105c02fd00efe90dc0240defd4b7315af0ca64c605fcaf4",
+      "doc_hash": "bcfcf360ae0568ba681dc0543a8d82144f59bc8b10476b48aea924c84c1c09ff",
+      "row_start": 930,
+      "row_end_exclusive": 954,
+      "split": "test",
+      "token_count": 1187,
+      "selection_hash": "24b63f41888b07c68afd68433717e06c5ae71c10922af1ca18b9a37a16070e39",
+      "id": "formal-04",
+      "private_file": "formal-04.json",
+      "prefix_hashes": {
+        "32": "8c248d177e6a88b1ae882ed35ba1b5b115631f3fcb0632baf8fac7e0b4bd9e01",
+        "128": "adb116edc90548d3a9d5844aa707b5f46a8b546470c275dfa8897b4dc8fbbf8a",
+        "512": "ab5000067b564a0dfd5cc86a3779bda1a76bac7f9b39a1d1a501706e836ad68e"
+      }
+    },
+    {
+      "article_id": "4024:german type ub i submarine",
+      "title": "German Type UB I submarine",
+      "title_hash": "6655513677ca5b76e8fc864f867dffc374c62cbdb1053509b75ad3c6ab0ce734",
+      "doc_hash": "4c6b261cc5f8948d109b2e2ba0275819212eefbddaec0ce410e0e312afb9c03f",
+      "row_start": 4024,
+      "row_end_exclusive": 4122,
+      "split": "test",
+      "token_count": 4276,
+      "selection_hash": "263376c6a21478f88fbf2376e51227ffc80f54de7cb604cacd318ca4c11a776e",
+      "id": "formal-05",
+      "private_file": "formal-05.json",
+      "prefix_hashes": {
+        "32": "4a3097de91f95efd80eff29b61f6381c7a92bda568fe221499fa14c5159d57dd",
+        "128": "d1d1a3234b526a3f52b677353f5696addb7285deabeb74415cbcfde97850a884",
+        "512": "0d5f7d800b744247a5c33f6581b5d57105046f56adcebfe53efeea93d4ff26a2"
+      }
+    },
+    {
+      "article_id": "1265:imagism",
+      "title": "Imagism",
+      "title_hash": "f10a9997454904bba7eb7202202865300f211acf8096fddd1fc35ee8877f0154",
+      "doc_hash": "d19d7b59e7d4f83da7660c5e7383ab7ede3436d4148626ef48aee9370d2c4036",
+      "row_start": 1265,
+      "row_end_exclusive": 1319,
+      "split": "test",
+      "token_count": 4347,
+      "selection_hash": "294d482083795b1ee7b380cec696e6cf173120ec58ea93178425dc30bce9b231",
+      "id": "formal-06",
+      "private_file": "formal-06.json",
+      "prefix_hashes": {
+        "32": "b7ddfdfe1d415e8d3d54cb72a07cd514a96e6cc54a04eb1ea19686d7d7d6252b",
+        "128": "b523ffae339e9db2f74d35d5720ffdd111724cf42f4725f89c7cb574c8ad9159",
+        "512": "9e0ae1a6d0faf50dfa0054073c89f1fd99cfc17c322893af0148b18f88765a81"
+      }
+    },
+    {
+      "article_id": "2565:shackleton ( crater )",
+      "title": "Shackleton ( crater )",
+      "title_hash": "48c5768c81520e9943483c98af5e9a3bc3e3ccede9bbd245f279870bbd1d8340",
+      "doc_hash": "14ac2bcc0e2dff3241423573c9052d61b7b386f89d0306451a314ea2db7a2520",
+      "row_start": 2565,
+      "row_end_exclusive": 2594,
+      "split": "test",
+      "token_count": 1819,
+      "selection_hash": "29ec5f1eaf56779a3cb0493e877cb6f57e97842b1b7b87526b5b58eec2509c8f",
+      "id": "formal-07",
+      "private_file": "formal-07.json",
+      "prefix_hashes": {
+        "32": "6700156c148dd2433b62ef97928b2dc6ce722c25ad1d23193b8eb8aec3bcfac1",
+        "128": "773765eae36ebeaeb788c6acdc43ce1121a7c81a7b5855032e318aadaefea243",
+        "512": "d3c70deb56f99cc8c773776dce32e5527c22bf577c5080cd89da88ce21e64052"
+      }
+    },
+    {
+      "article_id": "2159:the snowmen",
+      "title": "The Snowmen",
+      "title_hash": "3c9362698bf5b55ea708deb7b169c4f392a8cc04ad68aaf6d52f84715f49b9e5",
+      "doc_hash": "b8945d0d6c475adfe484674c14b1c88a95ad2165286011a07d4c453af6da2016",
+      "row_start": 2159,
+      "row_end_exclusive": 2227,
+      "split": "test",
+      "token_count": 5212,
+      "selection_hash": "2bf77e539045ef6063dfdd4a470167380f8842c35899529037d98122aca49020",
+      "id": "formal-08",
+      "private_file": "formal-08.json",
+      "prefix_hashes": {
+        "32": "f51f5d33025d1471ce214d4da81382270c199b1385c05ba055d276b49bb433c8",
+        "128": "41398b9ea3caa6b9565ce6977a3dd58699eca6588b3be2456f6f199693019f9a",
+        "512": "abf03749dd2d44fe06a91a1645b7991ea00a2af836477625819113097dd8519d"
+      }
+    },
+    {
+      "article_id": "1319:operation eastern exit",
+      "title": "Operation Eastern Exit",
+      "title_hash": "29ceb73aa275fc73f870b1eaaabe8a0a9f3977a360a288bed12509eb72261ae0",
+      "doc_hash": "49d83266d9dd1af1153bada8a183514f01f586eef750184f601a77a7dd12ec1d",
+      "row_start": 1319,
+      "row_end_exclusive": 1382,
+      "split": "test",
+      "token_count": 5151,
+      "selection_hash": "33fa1d4dff7266ef8eb6ed906bcdf2b5f2128275c28cb8f7f787149be7e1372f",
+      "id": "formal-09",
+      "private_file": "formal-09.json",
+      "prefix_hashes": {
+        "32": "02175d2f373aa7edbee3622e3ccfa30b179f6cb38c951650b677f8ca11a2acba",
+        "128": "82823bb2d1f4edfa814a3cb5ddf74454d34c05be6991d930f709b340301ff89f",
+        "512": "d63ffa29b86aa13f23b3a498d2a2ca3799c6174ab53d6d5d35ab84e652a6fa81"
+      }
+    },
+    {
+      "article_id": "3454:bintulu",
+      "title": "Bintulu",
+      "title_hash": "9b8baac76b9ab47ded9648fdc121976e74c0d63ed80a07c901251f7ce9a6e55f",
+      "doc_hash": "9a9562bdd68ff0c6575fa12b0133aacc415cbe911b6b05347020ec042268785d",
+      "row_start": 3454,
+      "row_end_exclusive": 3614,
+      "split": "test",
+      "token_count": 8564,
+      "selection_hash": "3a36fdfb97813998165014bdd3f6b7d3121e67f0d3b23bb485e8abd3875efe41",
+      "id": "formal-10",
+      "private_file": "formal-10.json",
+      "prefix_hashes": {
+        "32": "d360a71e3dcb69e280c46460c893a44b4227c2c4814ad71d4c5f268f117bf4fe",
+        "128": "c7c4b6db464ff3dedab9f40ea29f26fa2b51df8b404f536ccc7232f89a278de5",
+        "512": "89a699400de7bcc3d9d5ef6799f5fade5ade1c3722fb32d2e14e462ce9ca5592"
+      }
+    },
+    {
+      "article_id": "530:ironclad warship",
+      "title": "Ironclad warship",
+      "title_hash": "339b3ce7dc42556e594582ca69958be43580670bb68c3c8186922047cfdae637",
+      "doc_hash": "fddf1f4dc7136e3f59f0cf239e753e6945d4338f9e897ab13ea3b59ac3810a84",
+      "row_start": 530,
+      "row_end_exclusive": 704,
+      "split": "test",
+      "token_count": 13256,
+      "selection_hash": "3ae1cd63e682e0d78c26d6acc58354a28e8b64042bb142b338e281842a9c3401",
+      "id": "formal-11",
+      "private_file": "formal-11.json",
+      "prefix_hashes": {
+        "32": "feaf22ccc71e12a73a51bbe5f8cd760c2340d2533b3d378467a3c7fc917c7d39",
+        "128": "9210b5708d314cec87369fa98e0602bbe1d22c3ddecde939bf1104f70f0976e0",
+        "512": "1015d21ef8aae0d08da4f3dfc0aee8ae084bcc598fd984560718fdca70f8ad6d"
+      }
+    },
+    {
+      "article_id": "3636:weevils wobble but they don 't go down",
+      "title": "Weevils Wobble But They Don 't Go Down",
+      "title_hash": "0b8697d011c6c06744b84bab81d8c492a387cebf04819ff97b0e4f9a950ee5f1",
+      "doc_hash": "967fc35f24610d3f21366ab1bd97f3d0fa1db7ae7501ac7f933c094a351944b8",
+      "row_start": 3636,
+      "row_end_exclusive": 3666,
+      "split": "test",
+      "token_count": 1798,
+      "selection_hash": "3e8c67969eda8270f46045bde132f17ffdb2b6f78f5f6ac2f0ebb9f5af288493",
+      "id": "formal-12",
+      "private_file": "formal-12.json",
+      "prefix_hashes": {
+        "32": "9ac088261da958c70d0a023ef859f81682cee00c190c10c16108f22d67931ed9",
+        "128": "8a853b861a4db0bb2dd9da137cd1e5a76183c877f61572639e601a809d8b046f",
+        "512": "dd6eea721ec5d1c775dfc39da80ff49c88b822356b3f3428338567fe39f1b152"
+      }
+    },
+    {
+      "article_id": "116:kiss you ( one direction song )",
+      "title": "Kiss You ( One Direction song )",
+      "title_hash": "6e6e5c3098f2b3540886e4ad7443155e55c2ed9342f86963c22713d4983f35b3",
+      "doc_hash": "404830a65fd6103787baa186bcf3b106d72e453aa40fcc1f83a2e59b9d2ccd2d",
+      "row_start": 116,
+      "row_end_exclusive": 177,
+      "split": "test",
+      "token_count": 3046,
+      "selection_hash": "422f0c8e6487e955d7e3aa1fb4a9d199c37913ea22c22f705b83e46aebf59f93",
+      "id": "formal-13",
+      "private_file": "formal-13.json",
+      "prefix_hashes": {
+        "32": "fa7c9e28c682deff6b0fae96f5753757636a92c07e8752379c999acfa397ec3a",
+        "128": "d64cb7030916aeec016577e451015420a7fcae2b5af782dddae9ac440e0d3579",
+        "512": "f704eb74ae359e8ae3b4af5939cd4421a1328706b3110d2ca15fed67dcbcc58d"
+      }
+    },
+    {
+      "article_id": "3399:chad at the 2008 summer olympics",
+      "title": "Chad at the 2008 Summer Olympics",
+      "title_hash": "468d6eb97273d7966b32caa0a147df864223f92527749c8a51f3279d724031bf",
+      "doc_hash": "97958d43c5d46b12f293452738ddca664c266bdd39fb59843e65239bb372fce7",
+      "row_start": 3399,
+      "row_end_exclusive": 3426,
+      "split": "test",
+      "token_count": 1377,
+      "selection_hash": "42fbe81dcf0541eccf734f9984f00fb178abb6cdc98f0386166150610c799000",
+      "id": "formal-14",
+      "private_file": "formal-14.json",
+      "prefix_hashes": {
+        "32": "0a144dd1d57607ee39af043cb55ce2b0855904d36f595e5bc409ee8b1b57af11",
+        "128": "3be006917192ee4319b29b627ecddf2507c9faf19e172828c50d2bfc55848c4b",
+        "512": "9887c948dc8c9535cf5cdb3276b14a8a6d67cb3518c0f1880246cc4f388e6944"
+      }
+    },
+    {
+      "article_id": "1496:2003 pacific typhoon season",
+      "title": "2003 Pacific typhoon season",
+      "title_hash": "5724cd99e406a9f997dfd3070e68b7dc5409cf70177bf155e40d41b9862340f6",
+      "doc_hash": "5e646ae9bcdcdcc2057dcf4e56969bf92f822d0617944a81c97eeb3d53b5014b",
+      "row_start": 1496,
+      "row_end_exclusive": 1652,
+      "split": "test",
+      "token_count": 13573,
+      "selection_hash": "4a10fd32c7fb2ece972eb2e6763a32b1e58e0114cbab1525ae865008ec55148b",
+      "id": "formal-15",
+      "private_file": "formal-15.json",
+      "prefix_hashes": {
+        "32": "cf9608bdbe96d89bf596372deb60beef154cfdcf0e7f88d46791d1d63a38eeb5",
+        "128": "769d010cfcedb5ce5247cfc5adf5a0111184ee6ee06686fdf754ad5692f2cc44",
+        "512": "02fcccff6095ab7afd519a45a3b82811a8e70b0bb7ae466cd502c1a8245c91f2"
+      }
+    },
+    {
+      "article_id": "3614:zrinski battalion",
+      "title": "Zrinski Battalion",
+      "title_hash": "aa96a7cf339fe01cb353dd2eab1f8ac827c10423ee6e7b5a0304e35bd08929ef",
+      "doc_hash": "eabb3a8425e01d1bf5ba22dce5e90ce8ec62f0e3ea6766c8ac5880755e1e868f",
+      "row_start": 3614,
+      "row_end_exclusive": 3636,
+      "split": "test",
+      "token_count": 1690,
+      "selection_hash": "4befa0efadc8683fbab128019c1f8d5945bba37d42d18d27544eec353c86ee29",
+      "id": "formal-16",
+      "private_file": "formal-16.json",
+      "prefix_hashes": {
+        "32": "caefbcff08dc621afec8adfd162eb8f3ffd524b042afb9f136dbb63aa86b3a77",
+        "128": "cd7051f7172302967b5fba911fc1f06af550ff5a0583e7af9f799031fdafdfd2",
+        "512": "e1e1f5b0913f186b1ef9e323de6b71a859225ee3b0249818b20efbccc69e5d45"
+      }
+    },
+    {
+      "article_id": "704:little gidding ( poem )",
+      "title": "Little Gidding ( poem )",
+      "title_hash": "bf89ffb776e233ee773e6524164dcd787e5309e450214571d0895ed368d61ba6",
+      "doc_hash": "a7c2fecad6f0f1bfa81fb952eca7d1fc8568686b9f65f6c5ae7191fe06851b27",
+      "row_start": 704,
+      "row_end_exclusive": 734,
+      "split": "test",
+      "token_count": 1944,
+      "selection_hash": "4ce31be491dc822b3b8a6c70aec75d25ed4b71f3a9b0ff49aa1a011a420f59aa",
+      "id": "formal-17",
+      "private_file": "formal-17.json",
+      "prefix_hashes": {
+        "32": "9fe0098916dbbe594e3f70a0bb63e8878e184b166cc42759366a86051a89c9da",
+        "128": "e93e5f684c6556e9684cebfa357b51038c714c10909f4c7c37e2449788eb6eb8",
+        "512": "64a43ec18525eb88981994a47bdbd3e01db88a7b56db01ecb0f310724e2bc0bb"
+      }
+    },
+    {
+      "article_id": "2227:no. 20 squadron raaf",
+      "title": "No. 20 Squadron RAAF",
+      "title_hash": "2c578e79d32a9cdfa580f8782973870983920c7bddb38da7b9d67f76e8e1e0ac",
+      "doc_hash": "c080830efaadf6f1e2b030c1eab9b8c991babe7c12fac06b11bba48b65b4eeb3",
+      "row_start": 2227,
+      "row_end_exclusive": 2249,
+      "split": "test",
+      "token_count": 1915,
+      "selection_hash": "60bc7f038999c56b8ae16d4c830f8380a5d838309f74d113027d5fa772bfdcb4",
+      "id": "formal-18",
+      "private_file": "formal-18.json",
+      "prefix_hashes": {
+        "32": "75b614dcff443ed5edf6b8802e6447ace4a52f7001326704a83c614225f06f52",
+        "128": "1526aacc016b111c6aac5dda69ed584f6f724bd10b350b171e36d0bdf56ddb24",
+        "512": "f910bb48a1ea97c55524fb05030010484dbc5b91361463b50c88507ead50263c"
+      }
+    },
+    {
+      "article_id": "2249:light tank mk vii tetrarch",
+      "title": "Light Tank Mk VII Tetrarch",
+      "title_hash": "9de67abf78e32d5985781b855648dbb43cd0f3c9b5bfdf4119b5a33d790533a3",
+      "doc_hash": "59942a6e660ae2a0ccf3d5f7c9df23a13dfe07a5fffa0b07e18ff42f1684af83",
+      "row_start": 2249,
+      "row_end_exclusive": 2315,
+      "split": "test",
+      "token_count": 7272,
+      "selection_hash": "6265c89446c68f440b2084eb13eeffc85a56d5992eaeef19054f3739300123d0",
+      "id": "formal-19",
+      "private_file": "formal-19.json",
+      "prefix_hashes": {
+        "32": "85c475039680ca826a1bc4588e84919d6fcad6ac46d040f273ab785633fc9778",
+        "128": "a8fcbce953d71ce3f7a6071e633c5efb414ecff68e2ae9c9410c25b5402b1699",
+        "512": "8f83cac55c8b1d33c10f00a75fc4bd2def218fe69bcd0feb67151b915712b67e"
+      }
+    },
+    {
+      "article_id": "789:temnospondyli",
+      "title": "Temnospondyli",
+      "title_hash": "955a2a326f4acf55cd595d7a6cad1b0612cab8f37f133953e35fb701df72377c",
+      "doc_hash": "f7a9399859a9325b1dd72c6150d29c95b3a5bed996b24044385fab11d71a54dd",
+      "row_start": 789,
+      "row_end_exclusive": 930,
+      "split": "test",
+      "token_count": 10487,
+      "selection_hash": "639b1f0919edebe7e4e341121b87b1568f3af12de54fcac53bf10b547a0a5604",
+      "id": "formal-20",
+      "private_file": "formal-20.json",
+      "prefix_hashes": {
+        "32": "b0e4c2e0fa3acaebbfba7f626d4ee3b9dcbcdfc681f8d5a4bb72e0b37be962fb",
+        "128": "58f7e8886bc15f465d88878480a75a321d1b807dd3c0a2fd6e904a99cb8acb98",
+        "512": "b0f7fcc6d2a1a565d51003bff96e1847fcde5225e91ef3bdc250386d5c299280"
+      }
+    },
+    {
+      "article_id": "2093:constant k filter",
+      "title": "Constant k filter",
+      "title_hash": "cb94119c103eb7ac21732575c6b34bcde8c1e737d3681e97d1ba600eff785516",
+      "doc_hash": "d986edfa1a679e258a7b47eb69450185e3287e99cc20263c953bb2699d4d3ba4",
+      "row_start": 2093,
+      "row_end_exclusive": 2148,
+      "split": "test",
+      "token_count": 1442,
+      "selection_hash": "6a241cb735b20dd917eae6883635d2434d9994b3a2ef2e3ba3b4e822fa8cc1df",
+      "id": "formal-21",
+      "private_file": "formal-21.json",
+      "prefix_hashes": {
+        "32": "64a02c8917d127127640d438a1148fe08c24318fd2267fe000da9359e413a438",
+        "128": "5e58938f7d2b1218918c4ec7abcbe313e3dbdf5495eba934de6d6eced75035a8",
+        "512": "26099eb567c37226a269966f5d24ffebaa19318f8c1c58172c901c5c727e5d51"
+      }
+    },
+    {
+      "article_id": "1200:josepha petrick kemarre",
+      "title": "Josepha Petrick Kemarre",
+      "title_hash": "c5408b53edc3d073bd7d286306a73c811d2390fd9c100a8e2a26dbb43fa8dc33",
+      "doc_hash": "fb2caa91a20aea5279ca091f0b9e17fbe25a8d2aa403ad7be3e3505f7335d05b",
+      "row_start": 1200,
+      "row_end_exclusive": 1223,
+      "split": "test",
+      "token_count": 1291,
+      "selection_hash": "6dccbd0431fce6a1cc8030768086370e284af6b79faf32264a57638f680dff38",
+      "id": "formal-22",
+      "private_file": "formal-22.json",
+      "prefix_hashes": {
+        "32": "a4848156551ae7156fa2d41875cfef27bc029c0102ca494751f4c59da4bdfed3",
+        "128": "889baca8012d4f9c5aff0c8a251357d174d2e96dab659fa10efa3a2412d517ef",
+        "512": "c61a6a02cd09b34ccc9be76cd0893a794eca2f0451b67c603e221f33cd1feef4"
+      }
+    },
+    {
+      "article_id": "1:robert boulter",
+      "title": "Robert Boulter",
+      "title_hash": "7ff491f7b619d88972ab0655a70c27a5e38f551538b4914ada63dc635bb3a26c",
+      "doc_hash": "448663a0dd6e51ab0ff5c53338673720ef0159366fa2e7b0ce4eb885c8a99e39",
+      "row_start": 1,
+      "row_end_exclusive": 32,
+      "split": "test",
+      "token_count": 1418,
+      "selection_hash": "7192a65878bafe437e4f477c7bc9aa27c61110d424776d3acb8d676b6e2806d9",
+      "id": "formal-23",
+      "private_file": "formal-23.json",
+      "prefix_hashes": {
+        "32": "4bfc3ac96315d86d3295b6b8011f9981cd4ef64158dc94d57fe98281ab06869e",
+        "128": "8084f7bc06737b6e90dc5d61febec1a73b22c55f7177b8ea00938d9a908472bc",
+        "512": "cdd7faa62e98f9840c7cf8a24680707e0811c1144008b16cea2b8eb79df03d7e"
+      }
+    },
+    {
+      "article_id": "2726:christopher gore",
+      "title": "Christopher Gore",
+      "title_hash": "1492d51fe0bdfa9cb07dcb005e143075a9cce97c7ac39ac6cb742caad1942237",
+      "doc_hash": "11ea45e1bfd04356262c9ef7d2bcfbaeff5c69b96d65762c16ca7d2601215129",
+      "row_start": 2726,
+      "row_end_exclusive": 2789,
+      "split": "test",
+      "token_count": 4896,
+      "selection_hash": "72110db52ebdaa03a549b1b58137d97e24743e787d646ce2265a9655e38fccde",
+      "id": "formal-24",
+      "private_file": "formal-24.json",
+      "prefix_hashes": {
+        "32": "dc0111533b91db2b85926b793fb6f9a758040fe92f470f859744250e9cc5f7eb",
+        "128": "48035464156da67984113627f9a1175f158df50184107b2dcd517568fb90d772",
+        "512": "82e27b8f59cb45d92bd827dd30c268dbdaae04bdfa7e7c11ddcfeb36dfaa0349"
+      }
+    },
+    {
+      "article_id": "2441:brad stevens",
+      "title": "Brad Stevens",
+      "title_hash": "71b437ae6b1686550561f95f62c3bbe34639d9957f76b8c4d60bb1502b220630",
+      "doc_hash": "4a60d1ed921a87e73fce7315b48b9bb63031248d0fa4a5b39fdde835f6959bce",
+      "row_start": 2441,
+      "row_end_exclusive": 2565,
+      "split": "test",
+      "token_count": 8779,
+      "selection_hash": "76214b8062dc95f36741cb4e380c8986b6c5c9bf3a6fc1bee49e1380acc1da92",
+      "id": "formal-25",
+      "private_file": "formal-25.json",
+      "prefix_hashes": {
+        "32": "a43decb2deeefea7142f1c6f8061e2704108d7ac2f87f2bc631ac3ebd42e8b8b",
+        "128": "9bea5fe703db4afed390eed74a888a90dba1d13ff274c2a92c1c3b258104ddeb",
+        "512": "1a21dfa5f42d0358d62916cbc6e8ad3ae0be57322e4eea3603e98dbc8d4f0336"
+      }
+    },
+    {
+      "article_id": "3768:operation usa",
+      "title": "Operation USA",
+      "title_hash": "7aada557e03e3c884b465318bebb3c77efda4a25971734254486b89fbef9d7fd",
+      "doc_hash": "77728a5b6640a5c4ba270fbfd1cf060e3b4668ea785d565ece1bc37cf1c07a7c",
+      "row_start": 3768,
+      "row_end_exclusive": 3825,
+      "split": "test",
+      "token_count": 1237,
+      "selection_hash": "7b375c5d52f5c28998f62908abcae84ecc8bd36b4044ea5b5e3c7c053c5e96f4",
+      "id": "formal-26",
+      "private_file": "formal-26.json",
+      "prefix_hashes": {
+        "32": "ffe084f7b8a2cbfc7ddc1a87647ac24f2bef565318e8e017fb1a1c6e818b3d84",
+        "128": "68a8aac09aa0065c1eaf642317f5da4b95bd7add311115d4aa30f7d49f11d0c5",
+        "512": "2dbb1c8b44ff8f105be09381c647c105f011fd5e3d6375fc1c24bb8ed6e6af77"
+      }
+    },
+    {
+      "article_id": "3722:new york state route 93",
+      "title": "New York State Route 93",
+      "title_hash": "8b7ac010862a09b217f6a075d38e36708a03084a677c1240af830765d41963b0",
+      "doc_hash": "5ed18ed43cf00cfdd7c9f73a495c0b04a8cd5357b711da33dd8836e65816d59e",
+      "row_start": 3722,
+      "row_end_exclusive": 3768,
+      "split": "test",
+      "token_count": 3363,
+      "selection_hash": "7c28b7d990c4419fee71f54ec2b857ff22b2fa53f74dd8b74d0b567d4a314240",
+      "id": "formal-27",
+      "private_file": "formal-27.json",
+      "prefix_hashes": {
+        "32": "e5aa3737f3ce37960024712ecf0b1b59cdd1d342bb151d3340cab478d7632703",
+        "128": "b7ee5234937beb6768b7b897962c616db8bb1d2bee687e1d51c8157099f21f38",
+        "512": "7de09b8ae4aa855529de5e9abcb7091b95dbb9c99fd5e476fc0d9e437e5e684b"
+      }
+    },
+    {
+      "article_id": "1085:clayton kershaw",
+      "title": "Clayton Kershaw",
+      "title_hash": "869a6fb336aeeabb9ce3e146804f41ed674565e1e94c25d4fbaa50b55ee050e9",
+      "doc_hash": "a6fafb91a7e131d2645c6ba4fee062939ea734ad9ec5397403d56493840d6ae5",
+      "row_start": 1085,
+      "row_end_exclusive": 1200,
+      "split": "test",
+      "token_count": 8976,
+      "selection_hash": "7ce6e78967447d0d1e56668d4029e673b09f1ac06bc844400fe3e3bdbc511e15",
+      "id": "formal-28",
+      "private_file": "formal-28.json",
+      "prefix_hashes": {
+        "32": "c1d37f3692eb82e3c0cacced38eaa244c7075abf52080db6f24b1eb378a2ce87",
+        "128": "8513af00d0a76c93d1b79911c6b56837c778fdad4faf59e8e46fa02ca5023c82",
+        "512": "f2cbc5863e27add918717011c514ed768868ac923d6f02760043ce5f04f21485"
+      }
+    },
+    {
+      "article_id": "1833:brock lesnar",
+      "title": "Brock Lesnar",
+      "title_hash": "80ea2b12022bfef1da2b5a41dcadf473533e0d4a1a5121a23270466564e45a8d",
+      "doc_hash": "5408ed8995162f5eac5fb70570ab42d2c9c879e8941f35426d59398691c1dbea",
+      "row_start": 1833,
+      "row_end_exclusive": 2093,
+      "split": "test",
+      "token_count": 13689,
+      "selection_hash": "8087bbc8b73af6cdba758330b816bff1818dd8253c47eff86db5baf88ca55d55",
+      "id": "formal-29",
+      "private_file": "formal-29.json",
+      "prefix_hashes": {
+        "32": "a8326a263db4fb9bbb57f8dbe2401152d2f736cd89f62553898eee340f85b2b4",
+        "128": "c8386c0346503d28dc392b822d0afde858e61707fba685d4a97fd6f94755545b",
+        "512": "d38cde97ffc9884459a6daad4f5ab272b46d017b4e5773df8d14d3cdf1949e8a"
+      }
+    }
+  ]
+}

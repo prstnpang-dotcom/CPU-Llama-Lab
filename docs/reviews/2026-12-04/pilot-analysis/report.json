@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "phase": "pilot",
+  "evidence_kind": "development pilot only, not formal conclusion",
+  "articles": 2,
+  "sessions": 1,
+  "measurement_rows": 8,
+  "bootstrap_draws": 10000,
+  "seed": 20261203,
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "git_commit": "74698d5722fc96ce3d1d33dc0b3819adafce7bec",
+    "exe_hash": "f8e8bed22245555a2090dfa21689fd827926d36c1d47a9ac44d0461846e1e40f",
+    "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+    "source_hash": "310136297d15fb5f4eb62553e6a3fc9086c6343e214af498d4f1391b5c957751",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "dirty_diff_hash": "04817183712e5110526c43b97630814baf85ffcf469a3b2c5b6117a73b859598",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "threads": 1,
+    "tile": 32
+  },
+  "results": [
+    {
+      "L": 32,
+      "O": 32,
+      "primary_endpoint": false,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 0.9997707875738897,
+          "ci95": [
+            0.9823115314554666,
+            1.0175403583068192
+          ],
+          "per_session": {
+            "session-1": 0.9997707875738897
+          },
+          "leave_one_session_out": {},
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 0.5618928443508004,
+          "ci95": [
+            0.5595211701389939,
+            0.5642745715129993
+          ],
+          "per_session": {
+            "session-1": 0.5618928443508004
+          },
+          "leave_one_session_out": {},
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 0.5658944410392942,
+          "ci95": [
+            0.5584628240534297,
+            0.5734249525775725
+          ],
+          "per_session": {
+            "session-1": 0.5658944410392942
+          },
+          "leave_one_session_out": {},
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": -0.00732563627941385,
+        "ci95": [
+          -0.015953466869543576,
+          0.0013021943107158762
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    }
+  ],
+  "raw_sha256": "f1383bd0939e456288dfcc2443ccee83298d7c40bcfefe79a36edf719a7298a1",
+  "analysis_sha256": "e088b5371074c1a315953edfbcc490e76434189bdcf418e4c1455ec4fda67244"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "exe_sha256": "f63a1b13135da9bef2710c9b8e04b1cda18e48bf96cf3432db561b5ec0743c4a",
+  "build_manifest_sha256": "40d1325ad93c96dfa1f823a212ff0d6a5d01ec4b1b34368c2b6bc2034a7cc367",
+  "scope": "12 W/K/tile combinations,17 fixed positions full/chunk/decode,8 greedy generated IDs each",
+  "stdout": "variants-generation-tests.txt",
+  "mode": "fp32-storage-fp64-linear-v1"
+}

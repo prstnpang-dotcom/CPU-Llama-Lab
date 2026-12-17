@@ -1,0 +1,38 @@
+{
+    "observed_at_utc":  "2026-12-05T20:48:32.0283288Z",
+    "repository":  "D:\\AI-Projects\\CPU-Llama-Lab",
+    "excluded_own_chain":  [
+                               "20848:powershell.exe",
+                               "64344:pwsh.exe",
+                               "10256:codex.exe",
+                               "13716:ChatGPT.exe",
+                               "60324:ChatGPT.exe",
+                               "11708:sihost.exe",
+                               "3416:svchost.exe",
+                               "1876:services.exe",
+                               "1744:wininit.exe"
+                           ],
+    "execution_type_processes_outside_own_chain":  [
+
+                                                   ],
+    "text_match_only_processes_outside_own_chain":  [
+
+                                                    ],
+    "lock":  null,
+    "file_sha256":  {
+                        "build/kernel-v2/Release/benchmark_server.exe":  "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+                        "build/kernel-v2/build-manifest.json":  "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+                        "scripts/run_experiments.py":  "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+                        "scripts/run_policy.py":  "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+                        "scripts/persistent_benchmark.py":  "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+                        "scripts/session_validation.py":  "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+                        "scripts/formal_gate.py":  "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8",
+                        "scripts/freeze_study.py":  "82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d",
+                        "scripts/analyze_formal.py":  "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55",
+                        "scripts/measure_memory.py":  "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+                        "docs/operational-amendment-v1.3.md":  "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0"
+                    },
+    "execution_slot_idle":  true,
+    "authorization":  "NOT_CHECKED",
+    "note":  "execution_slot_idle only means no competing execution-type process and no run lock. It is never experiment permission: a run additionally needs a Codex-issued acceptance/freeze authorization binding the exact current hashes."
+}

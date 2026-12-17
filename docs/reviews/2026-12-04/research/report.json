@@ -1,0 +1,7 @@
+{
+  "status": "FAIL",
+  "error": "command failed; subsequent steps prohibited",
+  "preset": "research",
+  "numerical_mode": "fp32-storage-fp64-linear-v1",
+  "attempt": "docs\\reviews\\2026-12-04\\research\\attempt-1796323780237041800"
+}

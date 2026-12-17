@@ -1,0 +1,19 @@
+{
+    "status":  "RELEASED",
+    "reason":  "selftest_hold_complete",
+    "detail":  null,
+    "acquired_utc":  "2026-12-05T12:13:05.1712416Z",
+    "released_utc":  "2026-12-05T12:13:07.2364963Z",
+    "held_seconds":  2.063,
+    "acquire_thread_id":  41176,
+    "release_thread_id":  41176,
+    "clear_call_returned_hex":  "0x80000001",
+    "last_error":  0,
+    "system_state_after_release":  {
+                                       "ntstatus":  0,
+                                       "flags_hex":  "0x0",
+                                       "system_required_bit":  false,
+                                       "display_required_bit":  false
+                                   },
+    "note":  null
+}

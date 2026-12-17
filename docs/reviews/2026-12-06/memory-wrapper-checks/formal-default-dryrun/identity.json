@@ -1,0 +1,24 @@
+{
+    "pid":  19244,
+    "process_creation_utc":  "2026-12-05T20:48:44.2474843Z",
+    "mode":  "dryrun",
+    "script":  "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+    "script_sha256":  "bb750e766b601f6dcb96812883b68a87c512d8915ba4d687c0d097f3ee02eab4",
+    "bound_parameters":  {
+                             "LogDir":  "D:\\AI-Projects\\CPU-Llama-Lab\\docs\\reviews\\2026-12-06\\memory-wrapper-checks\\formal-default-dryrun",
+                             "Mode":  "dryrun",
+                             "MaxSeconds":  60,
+                             "Freeze":  "evidence/freezes/mechanism-v1/freeze.json",
+                             "ExpectedFreezeSha256":  "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+                             "Authorization":  "docs/reviews/2026-12-04/mechanism-formal-authorization.json",
+                             "ExpectedAuthorizationSha256":  "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+                             "Out":  "docs/reviews/2026-12-06/memory-wrapper-checks/formal-default-dryrun-probe-output",
+                             "LauncherLogDir":  "docs/reviews/2026-12-06/memory-wrapper-checks/formal-default-dryrun-launcher",
+                             "CooldownAfterState":  "results/mechanism-formal-v1/state.json",
+                             "CooldownSeconds":  600
+                         },
+    "requested_flags":  "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+    "display_required":  false,
+    "power_settings_changed":  false,
+    "limitation":  "Cannot block explicit user or application sleep requests."
+}

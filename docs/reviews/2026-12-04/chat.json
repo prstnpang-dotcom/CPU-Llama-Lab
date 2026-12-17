@@ -1,0 +1,23 @@
+{
+  "command": [
+    ".venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/chat.py",
+    "--exe",
+    "build/research/Release/token_server.exe",
+    "--max-new-tokens",
+    "4",
+    "--sampling",
+    "sample",
+    "--temperature",
+    ".7",
+    "--top-k",
+    "99999",
+    "--seed",
+    "42"
+  ],
+  "exit": 0,
+  "stdout": "{\"status\": \"EXPORT_VERIFIED\", \"tensors\": 272, \"bytes\": 538060032}\nCPU chat. /reset clears history; /quit exits.\nYou: Assistant: Hello! How can\nYou: Assistant: Statistics is the study\nYou: Session reset.\nYou: Assistant: Hello! How can\nYou: ",
+  "stderr": ""
+}

@@ -1,0 +1,288 @@
+{
+  "schema": "wrapper-verification-v1",
+  "status": "FAIL",
+  "tested_at_utc": "2026-12-05T12:12:44.869115+00:00",
+  "wrapper_sha256": "4fc9fa342c8d74cd92ead6b3ec496e0740e078025f5876adc461435db19f04dd",
+  "cases": [
+    {
+      "case": "selftest-hold",
+      "expected": "exit 0; HELD then RELEASED (selftest_hold_complete) on the same thread",
+      "passed": true,
+      "exit_code": 0,
+      "held": {
+        "status": "HELD",
+        "acquired_utc": "2026-12-05T12:12:32.4835208Z",
+        "pid": 74736,
+        "thread_id": 8104,
+        "previous_thread_state_hex": "0x80000000",
+        "system_state_before": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "system_state_after_acquire": {
+          "ntstatus": 0,
+          "flags_hex": "0x1",
+          "system_required_bit": true,
+          "display_required_bit": false
+        },
+        "max_seconds": 30,
+        "stop_file": ""
+      },
+      "release": {
+        "status": "RELEASED",
+        "reason": "selftest_hold_complete",
+        "detail": null,
+        "acquired_utc": "2026-12-05T12:12:32.4835208Z",
+        "released_utc": "2026-12-05T12:12:34.5697308Z",
+        "held_seconds": 2.085,
+        "acquire_thread_id": 8104,
+        "release_thread_id": 8104,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 0,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    },
+    {
+      "case": "selftest-expiry",
+      "expected": "exit 0; RELEASED by safety_expiry after about 1 s",
+      "passed": true,
+      "exit_code": 0,
+      "release": {
+        "status": "RELEASED",
+        "reason": "safety_expiry",
+        "detail": null,
+        "acquired_utc": "2026-12-05T12:12:34.9799139Z",
+        "released_utc": "2026-12-05T12:12:36.0448161Z",
+        "held_seconds": 1.064,
+        "acquire_thread_id": 74436,
+        "release_thread_id": 74436,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 0,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    },
+    {
+      "case": "selftest-acquire-failure",
+      "expected": "exit 3; ACQUIRE_FAILED; no held.json (never claims HELD)",
+      "passed": true,
+      "exit_code": 3,
+      "release": {
+        "status": "ACQUIRE_FAILED",
+        "last_error": 0,
+        "self_test": true,
+        "utc": "2026-12-05T12:12:36.4540972Z"
+      }
+    },
+    {
+      "case": "refuse-max-0",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "MaxSeconds must be within 1..43200",
+        "utc": "2026-12-05T12:12:36.7851904Z"
+      }
+    },
+    {
+      "case": "refuse-max-over",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "MaxSeconds must be within 1..43200",
+        "utc": "2026-12-05T12:12:37.1539766Z"
+      }
+    },
+    {
+      "case": "refuse-max-negative",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "MaxSeconds must be within 1..43200",
+        "utc": "2026-12-05T12:12:37.5253468Z"
+      }
+    },
+    {
+      "case": "refuse-poll-0",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "PollSeconds must be within 1..60",
+        "utc": "2026-12-05T12:12:37.8844367Z"
+      }
+    },
+    {
+      "case": "refuse-hold-0",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "SelfTestHoldSeconds must be within 1..120",
+        "utc": "2026-12-05T12:12:38.2434277Z"
+      }
+    },
+    {
+      "case": "refuse-stopfile-exists",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "stop file already exists before acquire",
+        "utc": "2026-12-05T12:12:38.6057304Z"
+      }
+    },
+    {
+      "case": "refuse-run-missing-params",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "missing parameter Freeze",
+        "utc": "2026-12-05T12:12:38.9664530Z"
+      }
+    },
+    {
+      "case": "refuse-wrong-permit-sha",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "sha256 mismatch for docs/reviews/2026-12-05/main-session3-resume-permit.json: 9b0368cfdc327e092dcdb3ccd7c9049f571947f83adff1d31a0d65223ccad161",
+        "utc": "2026-12-05T12:12:39.3487541Z"
+      }
+    },
+    {
+      "case": "refuse-existing-log-dir",
+      "expected": "exit 2; existing directory not modified",
+      "passed": false,
+      "exit_code": 1
+    },
+    {
+      "case": "selftest-detached-stop-file",
+      "expected": "-Detach returns HELD; hidden wrapper releases on stop file and exits",
+      "passed": true,
+      "detach": {
+        "requested_utc": "2026-12-05T12:12:40.0261323Z",
+        "wrapper_pid": 45924,
+        "wrapper_creation_utc": "2026-12-05T12:12:40.0333035Z",
+        "argv": [
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-File",
+          "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+          "-Mode",
+          "selftest",
+          "-LogDir",
+          "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\selftest-detached",
+          "-MaxSeconds",
+          "120",
+          "-SelfTestHoldSeconds",
+          "90",
+          "-StopFile",
+          "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\detached.stop"
+        ],
+        "observed": "HELD",
+        "log_dir": "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\selftest-detached"
+      },
+      "release": {
+        "status": "RELEASED",
+        "reason": "stop_file",
+        "detail": null,
+        "acquired_utc": "2026-12-05T12:12:40.4544160Z",
+        "released_utc": "2026-12-05T12:12:41.7677567Z",
+        "held_seconds": 1.312,
+        "acquire_thread_id": 57604,
+        "release_thread_id": 57604,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 0,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    },
+    {
+      "case": "dryrun-authorized-resume",
+      "expected": "exit 0; HELD; launcher -DryRun DRY_RUN_NOT_LAUNCHED with --resume --resume-permit; nothing created; RELEASED dryrun_complete",
+      "passed": true,
+      "exit_code": 0,
+      "exact_command": "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 --resume --resume-permit docs/reviews/2026-12-05/main-session3-resume-permit.json",
+      "plan_freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+      "plan_authorization_sha256": "6b6fe73ac2e47e29d19e200d07fa3b245cc7aa215b6b10dd20d64f95c39692d6",
+      "release": {
+        "status": "RELEASED",
+        "reason": "dryrun_complete",
+        "detail": "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 --resume --resume-permit docs/reviews/2026-12-05/main-session3-resume-permit.json",
+        "acquired_utc": "2026-12-05T12:12:43.5899158Z",
+        "released_utc": "2026-12-05T12:12:44.4996950Z",
+        "held_seconds": 0.909,
+        "acquire_thread_id": 19532,
+        "release_thread_id": 19532,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 2,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    }
+  ],
+  "watched_files_unchanged": true,
+  "watched_file_sha256": {
+    "tools/run_with_keep_awake.ps1": "4fc9fa342c8d74cd92ead6b3ec496e0740e078025f5876adc461435db19f04dd",
+    "tools/launch_frozen_study.ps1": "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6",
+    "tools/check_launch_survival.ps1": "6831b6449e1ec4140020c068650f8a432a5249d5cc39eb4b779984ef54e3ce71",
+    "tools/keep_awake.py": "26b1d9554137c9a8ea66a750093fee8fba2ab3bdb6e4edf98107d7caa2d504c7",
+    "tools/start_keep_awake.ps1": "3d22e2a55a4ae4728720457aadce39c5f72c476430cfec82dbb939f6c0929594",
+    "scripts/run_experiments.py": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "scripts/run_policy.py": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "scripts/session_validation.py": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+    "evidence/freezes/main-v1/freeze.json": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+    "build/kernel-v2/Release/benchmark_server.exe": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build/kernel-v2/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "results/main-formal-v1/state.json": "ba8a13003dcf13eb457a3fa04d43e114ac30f8fca13a0e35b9633e32b65b7467",
+    "results/main-formal-v1/report.json": "4194a29862c66fcc476110dbebc4ffbecba5e6397661edf7489dfda3f815e943",
+    "results/main-formal-v1/session-3-attempt-1/report.json": "d6668116d93869b9ee745e6625fc7a1b36461ca12e9f3a34c00fb7e9e2ffc0e1",
+    "results/main-formal-v1/session-3-attempt-1/raw.jsonl": "914b9294d040a2da6e48fd7e96244da40731ee7f8891ade14306663473e870e1",
+    "docs/reviews/2026-12-05/main-session3-resume-permit.json": "9b0368cfdc327e092dcdb3ccd7c9049f571947f83adff1d31a0d65223ccad161"
+  },
+  "benchmark_server_running_after": false,
+  "no_benchmark": true,
+  "notes": [
+    "Self-tests and the dry run hold ES_CONTINUOUS|ES_SYSTEM_REQUIRED briefly; no ES_DISPLAY_REQUIRED and no power settings changed.",
+    "The dry run invoked the unchanged launcher with -DryRun; the wrapper (powershell.exe) was in its ancestor chain.",
+    "Limitation: cannot block explicit user or application sleep requests."
+  ]
+}

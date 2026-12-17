@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-04T20:41:50.1435992Z",
+  "status": "RUNNING_NOT_ACCEPTED",
+  "runner_pid": 27216,
+  "server_pid": 61156,
+  "lock_creation_matches": true,
+  "files": [
+    {
+      "name": "raw.jsonl",
+      "bytes": 487760,
+      "lines": 162,
+      "last_write_utc": "2026-12-04T20:41:35.8379536Z"
+    },
+    {
+      "name": "warmups.jsonl",
+      "bytes": 35672,
+      "lines": 48,
+      "last_write_utc": "2026-12-04T19:58:32.9853944Z"
+    }
+  ],
+  "stderr_bytes": 0,
+  "action": "Lightweight observation only; no experiment restarted"
+}

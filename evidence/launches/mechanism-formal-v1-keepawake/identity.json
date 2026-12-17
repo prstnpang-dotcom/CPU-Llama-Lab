@@ -1,0 +1,25 @@
+{
+    "pid":  70236,
+    "process_creation_utc":  "2026-12-05T16:47:19.6872583Z",
+    "mode":  "run",
+    "script":  "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+    "script_sha256":  "4044692eeb7fe0af9c638f7a662ba50d88ea1e4f3e2664720120759505286b5e",
+    "bound_parameters":  {
+                             "Mode":  "run",
+                             "LogDir":  "evidence/launches/mechanism-formal-v1-keepawake",
+                             "MaxSeconds":  28800,
+                             "StopFile":  "evidence/launches/mechanism-formal-v1-keepawake.stop",
+                             "Freeze":  "evidence/freezes/mechanism-v1/freeze.json",
+                             "ExpectedFreezeSha256":  "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+                             "Authorization":  "docs/reviews/2026-12-04/mechanism-formal-authorization.json",
+                             "ExpectedAuthorizationSha256":  "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+                             "Out":  "results/mechanism-formal-v1",
+                             "LauncherLogDir":  "evidence/launches/mechanism-formal-v1",
+                             "CooldownAfterState":  "results/main-formal-v1/state.json",
+                             "CooldownSeconds":  600
+                         },
+    "requested_flags":  "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+    "display_required":  false,
+    "power_settings_changed":  false,
+    "limitation":  "Cannot block explicit user or application sleep requests."
+}

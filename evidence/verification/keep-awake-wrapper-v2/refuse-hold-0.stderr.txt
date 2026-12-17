@@ -1,0 +1,1 @@
+SelfTestHoldSeconds must be within 1..120

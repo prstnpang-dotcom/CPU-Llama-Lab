@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "reviewer": "Codex independent coordinator",
+  "reviewed_at_utc": "2026-12-04T13:43:34.808217+00:00",
+  "scope": "Operational amendment v1.3 and targeted fix acceptance; allows one separately scoped mechanism pilot v2, not formal execution",
+  "operational_amendment_sha256": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+  "executor_report_sha256": "81b61228e47b34fd01502d3429029b435e7d4802f9a5ad246b5cc8896249b909",
+  "checked_hashes": {
+    "scripts/run_policy.py": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "scripts/run_experiments.py": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "scripts/session_validation.py": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+    "scripts/formal_gate.py": "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8",
+    "scripts/freeze_study.py": "82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d",
+    "scripts/analyze_formal.py": "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55",
+    "scripts/measure_memory.py": "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+    "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "tests/test_runner_policy.py": "573dc095945e69d4d11d0aa6e01dde84b0bf68361df607517d2a92df5b2f2c30",
+    "tests/test_measurement_path_invariance.py": "9b1ede92275ce51c1bd4a7588973407a25bfcac16ea360e95dfcb0c2ab038f02",
+    "tests/test_formal_gate.py": "90df7cb51c7893102cbc2d32efe5689a2282408276064fb530e7de487d25b9e1",
+    "tests/test_formal_analysis.py": "99ef056c06bfe692c1d419d7e0e0469706e74ab54a91186210ded9f75e7633b9",
+    "tests/test_session_validation.py": "56ac979af0de538acb3f0945f775ad6d017dabff6df7eb390fa4a468293e3296",
+    "docs/operational-amendment-v1.3.md": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+    "docs/report-en.md": "a7b0cd328612fee0f803c8f7bc01cfb8ecc8baad3bb38ab44240780c1ba6cf83",
+    "docs/claims.csv": "000dc2ee239c047cefe1496a1296a3c94fd1a0acb902079273ed900444847063",
+    "docs/pilot-runner.md": "d1132c5ae54a50bc69d42f7591a563d5e6be4870d0d1f9ff98acecbdd3039fe4",
+    "docs/formal-runbook.md": "8fb5fcfaa8c3beb774a1c20100269e804ace5a1dfa058208e49b1e4fee4b6121",
+    ".agents/skills/verify-cpu-llama/SKILL.md": "266d5e54ae08877426f8516d481d67c5940c0859dd469a434dc4bfe25d8e5f14",
+    ".agents/skills/verify-cpu-llama/features/README.md": "41bc089765efea4dd9e81ecc5d6c285de171f15d65a022bc23d1364a6c37431d",
+    ".agents/skills/verify-cpu-llama/scripts/runner-doctor.ps1": "be311889cb078546f6565a9b894ccb4d1ca68896750044d1a60eb1df36af8df7",
+    "build/kernel-v2/Release/benchmark_server.exe": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build/kernel-v2/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "evidence/verification/operational-v1.3-codex-partial-review/adversarial-cooldown.json": "7b50a23c079872c123503864cf6e58fab071caa33d2e29e6f00798c93bfa8c4f"
+  },
+  "independent_targeted_tests": [
+    "test_runner_policy.SessionCooldown.test_codex_counterexamples_now_rejected",
+    "test_runner_policy.SessionCooldown.test_first_session_orphan_restart",
+    "test_runner_policy.PilotAcceptanceScope.test_post_review_helper_mutation_rejected_before_execution"
+  ],
+  "checks": [
+    "All executor evidence file hashes match current files",
+    "74 test results and actual outputs reviewed; not redundantly rerun",
+    "Three changed-behavior regression methods independently passed including original counterexamples",
+    "Static review of anchor consistency/provenance, pilot/helper freeze binding",
+    "Original model/chat feature links restored; doctor explicitly NOT_CHECKED authorization",
+    "E2 end-to-end confound disclosed",
+    "Measured loops/client/binary invariant evidence reused"
+  ],
+  "limitations": [
+    "Real resident orchestrator orphan recovery integration remains NOT_RUN; no claim of full integration coverage",
+    "Single new complete E2 pilot required to establish1200s feasibility",
+    "Prepatch main budget and current harness differ only outside measured path; amendment discloses this"
+  ],
+  "formal_allowed": false
+}

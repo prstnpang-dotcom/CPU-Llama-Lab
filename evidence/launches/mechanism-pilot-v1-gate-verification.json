@@ -1,0 +1,71 @@
+{
+  "schema": "executor-gate-verification-v1",
+  "status": "EXECUTOR_VERIFIED_CONSISTENT",
+  "is_review_pass": false,
+  "note": "Executor read-only verification of the existing independently issued acceptance; the original acceptance remains the binding authorization. Not a review.",
+  "verified_at_utc": "2026-12-03T22:22:04.120008+00:00",
+  "verified_by": "claude-opus-5-5 (sole executor)",
+  "checks": {
+    "acceptance_status_pass": true,
+    "pilot_allowed": true,
+    "formal_allowed_false": true,
+    "runner_scope_check_mismatches": [],
+    "allowed_tile_32": true,
+    "mode_matches": true,
+    "git_commit_matches_build": true,
+    "supersedes_v1_hash_matches": true,
+    "metadata_correction_hash_matches": true,
+    "metadata_correction_binds_schedule": true,
+    "original_metadata_hash_matches": true,
+    "generator_script_hash_matches": true,
+    "selection_review_hash_matches": true,
+    "evidence_files_exist": true,
+    "rows": 8,
+    "unique_run_ids": true,
+    "row_fields_ok": true,
+    "docs_first_two_development": true,
+    "doc_hashes_match": true,
+    "input_prefix_hashes_match": true,
+    "warmup_prefixes_development_00_match": true,
+    "blocks": 4,
+    "pairing_A_B00_every_block": true,
+    "order_index_0_to_7": true,
+    "contiguous_two_row_blocks": true,
+    "position_counts": {
+      "A": {
+        "0": 2,
+        "1": 2
+      },
+      "B00": {
+        "1": 2,
+        "0": 2
+      }
+    },
+    "position_counts_match_acceptance": true,
+    "expected_warmup_rows": 8,
+    "output_dir_absent": true,
+    "lock_absent": true
+  },
+  "file_sha256": {
+    "docs/reviews/2026-12-04/mechanism-pilot-acceptance-v2.json": "a5f436cab9cc478731adab48cbb902d83bc0ec363a0883995c5d93222ad5bb6b",
+    "docs/reviews/2026-12-04/mechanism-pilot-acceptance.json": "f85e29dff65a65ee38b2172cba11e08a683fe677a044514a46fa5c2a0487f712",
+    "evidence/schedules/mechanism-pilot-v1/schedule.jsonl": "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+    "evidence/schedules/mechanism-pilot-v1/metadata.json": "ac0e28865da44f66fc4393181249c532df6ff9d94fef5d117f0ff155981fe675",
+    "evidence/schedules/mechanism-pilot-v1/metadata-correction.json": "9762bd40037cb2162b98eb8e2010d7837465504f8111f45406cb3035ed887310",
+    "scripts/make_development_schedule.py": "1937b7bc437fb7fb205c980b3ed9730a1c8d8f5445bd512cf3b18ace4ffc3348",
+    "build/kernel-v2/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "build/kernel-v2/Release/benchmark_server.exe": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "scripts/run_experiments.py": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+    "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "scripts/session_validation.py": "8acc265acde5bf953148a4dd44a7b4036b13c0e69127d17406f4523bd05c957e",
+    "scripts/analyze.py": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+    "scripts/doctor.py": "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e",
+    "scripts/estimate_mechanism_budget.py": "159db7327b1769317a3b2c9ab2e17a71c17e66f04966ec64767f3b0446fb6dd8",
+    "docs/development-selection-v1.2.md": "f1e708aa27048b628826891f988863a8b01131c8c5a17f6c4e39045661ebb7fe",
+    "data/manifests/wikitext-v1/manifest.json": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "docs/reviews/2026-12-04/tile-selection-result-review.json": "29bc1113eeb3ea69bedf5fa27cca6fc307ab207baa7a7cc2f1136eb86b97c8f9",
+    "docs/reviews/2026-12-04/kernel-v2-asan.json": "daea5715e73291c8a41ec563ab4ed14cb4bb7217085a46e99c62fee4d138a1b6",
+    "evidence/verification/natural-fourpath-kernel-v2/report.json": "ef2157ccff8b66075dd09a4d072b9e27d1b0fa208522468c96aaa97909a6002b",
+    "docs/reviews/2026-12-04/tile-schedule-review.json": "4285a5984a8dceabc8fa33fb86d84c9ca64935616a06fe486c0b490ad9f07248"
+  }
+}

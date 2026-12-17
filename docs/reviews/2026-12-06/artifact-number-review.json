@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "checks": [
+    "18 main plotted estimates/intervals exactly equal accepted analysis",
+    "E2 and memory plotted records exactly equal accepted source",
+    "E3 reconstructed manifest digest,29compiled files and trace binary independently matched",
+    "2560 position entries and quantiles independently recomputed",
+    "Four margin plots use B00 length128 data exactly",
+    "Development tile ratios and20 micro observations independently matched",
+    "All four provenance output/source hashes matched"
+  ],
+  "provenance": [
+    {
+      "path": "docs/figures/main-formal/provenance.json",
+      "sha256": "72354091b21db8a277bb56c9480d1b5885660ddb3cf87d26342b3e9151bee95d"
+    },
+    {
+      "path": "docs/figures/mechanism/provenance.json",
+      "sha256": "b5255fbbe9e20fefe63d13316d882be18d1a7ec3576095b78ec85994d02ca67a"
+    },
+    {
+      "path": "docs/figures/margins/provenance.json",
+      "sha256": "d145259756e4c9785295acb8448ebdd236b0fd4c46fb544165dc4d155a65f7d3"
+    },
+    {
+      "path": "docs/figures/development/provenance.json",
+      "sha256": "022bbb2b73b95abff6dd2ac15e61c285089e243e4111caf93076ef8e9e8c65f2"
+    }
+  ],
+  "limitations": [
+    "Figure raster visual inspection separately required",
+    "E3 lineage is reconstructed bytes with verified digest, not newly discovered original file",
+    "Main session/interaction plots use report directly; CSV contains workload ratios only"
+  ]
+}

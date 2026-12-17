@@ -1,0 +1,2 @@
+{"utc": "2026-12-05T12:03:37.482756+00:00", "event": "start", "pid": 81772}
+{"utc": "2026-12-05T12:03:37.486764+00:00", "event": "refused", "reason": "--max-seconds must be within 1..43200"}

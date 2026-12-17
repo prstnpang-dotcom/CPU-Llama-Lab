@@ -1,0 +1,2 @@
+{"top_report_status": "PASS", "top_report_rows": 2160, "validate_accepted_rows": 2160, "expected_rows": 2160, "top_raw_hash_matches": true, "derived_raw_equals_concatenated_accepted_raws": true}
+{'session-1': ('PASS', 720, 'session-1-attempt-1', None), 'session-2': ('PASS', 720, 'session-2-attempt-1', 600.016321), 'session-3': ('PASS', 720, 'session-3-attempt-2', 1905.064824)}

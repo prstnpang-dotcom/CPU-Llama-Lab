@@ -1,0 +1,7 @@
+Stop-Refused : MaxSeconds must be within 1..43200
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:96 ×Ö·û: 52
++ ... onds -gt 43200) { Stop-Refused 'MaxSeconds must be within 1..43200' }
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Stop-Refused
+ 

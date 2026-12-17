@@ -1,0 +1,15 @@
+{
+  "scope": "exploratory fixed-prefix smoke, not formal tolerance freeze",
+  "max_abs": 0.00010013580322265625,
+  "relative_l2": 2.0261854842829052e-06,
+  "argmax_matches": 16,
+  "positions": 16,
+  "finite": true,
+  "criteria": {
+    "max_abs": 0.001,
+    "relative_l2": 0.0001,
+    "all_argmax": true
+  },
+  "exe_sha256": "1ea17c984dcb478450afd1d24475ba77bc98781cbfc00b94caec76f653d26a04",
+  "passed": true
+}

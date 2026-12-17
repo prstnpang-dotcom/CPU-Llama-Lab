@@ -1,0 +1,304 @@
+{
+  "schema": "harness-snapshot-v1",
+  "label": "pre-v1.3 harness (pre operational-hardening patch)",
+  "captured_at_utc": "2026-12-03T22:34:58.772999+00:00",
+  "git_head": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+  "inference_binary_build_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+  "exe_sha256": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+  "build_manifest_sha256": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+  "note": "Harness revision (Python scripts) is distinct from the inference binary build commit. These copies reproduce the harness used for tile selection, long pilot (both attempts) and mechanism pilot v1.",
+  "roles": {
+    "runner": {
+      "path": "scripts/run_experiments.py",
+      "sha256": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885"
+    },
+    "client": {
+      "path": "scripts/persistent_benchmark.py",
+      "sha256": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880"
+    },
+    "session_validation": {
+      "path": "scripts/session_validation.py",
+      "sha256": "8acc265acde5bf953148a4dd44a7b4036b13c0e69127d17406f4523bd05c957e"
+    },
+    "formal_gate": {
+      "path": "scripts/formal_gate.py",
+      "sha256": "af5e094d0420d877ca2170fc93f17928b86bf0f31af8d2368cda04cee5c05813"
+    },
+    "freeze_generator": {
+      "path": "scripts/freeze_study.py",
+      "sha256": "a25d00bd3aaa324a0c4e1ed9c79cb2ca39c3c18cac1148299402301b7e1a1eee"
+    },
+    "analysis": {
+      "path": "scripts/analyze.py",
+      "sha256": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b"
+    },
+    "formal_analysis": {
+      "path": "scripts/analyze_formal.py",
+      "sha256": "f1e4cdcd0443fd3bceabf0e0e71d828bdf402a46f5df8b556e6696a09a01ca9f"
+    },
+    "mechanism_analysis": {
+      "path": "scripts/analyze_mechanism.py",
+      "sha256": "571c56510f9b1390fae8b25b2022a7cf4cea110117412ca91a693a7473d89b7c"
+    },
+    "budget": {
+      "path": "scripts/estimate_budget.py",
+      "sha256": "619144ba686afb02f77c9ee4ec50a2a6c0e9375f421a34335c1a7a99cf700bcd"
+    },
+    "mechanism_budget": {
+      "path": "scripts/estimate_mechanism_budget.py",
+      "sha256": "159db7327b1769317a3b2c9ab2e17a71c17e66f04966ec64767f3b0446fb6dd8"
+    },
+    "memory_probe": {
+      "path": "scripts/measure_memory.py",
+      "sha256": "276a5ec1412fea6234a76b9f05f8dbe6c51c582036b935c3deb0da58fd76ce66"
+    },
+    "doctor": {
+      "path": "scripts/doctor.py",
+      "sha256": "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e"
+    }
+  },
+  "all_equal_git_head": true,
+  "untracked": [],
+  "files": [
+    {
+      "path": "scripts/analyze.py",
+      "sha256": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+      "snapshot_sha256": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/analyze_development.py",
+      "sha256": "8a282c65413556ee6fbdec8fb7b47badd536143b63e00b69e5b159d4dfb138dc",
+      "snapshot_sha256": "8a282c65413556ee6fbdec8fb7b47badd536143b63e00b69e5b159d4dfb138dc",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/analyze_formal.py",
+      "sha256": "f1e4cdcd0443fd3bceabf0e0e71d828bdf402a46f5df8b556e6696a09a01ca9f",
+      "snapshot_sha256": "f1e4cdcd0443fd3bceabf0e0e71d828bdf402a46f5df8b556e6696a09a01ca9f",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/analyze_mechanism.py",
+      "sha256": "571c56510f9b1390fae8b25b2022a7cf4cea110117412ca91a693a7473d89b7c",
+      "snapshot_sha256": "571c56510f9b1390fae8b25b2022a7cf4cea110117412ca91a693a7473d89b7c",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/build_identity.py",
+      "sha256": "72f407c2d3492c7a44bdbd09f9484568ecf32278fbc4ba6bd3293f25dad8cf30",
+      "snapshot_sha256": "72f407c2d3492c7a44bdbd09f9484568ecf32278fbc4ba6bd3293f25dad8cf30",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/chat.py",
+      "sha256": "c3358baf5c0ac89b541dc07589effcb81452d7d6adec2d25e68ddf014cc0939c",
+      "snapshot_sha256": "c3358baf5c0ac89b541dc07589effcb81452d7d6adec2d25e68ddf014cc0939c",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/chat_utils.py",
+      "sha256": "ba311a6abbd9c361abbea7ae675ac08ac3614e3b060ca28038f7ef5c2cc3df91",
+      "snapshot_sha256": "ba311a6abbd9c361abbea7ae675ac08ac3614e3b060ca28038f7ef5c2cc3df91",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/compare_batch.py",
+      "sha256": "e16841c98c107655adae12b3e3725bf702c6e6fc4557e344685e2fde7668017b",
+      "snapshot_sha256": "e16841c98c107655adae12b3e3725bf702c6e6fc4557e344685e2fde7668017b",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/compare_layers.py",
+      "sha256": "cfb1a65916394b0ad4885805a1f1d8a3fc23d7eb33fbf486c33bf71cc3894cdc",
+      "snapshot_sha256": "cfb1a65916394b0ad4885805a1f1d8a3fc23d7eb33fbf486c33bf71cc3894cdc",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/compare_ops.py",
+      "sha256": "7fa574979f82c98ba3eb785d35b48a28cc9ce8c0e0a484f48aef785a25b31bb2",
+      "snapshot_sha256": "7fa574979f82c98ba3eb785d35b48a28cc9ce8c0e0a484f48aef785a25b31bb2",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/compare_reference.py",
+      "sha256": "c7b5eca5a2b924d591050c0071aa4005d597d0b4325070dcbba7a8eaec0ad3be",
+      "snapshot_sha256": "c7b5eca5a2b924d591050c0071aa4005d597d0b4325070dcbba7a8eaec0ad3be",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/compare_variants.py",
+      "sha256": "2b75a3929351a2e8dd64336b8ad9bfd6206d62ac1f49ce692206f82e24894e81",
+      "snapshot_sha256": "2b75a3929351a2e8dd64336b8ad9bfd6206d62ac1f49ce692206f82e24894e81",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/diagnose_margins.py",
+      "sha256": "81300b94cb0aa6b78f94addc891be5b828dcde33b00e421d4e702af322213ca1",
+      "snapshot_sha256": "81300b94cb0aa6b78f94addc891be5b828dcde33b00e421d4e702af322213ca1",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/doctor.py",
+      "sha256": "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e",
+      "snapshot_sha256": "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/estimate_budget.py",
+      "sha256": "619144ba686afb02f77c9ee4ec50a2a6c0e9375f421a34335c1a7a99cf700bcd",
+      "snapshot_sha256": "619144ba686afb02f77c9ee4ec50a2a6c0e9375f421a34335c1a7a99cf700bcd",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/estimate_mechanism_budget.py",
+      "sha256": "159db7327b1769317a3b2c9ab2e17a71c17e66f04966ec64767f3b0446fb6dd8",
+      "snapshot_sha256": "159db7327b1769317a3b2c9ab2e17a71c17e66f04966ec64767f3b0446fb6dd8",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/export_weights.py",
+      "sha256": "27a8fcd7fea762091f35fe574b88b226de9da51e20a3714ce04a0531597792e1",
+      "snapshot_sha256": "27a8fcd7fea762091f35fe574b88b226de9da51e20a3714ce04a0531597792e1",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/formal_gate.py",
+      "sha256": "af5e094d0420d877ca2170fc93f17928b86bf0f31af8d2368cda04cee5c05813",
+      "snapshot_sha256": "af5e094d0420d877ca2170fc93f17928b86bf0f31af8d2368cda04cee5c05813",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/freeze_study.py",
+      "sha256": "a25d00bd3aaa324a0c4e1ed9c79cb2ca39c3c18cac1148299402301b7e1a1eee",
+      "snapshot_sha256": "a25d00bd3aaa324a0c4e1ed9c79cb2ca39c3c18cac1148299402301b7e1a1eee",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/make_development_schedule.py",
+      "sha256": "1937b7bc437fb7fb205c980b3ed9730a1c8d8f5445bd512cf3b18ace4ffc3348",
+      "snapshot_sha256": "1937b7bc437fb7fb205c980b3ed9730a1c8d8f5445bd512cf3b18ace4ffc3348",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/make_schedule.py",
+      "sha256": "bb786a51853a7895ab92848fe5737693e119d61b7f789a2d2d38a39137116c7e",
+      "snapshot_sha256": "bb786a51853a7895ab92848fe5737693e119d61b7f789a2d2d38a39137116c7e",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/measure_memory.py",
+      "sha256": "276a5ec1412fea6234a76b9f05f8dbe6c51c582036b935c3deb0da58fd76ce66",
+      "snapshot_sha256": "276a5ec1412fea6234a76b9f05f8dbe6c51c582036b935c3deb0da58fd76ce66",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/persistent_benchmark.py",
+      "sha256": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+      "snapshot_sha256": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/prepare_development.py",
+      "sha256": "7b77ade9ffee8895334f194fdc8112337c4345e4f9a8ed7ead1e3e58c94ee893",
+      "snapshot_sha256": "7b77ade9ffee8895334f194fdc8112337c4345e4f9a8ed7ead1e3e58c94ee893",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/prepare_wikitext.py",
+      "sha256": "b508a42bf298ca62fd6e8c87c2aabde5ffc25d78540a818ad53d9d7c94f8bb02",
+      "snapshot_sha256": "b508a42bf298ca62fd6e8c87c2aabde5ffc25d78540a818ad53d9d7c94f8bb02",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/reference_model.py",
+      "sha256": "2fd5af30f9868522e2d0c0b1b7bd9c66546126bc56a8e63f8de03946510d7844",
+      "snapshot_sha256": "2fd5af30f9868522e2d0c0b1b7bd9c66546126bc56a8e63f8de03946510d7844",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/render_report.py",
+      "sha256": "e81ff4ad05c5dd8466f8c9f716f8a77daf534bb302fdb604b37bcdcc2802b242",
+      "snapshot_sha256": "e81ff4ad05c5dd8466f8c9f716f8a77daf534bb302fdb604b37bcdcc2802b242",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "sha256": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+      "snapshot_sha256": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/session_validation.py",
+      "sha256": "8acc265acde5bf953148a4dd44a7b4036b13c0e69127d17406f4523bd05c957e",
+      "snapshot_sha256": "8acc265acde5bf953148a4dd44a7b4036b13c0e69127d17406f4523bd05c957e",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/verify.py",
+      "sha256": "c2af978ad102ebffca1af658a8ce420999ea658b09b0399b2766ddc2eb4b6e75",
+      "snapshot_sha256": "c2af978ad102ebffca1af658a8ce420999ea658b09b0399b2766ddc2eb4b6e75",
+      "equals_git_head": true
+    },
+    {
+      "path": "scripts/verify_model.py",
+      "sha256": "9ed02a306f21234cd37642ee7d4546f1ff9900bb57269bcb056b7d6840ebc015",
+      "snapshot_sha256": "9ed02a306f21234cd37642ee7d4546f1ff9900bb57269bcb056b7d6840ebc015",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "sha256": "6af47d2b378c95e521ff620f77e0c99903be8493f949740db63146a4318767d4",
+      "snapshot_sha256": "6af47d2b378c95e521ff620f77e0c99903be8493f949740db63146a4318767d4",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_budget.py",
+      "sha256": "99b567277b29472b8188f9fd16430e8869c7dfa67d2d01b9f5c5140133a5633d",
+      "snapshot_sha256": "99b567277b29472b8188f9fd16430e8869c7dfa67d2d01b9f5c5140133a5633d",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_chat_utils.py",
+      "sha256": "79d09922d96d36cd57ec88be1dee84f05bdb5922e4943c494e237c9f2a47a7b0",
+      "snapshot_sha256": "79d09922d96d36cd57ec88be1dee84f05bdb5922e4943c494e237c9f2a47a7b0",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_development_analysis.py",
+      "sha256": "ce2c4735181cca0e521ddce8268d2450085b24209f26f13758775355c97d8a7b",
+      "snapshot_sha256": "ce2c4735181cca0e521ddce8268d2450085b24209f26f13758775355c97d8a7b",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_formal_analysis.py",
+      "sha256": "c4b76c313e0e2ef481e33dbf940b7be1391f9dd573e3f2992d0cbd7e30df00e0",
+      "snapshot_sha256": "c4b76c313e0e2ef481e33dbf940b7be1391f9dd573e3f2992d0cbd7e30df00e0",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_formal_gate.py",
+      "sha256": "1ea19362c5bf52d7394f56b820416c9516622986e3f58b1f6d9d4493a423a5e3",
+      "snapshot_sha256": "1ea19362c5bf52d7394f56b820416c9516622986e3f58b1f6d9d4493a423a5e3",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_margins.py",
+      "sha256": "9fad7af2b6834ba75b3eb64307c3b17113a2dd98b2accec0c50ec30f1e93144c",
+      "snapshot_sha256": "9fad7af2b6834ba75b3eb64307c3b17113a2dd98b2accec0c50ec30f1e93144c",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_mechanism_analysis.py",
+      "sha256": "7261199d3ec7f954f08f4aaa3ada47a4b4d41e0fb08f7dbafb2bbfd74114625e",
+      "snapshot_sha256": "7261199d3ec7f954f08f4aaa3ada47a4b4d41e0fb08f7dbafb2bbfd74114625e",
+      "equals_git_head": true
+    },
+    {
+      "path": "tests/test_session_validation.py",
+      "sha256": "56ac979af0de538acb3f0945f775ad6d017dabff6df7eb390fa4a468293e3296",
+      "snapshot_sha256": "56ac979af0de538acb3f0945f775ad6d017dabff6df7eb390fa4a468293e3296",
+      "equals_git_head": true
+    }
+  ]
+}

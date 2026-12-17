@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "resume_allowed": true,
+  "identity_hash": "24b2dfefa4c668f14aef6ec0586213648a07d9f3a1dd26c91a606155a1135c3d",
+  "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+  "session_id": "session-3",
+  "next_attempt": 2,
+  "previous_attempt_report_hash": "d6668116d93869b9ee745e6625fc7a1b36461ca12e9f3a34c00fb7e9e2ffc0e1",
+  "orphan_record_sha256": null,
+  "review_sha256": "3f26702e5770fd329f2ed1a57854878ce131581d49e92bebca596b2868d89787",
+  "conditions": [
+    "Use verified keep-awake helper with finite expiry and stop file; record identity and ready state before inference",
+    "Retain sessions1/2 and all invalidated attempt1 evidence; fresh full48warmups720rows attempt2 only",
+    "At least600seconds after last process end, no concurrent benchmark; subsequent failure stops for independent review",
+    "Do not accept results without power-event check and independent validation"
+  ]
+}

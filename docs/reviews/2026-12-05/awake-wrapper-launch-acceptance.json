@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "launch_allowed": true,
+  "reviewed_at_utc": "2026-12-05T12:15:38.582306+00:00",
+  "wrapper_sha256": "aa3041c5a7e1c2eb636600a508fe229a461cce3a9e6abaac6f3f7184b235485a",
+  "verification_sha256": "5ecf46d8c782563da2aec174ea45e4e7325aded4b69f3032fcf1893fc9d900f4",
+  "resume_permit_sha256": "9b0368cfdc327e092dcdb3ccd7c9049f571947f83adff1d31a0d65223ccad161",
+  "scope": "One main session3 attempt2 launch using exact command in wrapper-preparation.json; no other launch",
+  "supersedes": "Independent Python helper production path; same finite-expiry/stop-file requirement fulfilled by parent PowerShell wrapper",
+  "checks": [
+    "Source reviewed; original launcher and frozen harness unchanged",
+    "14 executor tests passed; independent expiry/acquire/release test passed on same thread",
+    "Real authorized resume dryrun passed without inference"
+  ],
+  "conditions": [
+    "Separate survival check must confirm actual lock-matched runner (not launcher fallback), server and live wrapper",
+    "Record helper orchestration difference in final report/sensitivity",
+    "Require Windows power-event and full data review after completion",
+    "Any failure stops; no automatic retry; no stitching",
+    "Keep-awake cannot block explicit user/application sleep"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "build/research/Release/token_server.exe",
+    "models/smollm2-fp32"
+  ],
+  "exit": 0,
+  "stdout": "READY\n282\nERROR prefill token\n282\nOK\n282\n",
+  "stderr": "",
+  "passed": true
+}

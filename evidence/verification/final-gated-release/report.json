@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "exe_sha256": "4a3a1313578b08ec7de0991623a34b4c1dfd317b62d5f9d91eb51f2439f23db6",
+  "mtime_ns": 1796260759358721500,
+  "scope": "real 16token full/cache/causal/chunk/reset/capacity"
+}

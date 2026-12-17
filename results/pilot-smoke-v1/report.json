@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "git_commit": "74698d5722fc96ce3d1d33dc0b3819adafce7bec",
+    "dirty_diff_hash": "04817183712e5110526c43b97630814baf85ffcf469a3b2c5b6117a73b859598",
+    "source_hash": "310136297d15fb5f4eb62553e6a3fc9086c6343e214af498d4f1391b5c957751",
+    "exe_hash": "f8e8bed22245555a2090dfa21689fd827926d36c1d47a9ac44d0461846e1e40f",
+    "build_manifest_hash": "40d1325ad93c96dfa1f823a212ff0d6a5d01ec4b1b34368c2b6bc2034a7cc367",
+    "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "model_revision": "5a33ba103645800d7b3790c4448546c1b73efc71",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "threads": 1,
+    "tile": 32,
+    "schedule_hash": "e37a7b5deb5834cab296fb6b47c95f4637bce85062660ffd95172469fccea348",
+    "acceptance_hash": "b631c2e227e46da0f569fd8cf045a7a44d43b8d44fb1f8204499ca876dde10a7"
+  },
+  "rows": 8,
+  "raw_sha256": "f1383bd0939e456288dfcc2443ccee83298d7c40bcfefe79a36edf719a7298a1",
+  "token_equivalence": true,
+  "scope": "development smoke only; not formal speedup evidence"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "command": [
+      "powershell",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "scripts/build.ps1",
+      "-Preset",
+      "asan"
+    ],
+    "exit": 0,
+    "stdout": "Preset CMake variables:\n\n  CPULAB_ASAN=\"ON\"\n\n-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.\n-- Configuring done (0.1s)\n-- Generating done (0.1s)\n-- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/asan\n\u9002\u7528\u4e8e .NET Framework MSBuild \u7248\u672c 17.14.60+43b635718\n\n  cpulab.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\cpulab.lib\n  cpu_llama.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\cpu_llama.exe\n  infer.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\infer.exe\n  test_model.cpp\n  test_model.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\test_model.exe\n  test_ops.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\test_ops.exe\n  test_sampler.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\test_sampler.exe\n  test_tensor.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\test_tensor.exe\n  token_server.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\token_server.exe\nTest project D:/AI-Projects/CPU-Llama-Lab/build/asan\n    Start 1: tensor\n1/4 Test #1: tensor ...........................   Passed    0.04 sec\n    Start 2: cli_invalid\n2/4 Test #2: cli_invalid ......................   Passed    0.03 sec\n    Start 3: ops\n3/4 Test #3: ops ..............................   Passed    0.03 sec\n    Start 4: sampler\n4/4 Test #4: sampler ..........................   Passed    0.04 sec\n\n100% tests passed, 0 tests failed out of 4\n\nTotal Test time (real) =   0.15 sec\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\build\\asan\\Release\\test_model.exe",
+      "models/smollm2-fp32"
+    ],
+    "exit": 0,
+    "stdout": "PASS: 16 cached prefixes equal complete replay; reset and invalid token checked\n",
+    "stderr": ""
+  }
+]

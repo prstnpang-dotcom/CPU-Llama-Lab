@@ -1,0 +1,24 @@
+{
+    "requested_utc":  "2026-12-05T12:12:40.0261323Z",
+    "wrapper_pid":  45924,
+    "wrapper_creation_utc":  "2026-12-05T12:12:40.0333035Z",
+    "argv":  [
+                 "-NoProfile",
+                 "-ExecutionPolicy",
+                 "Bypass",
+                 "-File",
+                 "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+                 "-Mode",
+                 "selftest",
+                 "-LogDir",
+                 "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\selftest-detached",
+                 "-MaxSeconds",
+                 "120",
+                 "-SelfTestHoldSeconds",
+                 "90",
+                 "-StopFile",
+                 "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\detached.stop"
+             ],
+    "observed":  "HELD",
+    "log_dir":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\selftest-detached"
+}

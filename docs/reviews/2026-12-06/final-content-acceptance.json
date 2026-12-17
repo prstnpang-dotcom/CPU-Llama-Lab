@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-12-05T21:04:51.361077+00:00",
+  "scope": "Final content and numerical consistency, limited independent visual sampling; final manifest review separate",
+  "bound_sha256": {
+    "docs/report-en.md": "6ccbcef527b7e4e0ac101518cbe296c9909e6df9e8bc3f23c59bd4d2cee3b4d1",
+    "docs/summary-en.md": "bb136f9fc6bf4d064b5e72240d8fbead18adbf0b6ab7e69812ac65d8434d3f9f",
+    "docs/cv-project-descriptions.md": "0ac52c10d33229a376b4a02614909fe1031009a96c8184b09e6ef1119103b994",
+    "docs/claims.csv": "5f35a67c56a857344da62326801c87b008a84417589c203c6c929471fd544c22",
+    "docs/AI_USAGE.md": "8dd3bfc5150aa8abed38c70aae34d0bb4adcd00ffa96397227e6f98c33f07487",
+    "AI_USAGE.md": "2e731c1ab2360e3281172ea8a0d9f6b5e32255fbeeb747595c2ae1a15cfbac14",
+    "docs/contributions.md": "6fe4fa8c6e5f5dc27a575af341bdcd313e97e5d5007ef011fe646a8909084830",
+    "docs/report-evidence-map.md": "2bbf10b7268cd7e8b1f3594938abd72dcd9b8b033ae430436f11aab235a638ea",
+    "docs/reproduce.md": "0769b1bac7aa15f6214dbba11e4a6db999ab32d8a01cf16ffe739d1fccbd42ad",
+    "README.md": "868eb50155d2fce584fe8e4da4f1ccaa9ba06fe31d1a0b81b83cc00b9f585c67",
+    "docs/pdf/report-en.pdf": "f3d4fc50542f674caaf3c42ba813e7e545bfc9846e844b45880ec84a7f4c4edb",
+    "docs/pdf/summary-en.pdf": "3438be860daf28f7d3932f14e8937f20343b17e2925e0dfaf62b66327974dcb1",
+    "docs/figures/mechanism-v2/provenance.json": "d9a6c3ff9cc4ef9b6c6086a7d9068041ba61b234c8300d963c57f48057ad0b84",
+    "docs/reviews/2026-12-06/artifact-number-review.json": "b5d50f58eff033ffeaa7e835f86fad5e8e0f650c0ed8dc3acbdd9b39e98afe30"
+  },
+  "checks": [
+    "Primary negative result, exploratory gains and conditional CI limitations accurately stated",
+    "E2 end-to-end confounding and active/reserved memory distinctions explicit",
+    "E3 historical digest and identical binary/compiled files independently verified",
+    "AI assistance and pending personal mastery disclosed; no unaided-authorship or publication claim",
+    "CV batched-prefill/incremental-decode wording corrected; English summary/CV numerical spacing corrected",
+    "Eight figure numerical/provenance paths checked; revised memory plot has no legend overlap and unchanged plotted values",
+    "Two fresh frozen-analysis report JSONs exactly equal accepted reports",
+    "Report page3 and summary1page visually inspected; full six-page visual acceptance supplied by root"
+  ],
+  "remaining": [
+    "Final artifact manifest verification",
+    "Personal learning/oral defense pending; not a project artifact failure",
+    "Clean-machine rebuild unverified; GitHub publication not authorized"
+  ],
+  "nonblocking_note": "Minor prose spacing remains in AI_USAGE On6December2026; no semantic effect."
+}

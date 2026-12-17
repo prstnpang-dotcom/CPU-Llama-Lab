@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Interrupted third attempt invalidation and one full-session retry; first two sessions retained",
+  "reviewed_at_utc": "2026-12-05T12:08:02.530964+00:00",
+  "evidence_hashes": {
+    "evidence/recovery/main-formal-v1-session3-sleep-20261205T114419Z/power-events-sessions-1-2.json": "e9abab1ff25e23d587a8fe4cadf46d98264bea37a18104f5153ba2f02fdcc8c4",
+    "evidence/verification/keep-awake-helper-v1/report.json": "2582ae5a4c0325b1b03479d977663e2a731a1ad272ae89dfd595013a0ac677ad",
+    "docs/reviews/2026-12-05/sleep-recovery-data-review.json": "ad0b571c67affffc5c1a07c5b5ed4c25c83f98f6990fa41e98bb45d345ca240b",
+    "evidence/recovery/main-formal-v1-session3-sleep-20261205T114419Z/diagnostic-report.json": "bdd9369704a1cc05faaa758848b2bb8fb8c20bffcf0e39669e4de324a7d5a42e"
+  },
+  "helper_sha256": "26b1d9554137c9a8ea66a750093fee8fba2ab3bdb6e4edf98107d7caa2d504c7",
+  "starter_sha256": "3d22e2a55a4ae4728720457aadce39c5f72c476430cfec82dbb939f6c0929594",
+  "checks": [
+    "Prior two sessions each720 validated against exact schedule and frozen identity; matching token pairs and warmups",
+    "All frozen files unchanged",
+    "Power logs cover both accepted windows; no sleep or clock changes; positive control detects interrupted third attempt",
+    "Helper executor tests and independent acquire/expiry/release successful",
+    "Stopped only verified server; runner invalidated and released lock; failed attempt retained"
+  ],
+  "limits": [
+    "Keep-awake cannot block explicit sleep; check power events after every session",
+    "Helper is additional orchestration process; disclose for retry and sensitivity analysis",
+    "No auto retry or stitching; failed attempt excluded",
+    "Session3 and complete main results not yet accepted",
+    "Helper reviewed only for documented valid arguments; no general CLI robustness claim"
+  ]
+}

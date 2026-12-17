@@ -1,0 +1,32 @@
+[
+  {
+    "vocab": 1658,
+    "hf_logit": -0.008633613586425781,
+    "cpp_logit": -0.008745658211410046,
+    "fp64_projection_hf_hidden": -0.008632098242969732,
+    "fp64_projection_cpp_hidden": -0.00874778583852276,
+    "hidden_propagation_component": -0.00011568759555302677,
+    "cpp_projection_rounding_component": 2.127627112713526e-06,
+    "hf_projection_rounding_component": -1.5153434560488677e-06
+  },
+  {
+    "vocab": 8176,
+    "hf_logit": 0.0015039443969726562,
+    "cpp_logit": 0.0013849437236785889,
+    "fp64_projection_hf_hidden": 0.0015046248001340246,
+    "fp64_projection_cpp_hidden": 0.0013851429500277845,
+    "hidden_propagation_component": -0.00011948185010624002,
+    "cpp_projection_rounding_component": -1.9922634919566917e-07,
+    "hf_projection_rounding_component": -6.804031613683037e-07
+  },
+  {
+    "vocab": 10938,
+    "hf_logit": 0.0005181282758712769,
+    "cpp_logit": 0.0004052966833114624,
+    "fp64_projection_hf_hidden": 0.0005174041799094198,
+    "fp64_projection_cpp_hidden": 0.00040592730333344207,
+    "hidden_propagation_component": -0.00011147687657597771,
+    "cpp_projection_rounding_component": -6.306200219796665e-07,
+    "hf_projection_rounding_component": 7.240959618570741e-07
+  }
+]

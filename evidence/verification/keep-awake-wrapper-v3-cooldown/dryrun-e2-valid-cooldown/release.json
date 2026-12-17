@@ -1,0 +1,19 @@
+{
+    "status":  "RELEASED",
+    "reason":  "dryrun_complete",
+    "detail":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/mechanism-v1/freeze.json --acceptance docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-formal-v1",
+    "acquired_utc":  "2026-12-05T16:45:02.9794347Z",
+    "released_utc":  "2026-12-05T16:45:03.8936603Z",
+    "held_seconds":  0.913,
+    "acquire_thread_id":  42140,
+    "release_thread_id":  42140,
+    "clear_call_returned_hex":  "0x80000001",
+    "last_error":  2,
+    "system_state_after_release":  {
+                                       "ntstatus":  0,
+                                       "flags_hex":  "0x0",
+                                       "system_required_bit":  false,
+                                       "display_required_bit":  false
+                                   },
+    "note":  null
+}

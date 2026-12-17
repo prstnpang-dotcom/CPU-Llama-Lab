@@ -1,0 +1,7 @@
+Stop-Refused : PollSeconds must be within 1..60
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:97 ×Ö·û: 51
++ ... llSeconds -gt 60) { Stop-Refused 'PollSeconds must be within 1..60' }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Stop-Refused
+ 

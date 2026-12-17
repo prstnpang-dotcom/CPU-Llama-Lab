@@ -1,0 +1,19 @@
+{
+  "command": [
+    ".venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/chat.py",
+    "--max-new-tokens",
+    "4",
+    "--temperature",
+    "0.7",
+    "--top-k",
+    "10",
+    "--seed",
+    "42"
+  ],
+  "exit": 0,
+  "stdout": "{\"status\": \"EXPORT_VERIFIED\", \"tensors\": 272, \"bytes\": 538060032}\nCPU chat. /reset clears history; /quit exits.\nYou: Assistant: Hello! How can\nYou: Assistant: I'm a helpful\nYou: Session reset.\nYou: Assistant: Hello! How can\nYou: ",
+  "stderr": ""
+}

@@ -1,0 +1,272 @@
+model.embed_tokens.weight 2 49152 576 0 113246208
+model.layers.0.input_layernorm.weight 1 576 113246208 2304
+model.layers.0.mlp.down_proj.weight 2 576 1536 113248512 3538944
+model.layers.0.mlp.gate_proj.weight 2 1536 576 116787456 3538944
+model.layers.0.mlp.up_proj.weight 2 1536 576 120326400 3538944
+model.layers.0.post_attention_layernorm.weight 1 576 123865344 2304
+model.layers.0.self_attn.k_proj.weight 2 192 576 123867648 442368
+model.layers.0.self_attn.o_proj.weight 2 576 576 124310016 1327104
+model.layers.0.self_attn.q_proj.weight 2 576 576 125637120 1327104
+model.layers.0.self_attn.v_proj.weight 2 192 576 126964224 442368
+model.layers.1.input_layernorm.weight 1 576 127406592 2304
+model.layers.1.mlp.down_proj.weight 2 576 1536 127408896 3538944
+model.layers.1.mlp.gate_proj.weight 2 1536 576 130947840 3538944
+model.layers.1.mlp.up_proj.weight 2 1536 576 134486784 3538944
+model.layers.1.post_attention_layernorm.weight 1 576 138025728 2304
+model.layers.1.self_attn.k_proj.weight 2 192 576 138028032 442368
+model.layers.1.self_attn.o_proj.weight 2 576 576 138470400 1327104
+model.layers.1.self_attn.q_proj.weight 2 576 576 139797504 1327104
+model.layers.1.self_attn.v_proj.weight 2 192 576 141124608 442368
+model.layers.10.input_layernorm.weight 1 576 141566976 2304
+model.layers.10.mlp.down_proj.weight 2 576 1536 141569280 3538944
+model.layers.10.mlp.gate_proj.weight 2 1536 576 145108224 3538944
+model.layers.10.mlp.up_proj.weight 2 1536 576 148647168 3538944
+model.layers.10.post_attention_layernorm.weight 1 576 152186112 2304
+model.layers.10.self_attn.k_proj.weight 2 192 576 152188416 442368
+model.layers.10.self_attn.o_proj.weight 2 576 576 152630784 1327104
+model.layers.10.self_attn.q_proj.weight 2 576 576 153957888 1327104
+model.layers.10.self_attn.v_proj.weight 2 192 576 155284992 442368
+model.layers.11.input_layernorm.weight 1 576 155727360 2304
+model.layers.11.mlp.down_proj.weight 2 576 1536 155729664 3538944
+model.layers.11.mlp.gate_proj.weight 2 1536 576 159268608 3538944
+model.layers.11.mlp.up_proj.weight 2 1536 576 162807552 3538944
+model.layers.11.post_attention_layernorm.weight 1 576 166346496 2304
+model.layers.11.self_attn.k_proj.weight 2 192 576 166348800 442368
+model.layers.11.self_attn.o_proj.weight 2 576 576 166791168 1327104
+model.layers.11.self_attn.q_proj.weight 2 576 576 168118272 1327104
+model.layers.11.self_attn.v_proj.weight 2 192 576 169445376 442368
+model.layers.12.input_layernorm.weight 1 576 169887744 2304
+model.layers.12.mlp.down_proj.weight 2 576 1536 169890048 3538944
+model.layers.12.mlp.gate_proj.weight 2 1536 576 173428992 3538944
+model.layers.12.mlp.up_proj.weight 2 1536 576 176967936 3538944
+model.layers.12.post_attention_layernorm.weight 1 576 180506880 2304
+model.layers.12.self_attn.k_proj.weight 2 192 576 180509184 442368
+model.layers.12.self_attn.o_proj.weight 2 576 576 180951552 1327104
+model.layers.12.self_attn.q_proj.weight 2 576 576 182278656 1327104
+model.layers.12.self_attn.v_proj.weight 2 192 576 183605760 442368
+model.layers.13.input_layernorm.weight 1 576 184048128 2304
+model.layers.13.mlp.down_proj.weight 2 576 1536 184050432 3538944
+model.layers.13.mlp.gate_proj.weight 2 1536 576 187589376 3538944
+model.layers.13.mlp.up_proj.weight 2 1536 576 191128320 3538944
+model.layers.13.post_attention_layernorm.weight 1 576 194667264 2304
+model.layers.13.self_attn.k_proj.weight 2 192 576 194669568 442368
+model.layers.13.self_attn.o_proj.weight 2 576 576 195111936 1327104
+model.layers.13.self_attn.q_proj.weight 2 576 576 196439040 1327104
+model.layers.13.self_attn.v_proj.weight 2 192 576 197766144 442368
+model.layers.14.input_layernorm.weight 1 576 198208512 2304
+model.layers.14.mlp.down_proj.weight 2 576 1536 198210816 3538944
+model.layers.14.mlp.gate_proj.weight 2 1536 576 201749760 3538944
+model.layers.14.mlp.up_proj.weight 2 1536 576 205288704 3538944
+model.layers.14.post_attention_layernorm.weight 1 576 208827648 2304
+model.layers.14.self_attn.k_proj.weight 2 192 576 208829952 442368
+model.layers.14.self_attn.o_proj.weight 2 576 576 209272320 1327104
+model.layers.14.self_attn.q_proj.weight 2 576 576 210599424 1327104
+model.layers.14.self_attn.v_proj.weight 2 192 576 211926528 442368
+model.layers.15.input_layernorm.weight 1 576 212368896 2304
+model.layers.15.mlp.down_proj.weight 2 576 1536 212371200 3538944
+model.layers.15.mlp.gate_proj.weight 2 1536 576 215910144 3538944
+model.layers.15.mlp.up_proj.weight 2 1536 576 219449088 3538944
+model.layers.15.post_attention_layernorm.weight 1 576 222988032 2304
+model.layers.15.self_attn.k_proj.weight 2 192 576 222990336 442368
+model.layers.15.self_attn.o_proj.weight 2 576 576 223432704 1327104
+model.layers.15.self_attn.q_proj.weight 2 576 576 224759808 1327104
+model.layers.15.self_attn.v_proj.weight 2 192 576 226086912 442368
+model.layers.16.input_layernorm.weight 1 576 226529280 2304
+model.layers.16.mlp.down_proj.weight 2 576 1536 226531584 3538944
+model.layers.16.mlp.gate_proj.weight 2 1536 576 230070528 3538944
+model.layers.16.mlp.up_proj.weight 2 1536 576 233609472 3538944
+model.layers.16.post_attention_layernorm.weight 1 576 237148416 2304
+model.layers.16.self_attn.k_proj.weight 2 192 576 237150720 442368
+model.layers.16.self_attn.o_proj.weight 2 576 576 237593088 1327104
+model.layers.16.self_attn.q_proj.weight 2 576 576 238920192 1327104
+model.layers.16.self_attn.v_proj.weight 2 192 576 240247296 442368
+model.layers.17.input_layernorm.weight 1 576 240689664 2304
+model.layers.17.mlp.down_proj.weight 2 576 1536 240691968 3538944
+model.layers.17.mlp.gate_proj.weight 2 1536 576 244230912 3538944
+model.layers.17.mlp.up_proj.weight 2 1536 576 247769856 3538944
+model.layers.17.post_attention_layernorm.weight 1 576 251308800 2304
+model.layers.17.self_attn.k_proj.weight 2 192 576 251311104 442368
+model.layers.17.self_attn.o_proj.weight 2 576 576 251753472 1327104
+model.layers.17.self_attn.q_proj.weight 2 576 576 253080576 1327104
+model.layers.17.self_attn.v_proj.weight 2 192 576 254407680 442368
+model.layers.18.input_layernorm.weight 1 576 254850048 2304
+model.layers.18.mlp.down_proj.weight 2 576 1536 254852352 3538944
+model.layers.18.mlp.gate_proj.weight 2 1536 576 258391296 3538944
+model.layers.18.mlp.up_proj.weight 2 1536 576 261930240 3538944
+model.layers.18.post_attention_layernorm.weight 1 576 265469184 2304
+model.layers.18.self_attn.k_proj.weight 2 192 576 265471488 442368
+model.layers.18.self_attn.o_proj.weight 2 576 576 265913856 1327104
+model.layers.18.self_attn.q_proj.weight 2 576 576 267240960 1327104
+model.layers.18.self_attn.v_proj.weight 2 192 576 268568064 442368
+model.layers.19.input_layernorm.weight 1 576 269010432 2304
+model.layers.19.mlp.down_proj.weight 2 576 1536 269012736 3538944
+model.layers.19.mlp.gate_proj.weight 2 1536 576 272551680 3538944
+model.layers.19.mlp.up_proj.weight 2 1536 576 276090624 3538944
+model.layers.19.post_attention_layernorm.weight 1 576 279629568 2304
+model.layers.19.self_attn.k_proj.weight 2 192 576 279631872 442368
+model.layers.19.self_attn.o_proj.weight 2 576 576 280074240 1327104
+model.layers.19.self_attn.q_proj.weight 2 576 576 281401344 1327104
+model.layers.19.self_attn.v_proj.weight 2 192 576 282728448 442368
+model.layers.2.input_layernorm.weight 1 576 283170816 2304
+model.layers.2.mlp.down_proj.weight 2 576 1536 283173120 3538944
+model.layers.2.mlp.gate_proj.weight 2 1536 576 286712064 3538944
+model.layers.2.mlp.up_proj.weight 2 1536 576 290251008 3538944
+model.layers.2.post_attention_layernorm.weight 1 576 293789952 2304
+model.layers.2.self_attn.k_proj.weight 2 192 576 293792256 442368
+model.layers.2.self_attn.o_proj.weight 2 576 576 294234624 1327104
+model.layers.2.self_attn.q_proj.weight 2 576 576 295561728 1327104
+model.layers.2.self_attn.v_proj.weight 2 192 576 296888832 442368
+model.layers.20.input_layernorm.weight 1 576 297331200 2304
+model.layers.20.mlp.down_proj.weight 2 576 1536 297333504 3538944
+model.layers.20.mlp.gate_proj.weight 2 1536 576 300872448 3538944
+model.layers.20.mlp.up_proj.weight 2 1536 576 304411392 3538944
+model.layers.20.post_attention_layernorm.weight 1 576 307950336 2304
+model.layers.20.self_attn.k_proj.weight 2 192 576 307952640 442368
+model.layers.20.self_attn.o_proj.weight 2 576 576 308395008 1327104
+model.layers.20.self_attn.q_proj.weight 2 576 576 309722112 1327104
+model.layers.20.self_attn.v_proj.weight 2 192 576 311049216 442368
+model.layers.21.input_layernorm.weight 1 576 311491584 2304
+model.layers.21.mlp.down_proj.weight 2 576 1536 311493888 3538944
+model.layers.21.mlp.gate_proj.weight 2 1536 576 315032832 3538944
+model.layers.21.mlp.up_proj.weight 2 1536 576 318571776 3538944
+model.layers.21.post_attention_layernorm.weight 1 576 322110720 2304
+model.layers.21.self_attn.k_proj.weight 2 192 576 322113024 442368
+model.layers.21.self_attn.o_proj.weight 2 576 576 322555392 1327104
+model.layers.21.self_attn.q_proj.weight 2 576 576 323882496 1327104
+model.layers.21.self_attn.v_proj.weight 2 192 576 325209600 442368
+model.layers.22.input_layernorm.weight 1 576 325651968 2304
+model.layers.22.mlp.down_proj.weight 2 576 1536 325654272 3538944
+model.layers.22.mlp.gate_proj.weight 2 1536 576 329193216 3538944
+model.layers.22.mlp.up_proj.weight 2 1536 576 332732160 3538944
+model.layers.22.post_attention_layernorm.weight 1 576 336271104 2304
+model.layers.22.self_attn.k_proj.weight 2 192 576 336273408 442368
+model.layers.22.self_attn.o_proj.weight 2 576 576 336715776 1327104
+model.layers.22.self_attn.q_proj.weight 2 576 576 338042880 1327104
+model.layers.22.self_attn.v_proj.weight 2 192 576 339369984 442368
+model.layers.23.input_layernorm.weight 1 576 339812352 2304
+model.layers.23.mlp.down_proj.weight 2 576 1536 339814656 3538944
+model.layers.23.mlp.gate_proj.weight 2 1536 576 343353600 3538944
+model.layers.23.mlp.up_proj.weight 2 1536 576 346892544 3538944
+model.layers.23.post_attention_layernorm.weight 1 576 350431488 2304
+model.layers.23.self_attn.k_proj.weight 2 192 576 350433792 442368
+model.layers.23.self_attn.o_proj.weight 2 576 576 350876160 1327104
+model.layers.23.self_attn.q_proj.weight 2 576 576 352203264 1327104
+model.layers.23.self_attn.v_proj.weight 2 192 576 353530368 442368
+model.layers.24.input_layernorm.weight 1 576 353972736 2304
+model.layers.24.mlp.down_proj.weight 2 576 1536 353975040 3538944
+model.layers.24.mlp.gate_proj.weight 2 1536 576 357513984 3538944
+model.layers.24.mlp.up_proj.weight 2 1536 576 361052928 3538944
+model.layers.24.post_attention_layernorm.weight 1 576 364591872 2304
+model.layers.24.self_attn.k_proj.weight 2 192 576 364594176 442368
+model.layers.24.self_attn.o_proj.weight 2 576 576 365036544 1327104
+model.layers.24.self_attn.q_proj.weight 2 576 576 366363648 1327104
+model.layers.24.self_attn.v_proj.weight 2 192 576 367690752 442368
+model.layers.25.input_layernorm.weight 1 576 368133120 2304
+model.layers.25.mlp.down_proj.weight 2 576 1536 368135424 3538944
+model.layers.25.mlp.gate_proj.weight 2 1536 576 371674368 3538944
+model.layers.25.mlp.up_proj.weight 2 1536 576 375213312 3538944
+model.layers.25.post_attention_layernorm.weight 1 576 378752256 2304
+model.layers.25.self_attn.k_proj.weight 2 192 576 378754560 442368
+model.layers.25.self_attn.o_proj.weight 2 576 576 379196928 1327104
+model.layers.25.self_attn.q_proj.weight 2 576 576 380524032 1327104
+model.layers.25.self_attn.v_proj.weight 2 192 576 381851136 442368
+model.layers.26.input_layernorm.weight 1 576 382293504 2304
+model.layers.26.mlp.down_proj.weight 2 576 1536 382295808 3538944
+model.layers.26.mlp.gate_proj.weight 2 1536 576 385834752 3538944
+model.layers.26.mlp.up_proj.weight 2 1536 576 389373696 3538944
+model.layers.26.post_attention_layernorm.weight 1 576 392912640 2304
+model.layers.26.self_attn.k_proj.weight 2 192 576 392914944 442368
+model.layers.26.self_attn.o_proj.weight 2 576 576 393357312 1327104
+model.layers.26.self_attn.q_proj.weight 2 576 576 394684416 1327104
+model.layers.26.self_attn.v_proj.weight 2 192 576 396011520 442368
+model.layers.27.input_layernorm.weight 1 576 396453888 2304
+model.layers.27.mlp.down_proj.weight 2 576 1536 396456192 3538944
+model.layers.27.mlp.gate_proj.weight 2 1536 576 399995136 3538944
+model.layers.27.mlp.up_proj.weight 2 1536 576 403534080 3538944
+model.layers.27.post_attention_layernorm.weight 1 576 407073024 2304
+model.layers.27.self_attn.k_proj.weight 2 192 576 407075328 442368
+model.layers.27.self_attn.o_proj.weight 2 576 576 407517696 1327104
+model.layers.27.self_attn.q_proj.weight 2 576 576 408844800 1327104
+model.layers.27.self_attn.v_proj.weight 2 192 576 410171904 442368
+model.layers.28.input_layernorm.weight 1 576 410614272 2304
+model.layers.28.mlp.down_proj.weight 2 576 1536 410616576 3538944
+model.layers.28.mlp.gate_proj.weight 2 1536 576 414155520 3538944
+model.layers.28.mlp.up_proj.weight 2 1536 576 417694464 3538944
+model.layers.28.post_attention_layernorm.weight 1 576 421233408 2304
+model.layers.28.self_attn.k_proj.weight 2 192 576 421235712 442368
+model.layers.28.self_attn.o_proj.weight 2 576 576 421678080 1327104
+model.layers.28.self_attn.q_proj.weight 2 576 576 423005184 1327104
+model.layers.28.self_attn.v_proj.weight 2 192 576 424332288 442368
+model.layers.29.input_layernorm.weight 1 576 424774656 2304
+model.layers.29.mlp.down_proj.weight 2 576 1536 424776960 3538944
+model.layers.29.mlp.gate_proj.weight 2 1536 576 428315904 3538944
+model.layers.29.mlp.up_proj.weight 2 1536 576 431854848 3538944
+model.layers.29.post_attention_layernorm.weight 1 576 435393792 2304
+model.layers.29.self_attn.k_proj.weight 2 192 576 435396096 442368
+model.layers.29.self_attn.o_proj.weight 2 576 576 435838464 1327104
+model.layers.29.self_attn.q_proj.weight 2 576 576 437165568 1327104
+model.layers.29.self_attn.v_proj.weight 2 192 576 438492672 442368
+model.layers.3.input_layernorm.weight 1 576 438935040 2304
+model.layers.3.mlp.down_proj.weight 2 576 1536 438937344 3538944
+model.layers.3.mlp.gate_proj.weight 2 1536 576 442476288 3538944
+model.layers.3.mlp.up_proj.weight 2 1536 576 446015232 3538944
+model.layers.3.post_attention_layernorm.weight 1 576 449554176 2304
+model.layers.3.self_attn.k_proj.weight 2 192 576 449556480 442368
+model.layers.3.self_attn.o_proj.weight 2 576 576 449998848 1327104
+model.layers.3.self_attn.q_proj.weight 2 576 576 451325952 1327104
+model.layers.3.self_attn.v_proj.weight 2 192 576 452653056 442368
+model.layers.4.input_layernorm.weight 1 576 453095424 2304
+model.layers.4.mlp.down_proj.weight 2 576 1536 453097728 3538944
+model.layers.4.mlp.gate_proj.weight 2 1536 576 456636672 3538944
+model.layers.4.mlp.up_proj.weight 2 1536 576 460175616 3538944
+model.layers.4.post_attention_layernorm.weight 1 576 463714560 2304
+model.layers.4.self_attn.k_proj.weight 2 192 576 463716864 442368
+model.layers.4.self_attn.o_proj.weight 2 576 576 464159232 1327104
+model.layers.4.self_attn.q_proj.weight 2 576 576 465486336 1327104
+model.layers.4.self_attn.v_proj.weight 2 192 576 466813440 442368
+model.layers.5.input_layernorm.weight 1 576 467255808 2304
+model.layers.5.mlp.down_proj.weight 2 576 1536 467258112 3538944
+model.layers.5.mlp.gate_proj.weight 2 1536 576 470797056 3538944
+model.layers.5.mlp.up_proj.weight 2 1536 576 474336000 3538944
+model.layers.5.post_attention_layernorm.weight 1 576 477874944 2304
+model.layers.5.self_attn.k_proj.weight 2 192 576 477877248 442368
+model.layers.5.self_attn.o_proj.weight 2 576 576 478319616 1327104
+model.layers.5.self_attn.q_proj.weight 2 576 576 479646720 1327104
+model.layers.5.self_attn.v_proj.weight 2 192 576 480973824 442368
+model.layers.6.input_layernorm.weight 1 576 481416192 2304
+model.layers.6.mlp.down_proj.weight 2 576 1536 481418496 3538944
+model.layers.6.mlp.gate_proj.weight 2 1536 576 484957440 3538944
+model.layers.6.mlp.up_proj.weight 2 1536 576 488496384 3538944
+model.layers.6.post_attention_layernorm.weight 1 576 492035328 2304
+model.layers.6.self_attn.k_proj.weight 2 192 576 492037632 442368
+model.layers.6.self_attn.o_proj.weight 2 576 576 492480000 1327104
+model.layers.6.self_attn.q_proj.weight 2 576 576 493807104 1327104
+model.layers.6.self_attn.v_proj.weight 2 192 576 495134208 442368
+model.layers.7.input_layernorm.weight 1 576 495576576 2304
+model.layers.7.mlp.down_proj.weight 2 576 1536 495578880 3538944
+model.layers.7.mlp.gate_proj.weight 2 1536 576 499117824 3538944
+model.layers.7.mlp.up_proj.weight 2 1536 576 502656768 3538944
+model.layers.7.post_attention_layernorm.weight 1 576 506195712 2304
+model.layers.7.self_attn.k_proj.weight 2 192 576 506198016 442368
+model.layers.7.self_attn.o_proj.weight 2 576 576 506640384 1327104
+model.layers.7.self_attn.q_proj.weight 2 576 576 507967488 1327104
+model.layers.7.self_attn.v_proj.weight 2 192 576 509294592 442368
+model.layers.8.input_layernorm.weight 1 576 509736960 2304
+model.layers.8.mlp.down_proj.weight 2 576 1536 509739264 3538944
+model.layers.8.mlp.gate_proj.weight 2 1536 576 513278208 3538944
+model.layers.8.mlp.up_proj.weight 2 1536 576 516817152 3538944
+model.layers.8.post_attention_layernorm.weight 1 576 520356096 2304
+model.layers.8.self_attn.k_proj.weight 2 192 576 520358400 442368
+model.layers.8.self_attn.o_proj.weight 2 576 576 520800768 1327104
+model.layers.8.self_attn.q_proj.weight 2 576 576 522127872 1327104
+model.layers.8.self_attn.v_proj.weight 2 192 576 523454976 442368
+model.layers.9.input_layernorm.weight 1 576 523897344 2304
+model.layers.9.mlp.down_proj.weight 2 576 1536 523899648 3538944
+model.layers.9.mlp.gate_proj.weight 2 1536 576 527438592 3538944
+model.layers.9.mlp.up_proj.weight 2 1536 576 530977536 3538944
+model.layers.9.post_attention_layernorm.weight 1 576 534516480 2304
+model.layers.9.self_attn.k_proj.weight 2 192 576 534518784 442368
+model.layers.9.self_attn.o_proj.weight 2 576 576 534961152 1327104
+model.layers.9.self_attn.q_proj.weight 2 576 576 536288256 1327104
+model.layers.9.self_attn.v_proj.weight 2 192 576 537615360 442368
+model.norm.weight 1 576 538057728 2304

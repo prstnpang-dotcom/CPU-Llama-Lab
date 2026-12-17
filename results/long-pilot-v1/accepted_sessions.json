@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "freeze_sha256": null,
+  "accepted_sessions": {
+    "long-pilot-session": {
+      "raw": "results\\long-pilot-v1\\long-pilot-session-attempt-2\\raw.jsonl",
+      "report": "results\\long-pilot-v1\\long-pilot-session-attempt-2\\report.json"
+    }
+  }
+}

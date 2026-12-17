@@ -1,0 +1,27 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.72in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\begin{document}
+\begin{center}{\Large\bfseries CPU-Llama-Lab: Evidence and Interpretation}\\[5pt]
+Expanded report v2 --- 6 December 2026\end{center}
+\textbf{Question and artifact.} Can workspace reuse and blocked linear computation reduce warm-model request latency in a correctness-gated CPU Transformer? A C++17 core implements SmolLM2-135M-style inference with GQA, RoPE, RMSNorm, SwiGLU, KV state, batched Prefill and incremental Decode; Python supplies tokenizer/export/reference bridges. The research mode uses FP32 storage with FP64 linear products/reductions, not pure FP32 inference.
+
+\textbf{Accepted evidence.} The frozen main study contains 30 articles, six workloads, four paths and three repeated sessions: 2,160 accepted requests plus 144 warmups. Separate evidence comprises 72 strategy-comparison requests plus 24 warmups and four fresh-process memory observations. Existing independent recomputation checked 192 main and 22 E2 numeric outputs within $10^{-12}$ relative error. The original 74 final harness tests and scoped Windows ASan/numerical checks remain accepted; none was rerun for this document.
+
+\textbf{Primary finding.} For matched baseline and variant times, $S=T_0/T_v$, so $S>1$ favors the variant. At L128/O128 the combined path gives
+\[
+\widehat S=0.9942916653,\qquad 95\%\ \mathrm{CI}=[0.9875875436,1.0008510795].
+\]
+This does not support the predeclared 1.05 practical speed-ratio target. The point estimate corresponds to $100(1/S-1)=0.5741\%$ more latency; the transformed interval is $[-0.0850\%,1.2568\%]$. Crossing one does not prove either a gain, a slowdown or equivalence. Exploratory long-prompt request ratios of 1.21--1.29 coexist with shorter-workload regressions.
+
+\textbf{What the expanded explanation adds.} Paired log ratios are averaged across sessions within each article, then equally across articles and exponentiated. The frozen interval resamples article clusters 10,000 times, seed 20261203. The effective main cluster count is 30, not 2,160 requests; selected articles, only three sessions and one device limit uncertainty interpretation. Negative factorial interaction does not imply a faster combined path. A retained second seed changes the sign of a near-zero secondary interval endpoint; it is a sensitivity check, not a replacement analysis.
+
+An Amdahl-style model gives $S=1/[(1-f)+f/s]$ under unchanged other work. If $f=0.01$, the limiting ratio is only $1/0.99=1.0101$; \emph{1\% is hypothetical, not an observed allocation share}. New descriptive phase arithmetic reads old records only: long-prompt Prefill ratios are about 1.32 while Decode stays near one. No new CI or hardware-bottleneck claim follows.
+
+\textbf{Memory and numerics.} Batch-one active KV storage is $2N_\ell H_{\rm KV}d_hn_cb$: 46,080 bytes per cached token here. For O32, $n_c=L+31$, giving 2,903,040 and 7,326,720 bytes at L32/128. Active storage differs from both the shared 45 MiB reserved capacity and process working set. E2's 26.68x/39.25x ratios mix cached Decode and batched Prefill; they do not isolate a causal KV gain. The report proves that a unique reference top-two gap $\Delta>2\epsilon$, where $\epsilon$ is maximum absolute logit error, suffices for matching argmax; the converse fails. Existing coverage does not guarantee every future generated prefix.
+
+\textbf{Integrity and use.} Strict-FP32 failure, the slow tiled pilot, timeout and sleep-invalidated attempt remain retained. This is an AI-assisted engineering-research technical report, not a new architecture, industrial-framework win or peer-reviewed publication. Personal mastery and clean-machine reproduction remain unverified. Original results and all 100 signed artifacts are preserved. Full derivations, examples, references and a separate review are in \texttt{docs/report-v2/}; GitHub publication still requires user confirmation.
+\end{document}

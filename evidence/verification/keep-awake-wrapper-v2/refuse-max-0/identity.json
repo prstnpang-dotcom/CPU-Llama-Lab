@@ -1,0 +1,16 @@
+{
+    "pid":  6836,
+    "process_creation_utc":  "2026-12-05T12:13:09.1230128Z",
+    "mode":  "selftest",
+    "script":  "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+    "script_sha256":  "aa3041c5a7e1c2eb636600a508fe229a461cce3a9e6abaac6f3f7184b235485a",
+    "bound_parameters":  {
+                             "LogDir":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v2\\refuse-max-0",
+                             "Mode":  "selftest",
+                             "MaxSeconds":  0
+                         },
+    "requested_flags":  "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+    "display_required":  false,
+    "power_settings_changed":  false,
+    "limitation":  "Cannot block explicit user or application sleep requests."
+}

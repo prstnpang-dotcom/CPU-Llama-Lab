@@ -1,0 +1,8 @@
+Stop-Refused : sha256 mismatch for docs/reviews/2026-12-05/main-session3-resume-permit.json: 9b0368cfdc327e092dcdb3ccd7
+c9049f571947f83adff1d31a0d65223ccad161
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:108 ×Ö·û: 71
++ ... oLower()) { Stop-Refused ("sha256 mismatch for {0}: {1}" -f $c[0], $a ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Stop-Refused
+ 

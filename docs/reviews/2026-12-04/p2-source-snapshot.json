@@ -1,0 +1,32 @@
+{
+  "commit": "74698d5722fc96ce3d1d33dc0b3819adafce7bec",
+  "source_sha256": {
+    "CMakeLists.txt": "991609e10f4bdda6125f066e1492ab5e97ea90fc3b99d580c11c1f908a67b48a",
+    "CMakePresets.json": "b00e71057cc1c7009eab36f3ed66146c7df00c777e0bd56d0290127032d02524",
+    "include/cpulab/model.hpp": "11105181c3daeb398e7dcace576d1f4037d36138f888fad30dff953bca42fb75",
+    "include/cpulab/ops.hpp": "267765f0726a58dcd91e40881e09f86ed5e6c6ba0af1397840d90588423f446c",
+    "include/cpulab/sampler.hpp": "4e9d9ff310e88f407c155e28ef3514f88bf7d87d65dddef7326ec6dae0bb8732",
+    "include/cpulab/tensor.hpp": "92c4b7b04598941b337ed08adb6cd5ad67781cc8f09a5cad4f1045e1d6e97d91",
+    "src/batch_trace.cpp": "d3c59a56b57eee3f17366d223085af089204da907f7ebbccd7c64ddaf877622b",
+    "src/cli.cpp": "9f1b8eb1a16814189098569b50eaf0c2257cfe1137bdfcafd8e8ae5daa795a6d",
+    "src/infer.cpp": "94a1fedad706ebe58d799159506905f8bf3a5728a29dde163142c7cde5a9d69b",
+    "src/model.cpp": "88ac90d7f3ce48c5a3e85db28aa804f0ec31652869a442510e4ab6230bd27a6d",
+    "src/ops.cpp": "2fcc3ad6e6150ecab4b806d83bf00717e715a939d13d0677f43434190e27342e",
+    "src/ops_probe.cpp": "ea3920d8584ed4e3414d25845e3d397c48bbc2e0373309897fe4d75d000f3042",
+    "src/sampler.cpp": "287a3852b9d7c3b0987a0ae55e6d19f531c241589a0962da48ab684bd3a7c2bb",
+    "src/server.cpp": "af200b10d348e40a625e8991397ce35233878d07bc5a0bcc6f01387f9b53dfe4",
+    "src/tensor.cpp": "6e0ee4d068111265bb784d39b5a6600f4c5a1ccf2eb138f274d470bdc214b93f",
+    "src/trace.cpp": "6ae148229161876adb627cf097cc53cc12883e6742e552e027c567bec47ee3cf",
+    "tests/fixtures/development-english/library.txt": "fab479d54b171e0c89fa0720efa64e1308f210c0d58f733ec0748b772d1cb251",
+    "tests/fixtures/development-english/research.txt": "fc5b31fd2042fcbd51f67119fcc5690f82cd314fa927e0e51c0f30979264e9a0",
+    "tests/fixtures/development-english/software.txt": "7d0e7f1e7b261b6696c69d41a7a35353d1d8193b7ed467ea6052ea7aa8fc944c",
+    "tests/fixtures/development-english/weather.txt": "ddeed2542dff4cd92a0c756c054e63d718813ddc02a46ab8d9358002b3f90b37",
+    "tests/test_chat_utils.py": "94709ec9864b2cb030699c07a64f2b7d106e5e4431f32d68b2b9d75659ea188d",
+    "tests/test_model.cpp": "c1775e274fa1adbb6c1543f1f304bdd2d05eb5a3a71b39f2237b36936b714194",
+    "tests/test_ops.cpp": "54a066ccdc0b4b8417c744245deaf7294457c7e47b0a35b20bde737459b02a03",
+    "tests/test_sampler.cpp": "9b0446dd9f826b45ca27b4d14d658cf3611cea47648c34870b69d56a4b4e331f",
+    "tests/test_session.cpp": "baa8a6deeb3d31b564e8f58b1f5c595cd6ee3cbc6af9ee008c43f663d56b03fa",
+    "tests/test_tensor.cpp": "568743bff22d8ba982bb6fb078ce57038fc38ab59eef4bdd0dae44a1ec02c6bc"
+  },
+  "note": "Pinned P2 source snapshot; later dirty W/K source must not be attributed to P2 binaries."
+}

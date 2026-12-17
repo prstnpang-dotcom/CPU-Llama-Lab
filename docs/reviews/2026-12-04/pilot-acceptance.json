@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "pilot_allowed": true,
+  "formal_allowed": false,
+  "exe_hash": "f8e8bed22245555a2090dfa21689fd827926d36c1d47a9ac44d0461846e1e40f",
+  "build_manifest_hash": "40d1325ad93c96dfa1f823a212ff0d6a5d01ec4b1b34368c2b6bc2034a7cc367",
+  "mode": "fp32-storage-fp64-linear-v1",
+  "scope": "bounded development smoke: first2 development articles,L32,O32,tile32,4variants,8rows; no formal speed claim",
+  "evidence": [
+    "docs/reviews/2026-12-04/variants-asan.json",
+    "evidence/verification/variants-generation-report.json",
+    "evidence/verification/natural-fourpath-v1/report.json",
+    "docs/reviews/2026-12-04/p3-static.md"
+  ],
+  "limitations": [
+    "user learning pending",
+    "Linux leak check not run",
+    "tile selection/full pilot not complete",
+    "original strict FP32 failed remains retained"
+  ]
+}

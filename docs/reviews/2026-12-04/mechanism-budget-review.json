@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "reviewer": "Codex independent arithmetic, not estimator import",
+  "reviewed_at_utc": "2026-12-04T14:13:21.938233+00:00",
+  "budget_sha256": "22110461cfe0f157431bf2fd5befa966c6d284a8f1ec97f915dbfbcc857707f9",
+  "raw_sha256": "43497bb2b0e7d13c6bbddc0c036dc05c435cfb3438a5c0dc6d468f994323f7a2",
+  "expected_rows": 72,
+  "total_hours": 3.491511068133162,
+  "checks": [
+    "4cells max over2dev articles",
+    "6articles x3sessions x4cells=72",
+    "3observed initialization/warmup periods",
+    "20percent compute allowance plus1200s cooldown",
+    "No failedv1 data"
+  ],
+  "formal_allowed": false
+}

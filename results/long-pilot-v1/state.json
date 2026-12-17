@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "kernel_id": "decode-fallback-v2",
+    "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+    "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+    "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "protocol_hash": "f1e708aa27048b628826891f988863a8b01131c8c5a17f6c4e39045661ebb7fe",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "model_revision": "5a33ba103645800d7b3790c4448546c1b73efc71",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "threads": 1,
+    "schedule_hash": "ea58f05558e92ec7a3df677258a6d8a085375f40dd1dedcfe9194a0f88e718eb",
+    "acceptance_hash": "d3c2686badfeacbdfaa558865c2df525ae0e794b3c76c7df908d129a03d8e727",
+    "runner_hash": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+    "analysis_hash": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+    "client_hash": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "tile": 32
+  },
+  "accepted_sessions": {
+    "long-pilot-session": "results\\long-pilot-v1\\long-pilot-session-attempt-2\\report.json"
+  },
+  "attempts": [
+    {
+      "session_id": "long-pilot-session",
+      "attempt_id": "long-pilot-session-attempt-1",
+      "status": "INVALIDATED",
+      "invalidation_record": "evidence/recovery/long-pilot-v1-attempt-1-recovery-review.json",
+      "invalidated_at_utc": "2026-12-03T21:43:20.129697+00:00"
+    },
+    {
+      "session_id": "long-pilot-session",
+      "attempt_id": "long-pilot-session-attempt-2",
+      "status": "PASS"
+    }
+  ],
+  "last_process_end_utc": "2026-12-03T22:18:53.080903+00:00"
+}

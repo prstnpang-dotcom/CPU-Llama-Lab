@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-05T12:39:37.1322994Z",
+  "attempts": [
+    {
+      "session_id": "session-1",
+      "attempt_id": "session-1-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-2",
+      "attempt_id": "session-2-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-3",
+      "attempt_id": "session-3-attempt-1",
+      "status": "INVALIDATED"
+    },
+    {
+      "session_id": "session-3",
+      "attempt_id": "session-3-attempt-2",
+      "status": "RUNNING"
+    }
+  ],
+  "runner_pid": 17876,
+  "runner_alive": true,
+  "lock_creation_matches": true,
+  "children": [
+    {
+      "ProcessId": 14368,
+      "Name": "benchmark_server.exe",
+      "CreationDate": "2026-12-05T20:16:07.340229+08:00"
+    }
+  ],
+  "wrapper_alive": true,
+  "wrapper_creation_matches": false,
+  "release_exists": false,
+  "files": [
+    {
+      "name": "raw.jsonl",
+      "bytes": 120369,
+      "lines": 40,
+      "last_write_utc": "2026-12-05T12:39:16.3046433Z"
+    },
+    {
+      "name": "warmups.jsonl",
+      "bytes": 35680,
+      "lines": 48,
+      "last_write_utc": "2026-12-05T12:30:46.0418323Z"
+    }
+  ],
+  "stderr_bytes": 0,
+  "action": "Lightweight monitoring; not result acceptance"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "wrapper-verification-v1",
+  "status": "PASS",
+  "tested_at_utc": "2026-12-05T16:45:05.228038+00:00",
+  "wrapper_sha256": "4044692eeb7fe0af9c638f7a662ba50d88ea1e4f3e2664720120759505286b5e",
+  "previous_wrapper_sha256": "aa3041c5a7e1c2eb636600a508fe229a461cce3a9e6abaac6f3f7184b235485a",
+  "cases": [
+    {
+      "case": "refuse-cooldown-599",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "CooldownSeconds must be within 600..86400",
+        "utc": "2026-12-05T16:44:59.0153771Z"
+      }
+    },
+    {
+      "case": "refuse-cooldown-seconds-without-state",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "CooldownSeconds requires CooldownAfterState",
+        "utc": "2026-12-05T16:44:59.3587147Z"
+      }
+    },
+    {
+      "case": "refuse-cooldown-state-missing",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "CooldownAfterState file missing",
+        "utc": "2026-12-05T16:44:59.6854255Z"
+      }
+    },
+    {
+      "case": "refuse-selftest-with-cooldown",
+      "expected": "exit 2; REFUSED_NOT_ACQUIRED; no held.json",
+      "passed": true,
+      "exit_code": 2,
+      "release": {
+        "status": "REFUSED_NOT_ACQUIRED",
+        "reason": "cooldown parameters apply only to run/dryrun",
+        "utc": "2026-12-05T16:45:00.0243137Z"
+      }
+    },
+    {
+      "case": "selftest-sanity",
+      "expected": "exit 0; HELD then RELEASED on same thread",
+      "passed": true,
+      "exit_code": 0,
+      "release": {
+        "status": "RELEASED",
+        "reason": "selftest_hold_complete",
+        "detail": null,
+        "acquired_utc": "2026-12-05T16:45:00.4695213Z",
+        "released_utc": "2026-12-05T16:45:02.5778424Z",
+        "held_seconds": 2.107,
+        "acquire_thread_id": 49500,
+        "release_thread_id": 49500,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 0,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    },
+    {
+      "case": "dryrun-e2-valid-cooldown",
+      "expected": "exit 0; launcher DRY_RUN_NOT_LAUNCHED with cross_study_cooldown >= 600 from main state; nothing created; RELEASED dryrun_complete",
+      "passed": true,
+      "exit_code": 0,
+      "exact_command": "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/mechanism-v1/freeze.json --acceptance docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-formal-v1",
+      "cross_study_cooldown": {
+        "previous_state": "results/main-formal-v1/state.json",
+        "previous_state_sha256": "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333",
+        "anchor_utc": "2026-12-05T16:16:20.9364080Z",
+        "checked_utc": "2026-12-05T16:45:03.8232012Z",
+        "elapsed_seconds": 1722.8969507,
+        "required_seconds": 600,
+        "no_execution_type_process_at_check": true,
+        "lock_absent_at_check": true
+      },
+      "plan_freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+      "plan_authorization_sha256": "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+      "expected_rows": 72,
+      "timeout_seconds": 1200,
+      "release": {
+        "status": "RELEASED",
+        "reason": "dryrun_complete",
+        "detail": "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/mechanism-v1/freeze.json --acceptance docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-formal-v1",
+        "acquired_utc": "2026-12-05T16:45:02.9794347Z",
+        "released_utc": "2026-12-05T16:45:03.8936603Z",
+        "held_seconds": 0.913,
+        "acquire_thread_id": 42140,
+        "release_thread_id": 42140,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 2,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    },
+    {
+      "case": "dryrun-e2-cooldown-not-satisfied",
+      "expected": "original launcher refuses (cooldown not satisfied); wrapper exit 4, RELEASED dryrun_failed; nothing created",
+      "passed": true,
+      "exit_code": 4,
+      "launcher_stderr_excerpt": "cross-study cooldown not satisfied: 1.2 s elapsed, 598.8 s remaining",
+      "release": {
+        "status": "RELEASED",
+        "reason": "dryrun_failed",
+        "detail": "launcher exit 1",
+        "acquired_utc": "2026-12-05T16:45:04.3118746Z",
+        "released_utc": "2026-12-05T16:45:05.1980409Z",
+        "held_seconds": 0.886,
+        "acquire_thread_id": 63708,
+        "release_thread_id": 63708,
+        "clear_call_returned_hex": "0x80000001",
+        "last_error": 87,
+        "system_state_after_release": {
+          "ntstatus": 0,
+          "flags_hex": "0x0",
+          "system_required_bit": false,
+          "display_required_bit": false
+        },
+        "note": null
+      }
+    }
+  ],
+  "watched_files_unchanged": true,
+  "watched_file_sha256": {
+    "tools/launch_frozen_study.ps1": "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6",
+    "tools/check_launch_survival.ps1": "6831b6449e1ec4140020c068650f8a432a5249d5cc39eb4b779984ef54e3ce71",
+    "scripts/run_experiments.py": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "scripts/run_policy.py": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "scripts/session_validation.py": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+    "scripts/measure_memory.py": "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+    "evidence/freezes/main-v1/freeze.json": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+    "evidence/freezes/mechanism-v1/freeze.json": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+    "docs/reviews/2026-12-04/mechanism-formal-authorization.json": "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+    "build/kernel-v2/Release/benchmark_server.exe": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build/kernel-v2/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "results/main-formal-v1/state.json": "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333",
+    "results/main-formal-v1/report.json": "04fab9e081f222cdc63e8b6ca635bbeb7e8a685554a6af0feea8892a210e8b00",
+    "results/main-formal-v1/accepted_sessions.json": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+    "results/main-formal-v1/raw.jsonl": "616eabb89158a847a5c1a8beae0a1c61c4334b3426252f0bc7d25baf850a3fd1",
+    "evidence/tool-snapshots/run_with_keep_awake-aa3041c5/run_with_keep_awake.ps1": "aa3041c5a7e1c2eb636600a508fe229a461cce3a9e6abaac6f3f7184b235485a"
+  },
+  "no_benchmark": true,
+  "notes": [
+    "Only tools/run_with_keep_awake.ps1 changed (cooldown pass-through). The original launcher enforces the cooldown.",
+    "Limitation unchanged: cannot block explicit user or application sleep requests."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "studies": [
+    "main",
+    "mechanism"
+  ],
+  "comparison": "Entire parsed JSON equals retained reports",
+  "scope": "Same-machine deterministic reanalysis only; no timing or clean-machine rebuild"
+}

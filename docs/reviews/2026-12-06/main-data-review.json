@@ -1,0 +1,26 @@
+{
+  "status": "DATA_PASS_POWER_EVENTS_PENDING",
+  "reviewed_at_utc": "2026-12-05T16:43:01.113900+00:00",
+  "rows": 2160,
+  "accepted_attempts": [
+    "session-1-attempt-1",
+    "session-2-attempt-1",
+    "session-3-attempt-2"
+  ],
+  "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+  "max_request_ms": 55805.1109,
+  "accepted_sessions_sha256": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+  "checks": [
+    "Full frozen gate and all three session validators",
+    "Exact2160 schedule ordered IDs, paired token equality,144warmups and fresh processes",
+    "Interrupted attempt excluded entirely",
+    "Reviewed resume and cooldown links validated",
+    "Wrapper released on same thread after runner exit"
+  ],
+  "report_hashes": {
+    "results\\main-formal-v1\\session-1-attempt-1\\report.json": "c7b435c77495537c6751563e245decfc6c8e427d804c32a4f0e7859c5d5d64d3",
+    "results\\main-formal-v1\\session-2-attempt-1\\report.json": "d840a11fdd4ead9b7a1341e826c656555d4c8d6d67a88725aac1d0d9ec224c56",
+    "results\\main-formal-v1\\session-3-attempt-2\\report.json": "cd8cdaf021427584e5236000fdbe791162bfef3b1118aa51445f6f9d81cb2cc0"
+  },
+  "not_claimed": "No statistical/performance conclusion yet; noE2 launch before final acceptance"
+}

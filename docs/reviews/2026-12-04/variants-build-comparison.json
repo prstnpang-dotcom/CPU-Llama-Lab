@@ -1,0 +1,6 @@
+{
+  "release_manifest_sha256": "40d1325ad93c96dfa1f823a212ff0d6a5d01ec4b1b34368c2b6bc2034a7cc367",
+  "asan_manifest_sha256": "84aba141bffbed78e22b0cce1966b3af3f9ce44ec2ab29aff5cfb9bd42c6a848",
+  "compiled_source_differences": [],
+  "same_core_and_variant_test": true
+}

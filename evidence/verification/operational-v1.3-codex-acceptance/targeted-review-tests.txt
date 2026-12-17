@@ -1,0 +1,8 @@
+test_codex_counterexamples_now_rejected (test_runner_policy.SessionCooldown.test_codex_counterexamples_now_rejected) ... ok
+test_first_session_orphan_restart (test_runner_policy.SessionCooldown.test_first_session_orphan_restart) ... ok
+test_post_review_helper_mutation_rejected_before_execution (test_runner_policy.PilotAcceptanceScope.test_post_review_helper_mutation_rejected_before_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.026s
+
+OK

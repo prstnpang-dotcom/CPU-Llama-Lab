@@ -1,0 +1,5 @@
+{
+  "status": "REFUSED_NOT_ACQUIRED",
+  "reason": "--watch-pid requires --watch-creation-utc to guard against PID reuse",
+  "utc": "2026-12-05T12:03:37.666611+00:00"
+}

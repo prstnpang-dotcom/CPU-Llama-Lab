@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "synthetic verification only; run-report and token identity gates",
+  "tests_exit": 0,
+  "files": {
+    "scripts\\analyze.py": "e088b5371074c1a315953edfbcc490e76434189bdcf418e4c1455ec4fda67244",
+    "scripts\\make_schedule.py": "bb786a51853a7895ab92848fe5737693e119d61b7f789a2d2d38a39137116c7e",
+    "tests\\test_analysis.py": "6af47d2b378c95e521ff620f77e0c99903be8493f949740db63146a4318767d4"
+  }
+}

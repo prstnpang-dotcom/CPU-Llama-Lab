@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "resume_allowed": true,
+  "identity_hash": "596b72210b981b724f8e0e2e5a560115afde61e77b3117a342686e18a11a90c7",
+  "freeze_sha256": null,
+  "session_id": "long-pilot-session",
+  "next_attempt": 2,
+  "previous_attempt_report_hash": "f22ab2e2066896b2f6a048c6d3c3f242b98fe05929eb82661241530d7507cbb2",
+  "stage": "long-pilot",
+  "out": "results/long-pilot-v1",
+  "expected_rows": 48,
+  "expected_warmup_rows": 48,
+  "allowed_tile": 32,
+  "stitching_allowed": false,
+  "single_use": true,
+  "reviewer": "Codex coordinator independently checked executor changes",
+  "reviewed_at_utc": "2026-12-03T21:46:16.437756+00:00",
+  "recovery_review_sha256": "7c5fdc4b085227e93296af8459a481116bf3b7d3ca0a31436a1a2854c1f0008e",
+  "process_check": {
+    "observed": [
+      {
+        "ProcessId": 45664,
+        "Name": "python.exe",
+        "CommandLine": "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 -"
+      },
+      {
+        "ProcessId": 58764,
+        "Name": "python.exe",
+        "CommandLine": "\"D:\\tools\\python\\python.exe\" -X utf8 -"
+      }
+    ],
+    "excluded_own_verifier_pids": [
+      58764,
+      45664
+    ],
+    "other_processes": []
+  },
+  "limitation": "No failure rows does not conclusively prove no exception handler began; actual cause remains unknown.",
+  "checks": [
+    "Backups unchanged",
+    "Raw/warmups/environment unchanged",
+    "State/report hashes verified",
+    "Original identity preserved",
+    "Frozen file hashes verified",
+    "Null end time consistent",
+    "Attempt2 absent",
+    "No competing execution"
+  ],
+  "corrective_action": "Claude sole executor; fresh scan then remove archived stale lock; hidden detached full-session launch with logs and PID evidence",
+  "initial_verifier_incident": "First review stopped because its own Python interpreter and venv launcher matched scan; no permit written. Revised check explicitly excludes only own PID and parent PID."
+}

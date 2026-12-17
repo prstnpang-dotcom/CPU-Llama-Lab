@@ -1,0 +1,19 @@
+{
+    "status":  "RELEASED",
+    "reason":  "dryrun_complete",
+    "detail":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/measure_memory.py --freeze evidence/freezes/mechanism-v1/freeze.json --authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json --out docs/reviews/2026-12-06/memory-wrapper-checks/memory-detach-dryrun-probe-output",
+    "acquired_utc":  "2026-12-05T20:48:46.2303384Z",
+    "released_utc":  "2026-12-05T20:48:47.0885694Z",
+    "held_seconds":  0.857,
+    "acquire_thread_id":  51080,
+    "release_thread_id":  51080,
+    "clear_call_returned_hex":  "0x80000001",
+    "last_error":  2,
+    "system_state_after_release":  {
+                                       "ntstatus":  0,
+                                       "flags_hex":  "0x0",
+                                       "system_required_bit":  false,
+                                       "display_required_bit":  false
+                                   },
+    "note":  null
+}

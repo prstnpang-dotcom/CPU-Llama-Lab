@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "stage": "tile-selection",
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+    "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "protocol_hash": "f1e708aa27048b628826891f988863a8b01131c8c5a17f6c4e39045661ebb7fe",
+    "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "threads": 1,
+    "kernel_id": "decode-fallback-v2",
+    "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c"
+  },
+  "selected_tile": 32,
+  "mean_log_request_ms": {
+    "16": 9.710295829613115,
+    "32": 9.670110832524607,
+    "64": 10.005136071573355
+  },
+  "ratio_to_best": {
+    "16": 1.0410033389667135,
+    "32": 1.0,
+    "64": 1.3979756683532518
+  },
+  "articles": 12,
+  "rows": 36,
+  "scope": "development selection only; shared B11-selected tile is not independently optimal for B01",
+  "review": "independent shared validator plus each W,W,R order/prefix check; selector recomputed",
+  "warmup_rows": 72,
+  "raw_sha256": "f878f43d8280d1bc3adc24e8f79d41943e5fc15dfc2d6bbcb543c4c2b476db72",
+  "warmups_sha256": "85bdab1c4305964d62b3b1fd0f67eaaf0fa82fec9f296639b9ce4fb0d1929386",
+  "review_attempt_note": "First reviewer comparison failed on Python integer keys versus serialized JSON string keys; normalized keys then exact numerical comparison passed. No implementation change."
+}

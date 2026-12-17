@@ -1,0 +1,139 @@
+{
+  "schema": "pilot-failure-diagnostic-v1",
+  "status": "FAILED_INVALIDATED_NOT_RETRIED",
+  "recorded_at_utc": "2026-12-03T22:35:29.433243+00:00",
+  "recorded_by": "claude-opus-5-5 (sole executor); independent review pending (Codex)",
+  "study": "mechanism-pilot-v1 (development; formal not authorized)",
+  "attempt": "mechanism-pilot-session-attempt-1",
+  "lifecycle": {
+    "launch_requested_utc": "2026-12-03T22:22:52.9889398Z",
+    "runner_interpreter_pid": 65680,
+    "benchmark_server_pid": 8348,
+    "server_created_utc": "2026-12-03T22:22:56.1011990Z",
+    "successful_warmups": [
+      {
+        "index": 1,
+        "variant": "A",
+        "L": 32,
+        "O": 32,
+        "request_ms": 100520.1168,
+        "prefill_ms": 2101.8735,
+        "post_first_ms": 98418.2423,
+        "recompute_calls": 32,
+        "decode_calls": 0,
+        "start_timestamp_utc": "2026-12-03T22:22:56.797097+00:00"
+      },
+      {
+        "index": 2,
+        "variant": "A",
+        "L": 32,
+        "O": 32,
+        "request_ms": 101151.374,
+        "prefill_ms": 2297.2552,
+        "post_first_ms": 98854.1178,
+        "recompute_calls": 32,
+        "decode_calls": 0,
+        "start_timestamp_utc": "2026-12-03T22:24:37.320599+00:00"
+      },
+      {
+        "index": 3,
+        "variant": "B00",
+        "L": 32,
+        "O": 32,
+        "request_ms": 3698.6727,
+        "prefill_ms": 1112.1181,
+        "post_first_ms": 2586.5539,
+        "recompute_calls": 0,
+        "decode_calls": 31,
+        "start_timestamp_utc": "2026-12-03T22:26:18.476637+00:00"
+      },
+      {
+        "index": 4,
+        "variant": "B00",
+        "L": 32,
+        "O": 32,
+        "request_ms": 3638.7481,
+        "prefill_ms": 1100.7836,
+        "post_first_ms": 2537.9637,
+        "recompute_calls": 0,
+        "decode_calls": 31,
+        "start_timestamp_utc": "2026-12-03T22:26:22.178026+00:00"
+      }
+    ],
+    "failed_warmup": {
+      "index": 5,
+      "variant": "A",
+      "L": 128,
+      "O": 32,
+      "label": "session-shape-path-0",
+      "start_timestamp_utc": "2026-12-03T22:26:25.819491+00:00",
+      "error": "TimeoutError",
+      "wall_seconds": 300.03100000019185,
+      "client_timeout_seconds": 300
+    },
+    "measured_rows": 0,
+    "raw_jsonl_written": false,
+    "attempt_report_status": "INVALIDATED",
+    "session_end_utc": "2026-12-03T22:31:25.861486+00:00",
+    "state_last_process_end_utc": "2026-12-03T22:31:25.861486+00:00",
+    "top_level_report_status": "NEEDS_RESUME",
+    "server_termination": "Per scripts/persistent_benchmark.py receive(), a queue timeout calls close(force=True), which kills the owned server process before raising TimeoutError. The kill is not separately logged; the server was observed absent later.",
+    "lock": "released by the runner finally block; evidence/PILOT_RUNNING.lock absent at 2026-12-03T22:34:17.7925110Z",
+    "stderr_summary": "TimeoutError: resident request timeout, raised from warm() in scripts/run_experiments.py line 121 via persistent_benchmark.py line 19",
+    "process_scan_utc": "2026-12-03T22:34:17.7925110Z",
+    "process_scan_result": "PIDs 26268, 65680 and 8348 absent; no execution-type process outside the executor shell chain; no project command-line match",
+    "codex_observation": "Codex monitored CPU activity as approximately fully busy during the run; this is consistent with computation, not proof that the request would have completed"
+  },
+  "implementation": {
+    "variant_A_path": "src/benchmark_server.cpp lines 17-18: A calls Model::forward_full(ids,nullptr,true).back() once for the prompt and once per generated token (O calls of lengths L..L+O-1); no persistent KV.",
+    "forward_full": "src/model.cpp lines 86-107: independent layer-major full-sequence path that applies per-token linear() GEMVs for q/k/v/o/gate/up/down in every layer (no batched weight reuse) plus causal attention; vocabulary projection only at the last position when last_only=true.",
+    "contrast": "Cached paths use batch prefill (linear_batch_into) once and O-1 incremental decode calls; B00 L32/O32 warmups took ~3.7 s versus ~100.5-101.2 s for A L32/O32 in the same process."
+  },
+  "cost_explanation": {
+    "kind": "first-order MAC model, not a measurement",
+    "per_token_gemv_macs": 106168320,
+    "attention_macs_formula": "30*9*64*2*n*(n+1)/2 per length-n call",
+    "vocab_macs_per_call": 28311552,
+    "mac_ratio_A_L128_over_A_L32": 3.0558398796217494,
+    "attention_share_L32": 0.008074563131997645,
+    "attention_share_L128": 0.023028936094342874,
+    "observed_A_L32_seconds": [
+      100.5201168,
+      101.15137399999999
+    ],
+    "predicted_A_L128_seconds": [
+      307.1733816216762,
+      309.1024025477345
+    ],
+    "conclusion": "Scaling the measured A L32/O32 requests (100.52 s, 101.15 s) by the MAC ratio 3.056 predicts about 307-309 s for one A L128/O32 request, above the 300 s client timeout. The timeout is therefore consistent with the expected cost of full-prefix recomputation (supported explanation). Not established: whether or when that request would have completed; a hang is not proven, and neither is completion. No completion time is claimed."
+  },
+  "consequences": {
+    "mechanism_budget": "No mechanism budget can be computed from this attempt (no measured rows; failed cell). No duration is invented.",
+    "main_study": "Main-study design remains full 2160 per the independently reviewed budget; this failure concerns variant A only. Longest accepted long-pilot request types are far below 300 s.",
+    "e2_under_original_timeout": "Under the original 300 s timeout, every A L128/O32 request in E2 would be expected to time out; E2 cannot be executed as registered without an operational change.",
+    "retained": [
+      "Original 300 s timeout and its censoring rule (protocol v1.1) remain the record for this attempt",
+      "All mechanism-pilot-v1 files unchanged and not reused; no resume, no retry"
+    ]
+  },
+  "file_sha256": {
+    "results/mechanism-pilot-v1/state.json": "60a383af765489eb0cb9acf651cc448ada786ccb73d2ec95f2a896d1039c7532",
+    "results/mechanism-pilot-v1/report.json": "b115d62996822d55b4c82e51d3ca7dad3191240f98a9422e7e5c843d50673adc",
+    "results/mechanism-pilot-v1/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "results/mechanism-pilot-v1/mechanism-pilot-session-attempt-1/report.json": "822c530f153a43b751c8d4e8d7ce710be62cc8f1f3d583c2e6d0830630d03105",
+    "results/mechanism-pilot-v1/mechanism-pilot-session-attempt-1/warmups.jsonl": "4568ea3563bb0b04feb3f6e5cd44c2226fe658a8c02a935769d2ed82363c4a1b",
+    "results/mechanism-pilot-v1/mechanism-pilot-session-attempt-1/environment.json": "4c95321ae75f3d22c1bad6f2f3e8545c4a20fd7e924535ec048c3e4104eea020",
+    "evidence/launches/mechanism-pilot-v1/launch.json": "20a9d515d7c41ceb40ecbb620372d0c50d4270269fbba5dc6c63b411cec2e193",
+    "evidence/launches/mechanism-pilot-v1/preflight.json": "e50f831f76a974178e659772a60928a871807710c44d7fb0e9e02e278c9576dc",
+    "evidence/launches/mechanism-pilot-v1/launch-mech.ps1": "66a1fbffd81c52b2f713b469a6c702eb053d6b729baefcd31536279e293daded",
+    "evidence/launches/mechanism-pilot-v1/stdout.txt": "5446619325684d3e5dbc7eab80e9d3de58735f77f36d9364497a584db07457fc",
+    "evidence/launches/mechanism-pilot-v1/stderr.txt": "a6f75bbbac18b1615061a75efb21c20ec94064848cccbd0fe4dbd84e716bc05c",
+    "evidence/launches/mechanism-pilot-v1/survival-check.json": "c418ceb47f78c4f1d302fae3978053d0b23c9ad520633fb5b679739b3cb94e2f",
+    "evidence/launches/mechanism-pilot-v1-gate-verification.json": "90071d25fc415b6a168c8f31c110a7730b4f8c17ae1dd8d2449f0a43a12bb3e7",
+    "docs/reviews/2026-12-04/mechanism-pilot-acceptance-v2.json": "a5f436cab9cc478731adab48cbb902d83bc0ec363a0883995c5d93222ad5bb6b",
+    "src/model.cpp": "cf61f549521fc958195ae834b168ce47291e2f6f9633e1bb14c22803aeaae5d8",
+    "src/benchmark_server.cpp": "17e1a3a3a919fb24de11765a98a176d44d55beb9eaba820e4705b06e31cb5a8b",
+    "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "scripts/run_experiments.py": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "study_kind": "mechanism",
+  "rows": 72,
+  "articles": 6,
+  "sessions": 3,
+  "bootstrap_draws": 10000,
+  "seed": 20261203,
+  "results": [
+    {
+      "L": 32,
+      "O": 32,
+      "paired_geometric_speedup_B00_over_A": 26.6789952832633,
+      "ci95": [
+        26.535090406663237,
+        26.834495403051466
+      ],
+      "per_session": {
+        "session-1": 26.67009226793442,
+        "session-2": 26.577715641672718,
+        "session-3": 26.78960079631889
+      },
+      "leave_one_session_out": {
+        "session-1": 26.683447905368066,
+        "session-2": 26.729779742058362,
+        "session-3": 26.623863890020452
+      }
+    },
+    {
+      "L": 128,
+      "O": 32,
+      "paired_geometric_speedup_B00_over_A": 39.24905647849712,
+      "ci95": [
+        38.92547293198679,
+        39.53190331599248
+      ],
+      "per_session": {
+        "session-1": 38.99536901587073,
+        "session-2": 39.68437830306742,
+        "session-3": 39.071046852995906
+      },
+      "leave_one_session_out": {
+        "session-1": 39.37651843435582,
+        "session-2": 39.033189593843744,
+        "session-3": 39.3383651934537
+      }
+    }
+  ],
+  "scope": "known cache-mechanism replication on six selected articles; not the primary W x K effect; conditional on one device and recorded sessions",
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "accepted_sessions_sha256": "cdb57e0f6fca0cd34c13f5a80177e3a8c7ab0791178999111f600c8e846e735e",
+  "formal_analysis_sha256": "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55"
+}

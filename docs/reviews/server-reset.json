@@ -1,0 +1,15 @@
+{
+  "exit": 0,
+  "stdout": "READY\n198\n282\nOK\n198\nERROR token/context out of range\n198\n",
+  "stderr": "",
+  "expected": [
+    "READY",
+    "198",
+    "282",
+    "OK",
+    "198",
+    "ERROR token/context out of range",
+    "198"
+  ],
+  "pass": true
+}

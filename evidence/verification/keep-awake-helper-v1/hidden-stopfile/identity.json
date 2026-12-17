@@ -1,0 +1,20 @@
+{
+  "pid": 21044,
+  "process_creation_utc": "2026-12-05T12:03:45.652457+00:00",
+  "python": "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+  "script": "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\keep_awake.py",
+  "script_sha256": "26b1d9554137c9a8ea66a750093fee8fba2ab3bdb6e4edf98107d7caa2d504c7",
+  "argv": [
+    "tools/keep_awake.py",
+    "--log-dir",
+    "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-helper-v1\\hidden-stopfile",
+    "--max-seconds",
+    "120",
+    "--stop-file",
+    "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-helper-v1\\hidden-stop.flag"
+  ],
+  "requested_flags": "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+  "display_required": false,
+  "power_settings_changed": false,
+  "limitation": "Does not block explicit user or application sleep requests (Application API, Start menu, power button, lid)."
+}

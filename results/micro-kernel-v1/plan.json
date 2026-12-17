@@ -1,0 +1,10 @@
+{
+  "exe_sha256": "8a76e8f04ace1ba791ea62748544d7c612dc2c593c6ad249fdd507c14ebf1331",
+  "build_manifest_sha256": "5261c3a8b54dde5541b725f035dd94ec18f1b7a2785a64d88e5082f584fc0895",
+  "seed": 20261204,
+  "warmups_per_condition": 2,
+  "repetitions": 5,
+  "expected_rows": 550,
+  "mode": "fp32-storage-fp64-linear-v1",
+  "scope": "mechanism microbenchmark; not formal speed evidence"
+}

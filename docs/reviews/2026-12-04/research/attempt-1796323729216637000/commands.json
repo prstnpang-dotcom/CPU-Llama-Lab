@@ -1,0 +1,38 @@
+[
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+      "scripts/export_weights.py",
+      "--out",
+      "models/smollm2-fp32",
+      "--verify-only"
+    ],
+    "exit": 0,
+    "stdout": "{\"status\": \"EXPORT_VERIFIED\", \"tensors\": 272, \"bytes\": 538060032}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "powershell",
+      "-NoProfile",
+      "-ExecutionPolicy",
+      "Bypass",
+      "-File",
+      "scripts/build.ps1",
+      "-Preset",
+      "research"
+    ],
+    "exit": 0,
+    "stdout": "Preset CMake variables:\n\n  CPULAB_ASAN=\"OFF\"\n  CPULAB_DOUBLE_ACCUM=\"ON\"\n\n-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.\n-- Configuring done (0.0s)\n-- Generating done (0.1s)\n-- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/research\n\u9002\u7528\u4e8e .NET Framework MSBuild \u7248\u672c 17.14.60+43b635718\n\n  cpulab.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\cpulab.lib\n  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt\n  CMake is re-running because D:/AI-Projects/CPU-Llama-Lab/build/research/CMakeFiles/generate.stamp is out-of-date.\n    the file 'D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt'\n    is newer than 'D:/AI-Projects/CPU-Llama-Lab/build/research/CMakeFiles/generate.stamp.depend'\n    result='-1'\n  -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.\n  -- Configuring done (0.0s)\n  -- Generating done (0.1s)\n  -- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/research\n  batch_trace.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\batch_trace.exe\n  cpu_llama.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\cpu_llama.exe\n  infer.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\infer.exe\n  ops_probe.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\ops_probe.exe\n  test_model.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\test_model.exe\n  test_ops.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\test_ops.exe\n  test_sampler.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\test_sampler.exe\n  test_tensor.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\test_tensor.exe\n  token_server.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\token_server.exe\n  trace.vcxproj -> D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\trace.exe\nTest project D:/AI-Projects/CPU-Llama-Lab/build/research\n    Start 1: tensor\n1/4 Test #1: tensor ...........................   Passed    0.01 sec\n    Start 2: cli_invalid\n2/4 Test #2: cli_invalid ......................   Passed    0.01 sec\n    Start 3: ops\n3/4 Test #3: ops ..............................   Passed    0.01 sec\n    Start 4: sampler\n4/4 Test #4: sampler ..........................   Passed    0.01 sec\n\n100% tests passed, 0 tests failed out of 4\n\nTotal Test time (real) =   0.04 sec\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "D:\\AI-Projects\\CPU-Llama-Lab\\build\\research\\Release\\test_model.exe",
+      "models/smollm2-fp32"
+    ],
+    "exit": 0,
+    "stdout": "mode=fp32-storage-fp64-linear-v1\nPASS: full/cache/batch/chunk/causal/reset/capacity and invalid token checks\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "results\\tile-selection-v1\\raw.jsonl": "f878f43d8280d1bc3adc24e8f79d41943e5fc15dfc2d6bbcb543c4c2b476db72",
+    "results\\tile-selection-v1\\report.json": "c28a44cf39a169134a9103a4b77d2ed7e4acf0611dfc8c8c3b21685aa80f1b33",
+    "results/derived/tile-selection-v1/report.json": "7a3377af906d50dd77f9790f0a66971c852e845ee50454aa9644d18b7e07705b",
+    "results\\micro-kernel-v1\\raw.jsonl": "460b67b191207f213ec2454f8b5136097848e3e0295fb55734627cf67ade4841",
+    "results\\micro-kernel-v1\\report.json": "6a7de372e2395b1ce6a3adf777ede0fa26f360736ed65a8ef232796090291c46"
+  },
+  "script_sha256": "4b734b93e5ab6b8b556621341e619e7c327d70ccc9547617cbc2eae5a5922bb4",
+  "python_executable": "D:\\tools\\python\\python.exe",
+  "python_version": "3.12.0",
+  "matplotlib_version": "3.11.2",
+  "scope": "Development selection and mechanism microbenchmark; not formal speedups; dots are repetitions, not independent articles.",
+  "outputs": {
+    "micro-m1.png": "21103c7108c4de78ff594a7508af5aacb788d7bd61055dc9731a0342df28342b",
+    "plotted-values.json": "ed9e40734e8a0a3876c3109e29baf07f4c719abfa922f4d5231ab068c6b6e94e",
+    "tile-selection.png": "f8fcf0e067aa14b2a7818c3c1b59e0284bed0a79234b6e3eb5984a7fe77a98e1"
+  }
+}

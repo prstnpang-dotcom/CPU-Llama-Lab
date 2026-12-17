@@ -1,0 +1,11 @@
+{
+  "stage": "long-pilot",
+  "phase": "pilot",
+  "rows": 48,
+  "seed": 20261203,
+  "manifest_sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+  "schedule_sha256": "ea58f05558e92ec7a3df677258a6d8a085375f40dd1dedcfe9194a0f88e718eb",
+  "formal_execution_enabled": false,
+  "pre_registered_rules": "docs/development-selection-v1.2.md",
+  "warmups": "same persistent model; two per shape/path/tile before measured blocks, using development inputs"
+}

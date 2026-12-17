@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "mechanism_results_accepted": true,
+  "reviewed_at_utc": "2026-12-05T20:20:49.522715+00:00",
+  "rows": 72,
+  "warmups": 24,
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "accepted_sessions_sha256": "cdb57e0f6fca0cd34c13f5a80177e3a8c7ab0791178999111f600c8e846e735e",
+  "evidence_sha256": {
+    "docs/reviews/2026-12-06/mechanism-data-review.json": "5e22e173d80bb6c8f37599a3439fb0ce069b7274a4f024ac0ca3e88373a109cb",
+    "docs/reviews/2026-12-06/mechanism-power-review.json": "f4a0ed93d1c5d55d3c0a09ea0d3508938babb82afa57141edec8e0a43f75ed0a",
+    "evidence/launches/mechanism-formal-v1-keepawake/release.json": "d89327c1e4ea0495e13ace64cd1b384ed276b7aa2b0a3f106d65c5f3b4c5fab0"
+  },
+  "checks": [
+    "Full frozen gate,3complete session validators, exact order/IDs, paired token equality, fresh processes,600s cooldown",
+    "All3exact session windows covered by successful System log queries; zero relevant power/boot/time events",
+    "Wrapper released on runner exit, same thread; no active project process or lock"
+  ],
+  "limits": [
+    "Dataset acceptance only, statistics not yet computed",
+    "End-to-end A/B00 implementations differ beyond caching; no isolated causal KV claim",
+    "Memory probe and remaining artifacts pending"
+  ]
+}

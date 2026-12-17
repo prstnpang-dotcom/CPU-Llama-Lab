@@ -1,0 +1,149 @@
+{
+  "schema": "candidate-freeze-record-v1",
+  "status": "CANDIDATES_CREATED_NOT_AUTHORIZED",
+  "formal_execution_authorized": false,
+  "recorded_at_utc": "2026-12-04T14:14:40.947618+00:00",
+  "created_by": "claude-opus-5-5 (sole executor); Codex exact-hash review and separate authorizations required",
+  "inputs": {
+    "results/derived/tile-selection-v1/report.json": "7a3377af906d50dd77f9790f0a66971c852e845ee50454aa9644d18b7e07705b",
+    "results/derived/long-pilot-v1/budget.json": "7c62105c0b3b4e3441ab98d6629f411da83c58d3687cd2002710abbdf16470c5",
+    "docs/reviews/2026-12-04/long-pilot-budget-review.json": "4498c09e700fa2031c24749010b0759afefc0a31c2e789ea9585f72c6818e81f",
+    "results/derived/mechanism-pilot-v2/budget.json": "22110461cfe0f157431bf2fd5befa966c6d284a8f1ec97f915dbfbcc857707f9",
+    "docs/reviews/2026-12-04/mechanism-pilot-v2-result-review.json": "a4ce981632fcd4932f96e78d47e935dbcd05572c4357b65ac265b45288b0d77c",
+    "docs/reviews/2026-12-04/formal-prerequisites.json": "fad4ce20b710c1d2eeee12c820a433200578d4031c8a80af63cf6c5ff47f136d",
+    "docs/reviews/2026-12-04/operational-v1.3-acceptance.json": "3851e4d9a963982af04e990e28351255979a41eb3c979fe9f1a6c78c69b082ef",
+    "scripts/freeze_study.py": "82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d",
+    "scripts/formal_gate.py": "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8"
+  },
+  "structural_precheck": "Read-only executor check (no authorization file created): row counts, per-session counts, unique run IDs, contiguous order, complete paired blocks, per-session position balance spread 0, all bound-file hashes equal current bytes. formal_gate.load_freeze was NOT run because it requires an authorization.",
+  "freezes": {
+    "main-v1": {
+      "freeze": "evidence/freezes/main-v1/freeze.json",
+      "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+      "schedule": "evidence/freezes/main-v1/schedule.jsonl",
+      "schedule_sha256": "cf8aa330ff459a1298db4a4be275c94a2738c8103f337cf4b34921020780da1c",
+      "study_kind": "main",
+      "design": "full",
+      "expected_rows": 2160,
+      "sessions": [
+        "session-1",
+        "session-2",
+        "session-3"
+      ],
+      "articles": 30,
+      "shapes": [
+        [
+          32,
+          32
+        ],
+        [
+          32,
+          128
+        ],
+        [
+          128,
+          32
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          512,
+          32
+        ],
+        [
+          512,
+          128
+        ]
+      ],
+      "tile": 32,
+      "timeout_seconds": 300,
+      "kernel_id": "decode-fallback-v2",
+      "identity": {
+        "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+        "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+        "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+        "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+        "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+        "model_revision": "5a33ba103645800d7b3790c4448546c1b73efc71",
+        "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+        "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+        "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+        "runner_hash": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+        "analysis_hash": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+        "amendment_hash": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+        "run_policy_hash": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+        "session_validation_hash": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56"
+      },
+      "bound_roles": 22,
+      "bound_files_match_current_bytes": true,
+      "generator_run": {
+        "command": ".venv/Scripts/python.exe -X utf8 scripts/freeze_study.py --study-kind main --selection results/derived/tile-selection-v1/report.json --budget results/derived/long-pilot-v1/budget.json --correctness docs/reviews/2026-12-04/formal-prerequisites.json --out evidence/freezes/main-v1",
+        "exit_code": 0,
+        "started_utc": "2026-12-04T14:12:55.274695300Z",
+        "ended_utc": "2026-12-04T14:12:55.424881000Z",
+        "stdout_sha256": "33a3ca144db1986bf417b766031125327f46f06ed0b5dec39ea17eb0983e2909",
+        "stderr_bytes": 0
+      }
+    },
+    "mechanism-v1": {
+      "freeze": "evidence/freezes/mechanism-v1/freeze.json",
+      "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+      "schedule": "evidence/freezes/mechanism-v1/schedule.jsonl",
+      "schedule_sha256": "fef5ba896d13f07fbc065740f846441aac9a5f022718b79bd1ed209da60fe5b0",
+      "study_kind": "mechanism",
+      "design": "mechanism",
+      "expected_rows": 72,
+      "sessions": [
+        "session-1",
+        "session-2",
+        "session-3"
+      ],
+      "articles": 6,
+      "shapes": [
+        [
+          32,
+          32
+        ],
+        [
+          128,
+          32
+        ]
+      ],
+      "tile": 32,
+      "timeout_seconds": 1200,
+      "kernel_id": "decode-fallback-v2",
+      "identity": {
+        "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+        "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+        "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+        "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+        "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+        "model_revision": "5a33ba103645800d7b3790c4448546c1b73efc71",
+        "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+        "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+        "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+        "runner_hash": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+        "analysis_hash": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+        "amendment_hash": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+        "run_policy_hash": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+        "session_validation_hash": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56"
+      },
+      "bound_roles": 24,
+      "bound_files_match_current_bytes": true,
+      "generator_run": {
+        "command": ".venv/Scripts/python.exe -X utf8 scripts/freeze_study.py --study-kind mechanism --selection results/derived/tile-selection-v1/report.json --budget results/derived/mechanism-pilot-v2/budget.json --correctness docs/reviews/2026-12-04/formal-prerequisites.json --out evidence/freezes/mechanism-v1",
+        "exit_code": 0,
+        "started_utc": "2026-12-04T14:12:55.471721900Z",
+        "ended_utc": "2026-12-04T14:12:55.599087500Z",
+        "stdout_sha256": "5f6eb83118c969e0261cd6d7d608358836028d041b58a755c3ae3100eb444876",
+        "stderr_bytes": 0
+      }
+    }
+  }
+}

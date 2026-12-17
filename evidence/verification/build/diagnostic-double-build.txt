@@ -1,0 +1,38 @@
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  1>Checking Build System
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  tensor.cpp
+  ops.cpp
+  model.cpp
+  sampler.cpp
+  正在生成代码...
+  cpulab.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\cpulab.lib
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  cli.cpp
+  cpu_llama.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\cpu_llama.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  infer.cpp
+  infer.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\infer.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  ops_probe.cpp
+  ops_probe.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\ops_probe.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_model.cpp
+  test_model.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\test_model.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_ops.cpp
+  test_ops.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\test_ops.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_sampler.cpp
+  test_sampler.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\test_sampler.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  test_tensor.cpp
+  test_tensor.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\test_tensor.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  server.cpp
+  token_server.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\token_server.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  trace.cpp
+  trace.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\diagnostic-double\Release\trace.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt

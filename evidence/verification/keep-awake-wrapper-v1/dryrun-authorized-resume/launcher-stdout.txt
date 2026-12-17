@@ -1,0 +1,24 @@
+{
+    "status":  "DRY_RUN_NOT_LAUNCHED",
+    "plan":  {
+                 "mode":  "formal",
+                 "study_kind":  "main",
+                 "design":  "full",
+                 "expected_rows":  2160,
+                 "timeout_seconds":  300,
+                 "freeze":  "evidence/freezes/main-v1/freeze.json",
+                 "freeze_sha256":  "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+                 "authorization":  "docs/reviews/2026-12-04/main-formal-authorization.json",
+                 "authorization_sha256":  "6b6fe73ac2e47e29d19e200d07fa3b245cc7aa215b6b10dd20d64f95c39692d6",
+                 "out":  "results/main-formal-v1",
+                 "log_dir":  "evidence/launches/main-formal-v1-session3-attempt2",
+                 "working_directory":  "D:\\AI-Projects\\CPU-Llama-Lab",
+                 "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 --resume --resume-permit docs/reviews/2026-12-05/main-session3-resume-permit.json",
+                 "process_scan_utc":  "2026-12-05T12:12:44.4331864Z",
+                 "text_match_only_processes":  [
+
+                                               ],
+                 "cross_study_cooldown":  null,
+                 "launcher_sha256":  "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6"
+             }
+}

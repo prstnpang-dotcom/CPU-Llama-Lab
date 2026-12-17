@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "synthetic verification only; adds data/schedule identity checks",
+  "tests_exit": 0,
+  "files": {
+    "scripts\\analyze.py": "8ebbf508c1f5d17c733ac8b9eb942d65e9c3c39dd725e6f44531a1414e25c08f",
+    "scripts\\make_schedule.py": "bb786a51853a7895ab92848fe5737693e119d61b7f789a2d2d38a39137116c7e",
+    "tests\\test_analysis.py": "38c6d73411ae1133f255f678d376c03b016c5baa2b951a014f2f6613aa878cd1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "stage": "tile-selection",
+  "phase": "pilot",
+  "rows": 36,
+  "seed": 20261204,
+  "manifest_sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+  "schedule_sha256": "239f3472fc19509525eaa6fef3f37ee528d28340673f31c368adfe04f654a2c1",
+  "formal_execution_enabled": false,
+  "pre_registered_rules": "docs/development-selection-v1.2.md",
+  "warmups": "same persistent model; two per shape/path/tile before measured blocks, using development inputs"
+}

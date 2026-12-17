@@ -1,0 +1,21 @@
+test_fail_closed (test_analysis.AnalysisTests.test_fail_closed) ... ok
+test_geometric_not_arithmetic_and_session_sensitivity (test_analysis.AnalysisTests.test_geometric_not_arithmetic_and_session_sensitivity) ... ok
+test_known_effect_and_reverse (test_analysis.AnalysisTests.test_known_effect_and_reverse) ... ok
+test_missing_whole_article (test_analysis.AnalysisTests.test_missing_whole_article) ... ok
+test_request_boundary_and_o1 (test_analysis.AnalysisTests.test_request_boundary_and_o1) ... ok
+test_run_report_gate (test_analysis.AnalysisTests.test_run_report_gate) ... ok
+test_schedule (test_analysis.AnalysisTests.test_schedule) ... ok
+test_schedule_identity (test_analysis.AnalysisTests.test_schedule_identity) ... ok
+test_session_sensitivity_known (test_analysis.AnalysisTests.test_session_sensitivity_known) ... ok
+test_missing_or_failed_blocks (test_development_analysis.SelectionTests.test_missing_or_failed_blocks) ... ok
+test_one_percent_boundary (test_development_analysis.SelectionTests.test_one_percent_boundary) ... ok
+test_tie_chooses_smallest (test_development_analysis.SelectionTests.test_tie_chooses_smallest) ... ok
+test_unfinished_report (test_development_analysis.SelectionTests.test_unfinished_report) ... ok
+test_wrong_manifest_or_report (test_development_analysis.SelectionTests.test_wrong_manifest_or_report) ... ok
+test_complete (test_formal_analysis.AcceptedTests.test_complete) ... ok
+test_incomplete_or_cooling (test_formal_analysis.AcceptedTests.test_incomplete_or_cooling) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.227s
+
+OK

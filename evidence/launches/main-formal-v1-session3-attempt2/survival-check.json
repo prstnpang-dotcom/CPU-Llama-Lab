@@ -1,0 +1,36 @@
+{
+    "schema":  "detached-launch-survival-v1",
+    "status":  "RUNNING_SURVIVED_LAUNCHING_CALL",
+    "checked_at_utc":  "2026-12-05T12:16:31.3273204Z",
+    "launch_json":  "evidence/launches/main-formal-v1-session3-attempt2/launch.json",
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 --resume --resume-permit docs/reviews/2026-12-05/main-session3-resume-permit.json",
+    "launcher":  {
+                     "pid":  1092,
+                     "creation_utc":  "2026-12-05T12:16:03.1650120Z"
+                 },
+    "runner_interpreter":  {
+                               "pid":  17876,
+                               "creation_utc":  "2026-12-05T12:16:03.2002360Z",
+                               "command_line":  "\"D:\\tools\\python\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/main-v1/freeze.json --acceptance docs/reviews/2026-12-04/main-formal-authorization.json --out results/main-formal-v1 --resume --resume-permit docs/reviews/2026-12-05/main-session3-resume-permit.json "
+                           },
+    "child_processes":  [
+                            {
+                                "pid":  14368,
+                                "name":  "benchmark_server.exe",
+                                "creation_utc":  "2026-12-05T12:16:07.3402290Z"
+                            }
+                        ],
+    "lock":  {
+                 "schema":  "cpulab-run-lock-v1",
+                 "token":  "1933d53096a8406d83b5e785fbad0209",
+                 "pid":  17876,
+                 "process_creation_utc":  "2026-12-05T12:16:03.200236+00:00",
+                 "acquired_utc":  "2026-12-05T12:16:05.298287+00:00",
+                 "stage":  "formal",
+                 "out":  "results\\main-formal-v1",
+                 "identity_hash":  "24b2dfefa4c668f14aef6ec0586213648a07d9f3a1dd26c91a606155a1135c3d",
+                 "runner_hash":  "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f"
+             },
+    "lock_matches_interpreter":  true,
+    "note":  "A NOT_RUNNING status means stop and review: never relaunch automatically."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Bindings for every directly read empirical input to explanatory arithmetic/report assembly; all other old artifacts remain bound by original manifest.",
+  "files": {
+    "evidence/final/manifest.json": "b189c47aaefdfb3535a6e964f37df775b1dbee54e0b8fedeefb23a60b4ab88d5",
+    "results/main-formal-v1/session-1-attempt-1/raw.jsonl": "84d32e4eab3456c55a9b40da16fb751fd488981fe6e254a2588fac6abdb0ee3c",
+    "results/main-formal-v1/session-1-attempt-1/report.json": "c7b435c77495537c6751563e245decfc6c8e427d804c32a4f0e7859c5d5d64d3",
+    "results/main-formal-v1/session-2-attempt-1/raw.jsonl": "f85cd2854fcd8f54134aee85ff746a7dc3faf904b7a08c9f8eb6df9d763747c9",
+    "results/main-formal-v1/session-2-attempt-1/report.json": "d840a11fdd4ead9b7a1341e826c656555d4c8d6d67a88725aac1d0d9ec224c56",
+    "results/main-formal-v1/session-3-attempt-2/raw.jsonl": "be051f6454d2760ab89665877bd4a616aea708773647b21ef3fe16552457cc96",
+    "results/main-formal-v1/session-3-attempt-2/report.json": "cd8cdaf021427584e5236000fdbe791162bfef3b1118aa51445f6f9d81cb2cc0",
+    "results/main-formal-v1/accepted_sessions.json": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+    "results/derived/main-formal/report.json": "fefb8bb4c0ce3a4865f2829bf1d0ab7665cd8945f3683ce2efe6aaab1f19c89e",
+    "evidence/numerical-margin-kernel-v2/report.json": "197ff3b28de80597d3c6b4179eccf73b461918d384640b63ea39ecdce8d69d80",
+    "evidence/verification/formal-analysis-recompute/comparison.json": "e488db2d00e7a348a3e91d47b8ca475f245917dce381f9bfe4c57bfbb550b8a2",
+    "results/derived/mechanism-formal/report.json": "6bb5d8e24f238d5e4baafa2787e08f25538e156865b5a8f77a9a032a017e1f9c",
+    "results/mechanism-memory-v1/raw.jsonl": "63fbc301a54d6fc9e8bc5be8d0a03ffef9f4aaebcd03494979eaf754c0dc863d",
+    "docs/figures/main-formal/workload-speedups.png": "445bab8951f0cf3ab26e63ecdf92aab9a245412e11d827e1bc559fe9c695714c",
+    "docs/reviews/2026-12-06/final-delivery-acceptance.json": "37ebb4805fedad6bf93a60708bafef22bc8d8222aac615888ae2b6c69585bebe",
+    "evidence/report-v2/examples.json": "793497b810469c6cb6c999bf09b455b2c21035e82cd5a35bbec799c9fab9057f",
+    "tools/report-v2/compute_examples.py": "50c997596d525cf604baa865ce6391ed04b95d462620445c7b6ac8d751941859",
+    "tools/report-v2/build_report.py": "8febae9364751ee50ea9a28f0b276a1d5e484c06fa6dad52a32e506f5cc2c0cd"
+  },
+  "original_file_count": 100,
+  "original_manifest_sha256": "b189c47aaefdfb3535a6e964f37df775b1dbee54e0b8fedeefb23a60b4ab88d5",
+  "checked_utc": "2026-12-05T21:54:59.836347+00:00"
+}

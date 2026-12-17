@@ -1,0 +1,2 @@
+{"utc":"2026-12-05T16:45:00.4725214Z","event":"acquired","thread_id":49500}
+{"utc":"2026-12-05T16:45:02.5818779Z","event":"released","status":"RELEASED","reason":"selftest_hold_complete"}

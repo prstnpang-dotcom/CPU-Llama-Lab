@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+  "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+  "reviewer": "Codex independent provenance review reusing completed tests",
+  "reviewed_at_utc": "2026-12-04T13:45:21.415984+00:00",
+  "scope": "Correctness prerequisite for existing decode-fallback-v2 binary, no new benchmark or formal authorization",
+  "checks": [
+    "Natural32trace comparisons use byte-identical current executable",
+    "ASan12combination test binary matches retainedPASS and current ASan manifest",
+    "All compiled C++ source hashes identical across current release,ASan,natural verification and disk",
+    "Current server/build hashes match independently accepted tile-study identity",
+    "Final build/CTest evidence retained; completed longpilot pairedoutputs pass"
+  ],
+  "evidence_sha256": {
+    "docs/reviews/2026-12-04/tile-selection-acceptance.json": "e6c2da09066d7d2f56fdadef50e028763a87fbfe3b57c0f12f8ee60a340ad6cc",
+    "docs/reviews/2026-12-04/kernel-v2-asan.json": "daea5715e73291c8a41ec563ab4ed14cb4bb7217085a46e99c62fee4d138a1b6",
+    "evidence/verification/natural-fourpath-kernel-v2/report.json": "ef2157ccff8b66075dd09a4d072b9e27d1b0fa208522468c96aaa97909a6002b",
+    "evidence/verification/kernel-v2-variants.txt": "e9f68d9ff1837cbaeb67000964674e858133327ab2219e8a517e658f32997aaa",
+    "evidence/verification/build/kernel-v2-final.txt": "4edbc2292f7f7e9769bf286ee98f903fa8dbd4370158ee77dbb62c9ed47fb804",
+    "docs/reviews/2026-12-04/long-pilot-attempt-2-result-review.json": "55ad42c315afb417dc4af3d1c1e4d2f5216c21b819b08d597c87f0d41a31b18f"
+  },
+  "limitations": [
+    "Existing fixed-prefix and variant coverage, not exhaustive correctness",
+    "Windows ASan evidence is not a Linux leak-test pass",
+    "Separate operational review/budget/freeze authorization still required",
+    "No repeat model validation executed for unchanged binary"
+  ]
+}

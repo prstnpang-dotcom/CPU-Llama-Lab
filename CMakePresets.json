@@ -1,0 +1,169 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "release",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CPULAB_ASAN": "OFF",
+        "CPULAB_DOUBLE_ACCUM": "OFF"
+      }
+    },
+    {
+      "name": "asan",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/asan",
+      "cacheVariables": {
+        "CPULAB_ASAN": "ON",
+        "CPULAB_DOUBLE_ACCUM": "OFF"
+      }
+    },
+    {
+      "name": "research",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/research",
+      "cacheVariables": {
+        "CPULAB_ASAN": "OFF",
+        "CPULAB_DOUBLE_ACCUM": "ON"
+      }
+    },
+    {
+      "name": "research-asan",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/research-asan",
+      "cacheVariables": {
+        "CPULAB_ASAN": "ON",
+        "CPULAB_DOUBLE_ACCUM": "ON"
+      }
+    },
+    {
+      "name": "variants",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/variants",
+      "cacheVariables": {
+        "CPULAB_ASAN": "OFF",
+        "CPULAB_DOUBLE_ACCUM": "ON"
+      }
+    },
+    {
+      "name": "variants-asan",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/variants-asan",
+      "cacheVariables": {
+        "CPULAB_ASAN": "ON",
+        "CPULAB_DOUBLE_ACCUM": "ON"
+      }
+    },
+    {
+      "name": "kernel-v2",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/kernel-v2",
+      "cacheVariables": {
+        "CPULAB_ASAN": "OFF",
+        "CPULAB_DOUBLE_ACCUM": "ON"
+      }
+    },
+    {
+      "name": "kernel-v2-asan",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/kernel-v2-asan",
+      "cacheVariables": {
+        "CPULAB_ASAN": "ON",
+        "CPULAB_DOUBLE_ACCUM": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "configuration": "Release"
+    },
+    {
+      "name": "asan",
+      "configurePreset": "asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "research",
+      "configurePreset": "research",
+      "configuration": "Release"
+    },
+    {
+      "name": "research-asan",
+      "configurePreset": "research-asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "variants",
+      "configurePreset": "variants",
+      "configuration": "Release"
+    },
+    {
+      "name": "variants-asan",
+      "configurePreset": "variants-asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "kernel-v2",
+      "configurePreset": "kernel-v2",
+      "configuration": "Release"
+    },
+    {
+      "name": "kernel-v2-asan",
+      "configurePreset": "kernel-v2-asan",
+      "configuration": "Release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "configuration": "Release"
+    },
+    {
+      "name": "asan",
+      "configurePreset": "asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "research",
+      "configurePreset": "research",
+      "configuration": "Release"
+    },
+    {
+      "name": "research-asan",
+      "configurePreset": "research-asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "variants",
+      "configurePreset": "variants",
+      "configuration": "Release"
+    },
+    {
+      "name": "variants-asan",
+      "configurePreset": "variants-asan",
+      "configuration": "Release"
+    },
+    {
+      "name": "kernel-v2",
+      "configurePreset": "kernel-v2",
+      "configuration": "Release"
+    },
+    {
+      "name": "kernel-v2-asan",
+      "configurePreset": "kernel-v2-asan",
+      "configuration": "Release"
+    }
+  ]
+}

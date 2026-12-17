@@ -1,0 +1,33 @@
+{
+    "status":  "DRY_RUN_NOT_LAUNCHED",
+    "plan":  {
+                 "mode":  "memory",
+                 "study_kind":  "mechanism",
+                 "design":  "mechanism",
+                 "expected_rows":  72,
+                 "timeout_seconds":  1200,
+                 "freeze":  "evidence/freezes/mechanism-v1/freeze.json",
+                 "freeze_sha256":  "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+                 "authorization":  "docs/reviews/2026-12-04/mechanism-formal-authorization.json",
+                 "authorization_sha256":  "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+                 "out":  "docs/reviews/2026-12-06/memory-wrapper-checks/memory-dryrun-probe-output",
+                 "log_dir":  "docs/reviews/2026-12-06/memory-wrapper-checks/memory-dryrun-launcher",
+                 "working_directory":  "D:\\AI-Projects\\CPU-Llama-Lab",
+                 "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/measure_memory.py --freeze evidence/freezes/mechanism-v1/freeze.json --authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json --out docs/reviews/2026-12-06/memory-wrapper-checks/memory-dryrun-probe-output",
+                 "process_scan_utc":  "2026-12-05T20:48:44.1473276Z",
+                 "text_match_only_processes":  [
+
+                                               ],
+                 "cross_study_cooldown":  {
+                                              "previous_state":  "results/mechanism-formal-v1/state.json",
+                                              "previous_state_sha256":  "285fdf140fe7cf4f8e3b3cc1bd228f633199a3d817deb0e29fa2f8ec43e4378b",
+                                              "anchor_utc":  "2026-12-05T19:49:40.8652560Z",
+                                              "checked_utc":  "2026-12-05T20:48:44.1473276Z",
+                                              "elapsed_seconds":  3543.2910712999997,
+                                              "required_seconds":  600,
+                                              "no_execution_type_process_at_check":  true,
+                                              "lock_absent_at_check":  true
+                                          },
+                 "launcher_sha256":  "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6"
+             }
+}

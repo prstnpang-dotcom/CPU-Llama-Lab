@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "scope": "Completed computational engineering/research deliverables and evidence-backed report package; not personal mastery or external scientific peer review",
+  "reviewed_utc": "2026-12-05T21:06:04.136236+00:00",
+  "manifest": "evidence/final/manifest.json",
+  "manifest_sha256": "b189c47aaefdfb3535a6e964f37df775b1dbee54e0b8fedeefb23a60b4ab88d5",
+  "verified_manifest_files": 100,
+  "acceptance_sha256": {
+    "docs/reviews/2026-12-06/main-formal-result-acceptance.json": "15a3190b80e09cdb396fe37a934dc0f1892828628497cadd8d95a8275da38bca",
+    "docs/reviews/2026-12-06/mechanism-formal-result-acceptance.json": "74956fd425d30d5539aa550f6701ba2cf1284df996b59cd1715ca9a2a12c23ff",
+    "docs/reviews/2026-12-06/memory-result-acceptance.json": "7fb9a9460c32335c1d5ebe761108e21a0e65f00922aad8d98629989adbbcdca9",
+    "docs/reviews/2026-12-06/statistical-recomputation-acceptance.json": "7468f4924cbfeeedb8e0ee3aa59ee30b845e4fe966785ea736b9db0f22cf6096",
+    "docs/reviews/2026-12-06/artifact-number-review.json": "b5d50f58eff033ffeaa7e835f86fad5e8e0f650c0ed8dc3acbdd9b39e98afe30",
+    "docs/reviews/2026-12-06/final-content-acceptance.json": "cd97c1f44bd215aa5f7fa18225e7580986b781ce21330bc87f7c8356e1c2e6d3"
+  },
+  "checks": [
+    "All100 manifest files byte hashes independently verified",
+    "All final-content bindings unchanged",
+    "Both complete frozen gates still pass",
+    "Memory and independent statistics acceptance intact",
+    "Fresh deterministic analyses exactly reproduce main/E2 reports",
+    "Six PDF pages and eight figures visually inspected by root; reviewer independently sampled key report/summary pages and final memory figure",
+    "No execution-type process or run lock remains"
+  ],
+  "observed_results": {
+    "main_rows": 2160,
+    "main_warmups": 144,
+    "mechanism_rows": 72,
+    "mechanism_warmups": 24,
+    "memory_rows": 4,
+    "primary_B11_over_B00": 0.9942916653447905,
+    "primary_CI95": [
+      0.987587543560621,
+      1.0008510794576406
+    ],
+    "interpretation": "No demonstrated primary speed gain; secondary workload results remain exploratory"
+  },
+  "pending_separate": [
+    "User learning, personal module ownership and oral-defense assessment",
+    "Clean-machine build/reproduction and Linux leak checks",
+    "Unimplemented optional top-p/repetition-penalty CLI and future SIMD/CUDA/quantization work",
+    "Publication/GitHub not authorized"
+  ],
+  "limitations": [
+    "One device/model/thread setting; fixed English article selection",
+    "No calibrated thermal/frequency control or independent environment sampling",
+    "E2 compares end-to-end recomputation and cached strategies, not isolated causal KV acceleration",
+    "Memory observations are descriptive; both strategies reserve KV capacity",
+    "AI-assisted implementation/execution/writing and agent review disclosed"
+  ],
+  "excluded_volatile_logs": "Checkpoint/worklog/handoff may append signed-status references; not part of frozen experiment or final100-file manifest",
+  "doctor": {
+    "observed_at_utc": "2026-12-05T21:06:04.0886279Z",
+    "repository": "D:\\AI-Projects\\CPU-Llama-Lab",
+    "excluded_own_chain": [
+      "79908:powershell.exe",
+      "12532:python.exe",
+      "26768:python.exe",
+      "74212:pwsh.exe",
+      "10256:codex.exe",
+      "13716:ChatGPT.exe",
+      "60324:ChatGPT.exe",
+      "11708:sihost.exe",
+      "3416:svchost.exe",
+      "1876:services.exe",
+      "1744:wininit.exe"
+    ],
+    "execution_type_processes_outside_own_chain": [],
+    "text_match_only_processes_outside_own_chain": [],
+    "lock": null,
+    "file_sha256": {
+      "build/kernel-v2/Release/benchmark_server.exe": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+      "build/kernel-v2/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+      "scripts/run_experiments.py": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+      "scripts/run_policy.py": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+      "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+      "scripts/session_validation.py": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+      "scripts/formal_gate.py": "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8",
+      "scripts/freeze_study.py": "82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d",
+      "scripts/analyze_formal.py": "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55",
+      "scripts/measure_memory.py": "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+      "docs/operational-amendment-v1.3.md": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0"
+    },
+    "execution_slot_idle": true,
+    "authorization": "NOT_CHECKED",
+    "note": "execution_slot_idle only means no competing execution-type process and no run lock. It is never experiment permission: a run additionally needs a Codex-issued acceptance/freeze authorization binding the exact current hashes."
+  }
+}

@@ -1,0 +1,8 @@
+test_24hour_boundary (test_budget.BudgetTests.test_24hour_boundary) ... ok
+test_hand_computation (test_budget.BudgetTests.test_hand_computation) ... ok
+test_invalid_cost_or_missing_cell (test_budget.BudgetTests.test_invalid_cost_or_missing_cell) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.015s
+
+OK

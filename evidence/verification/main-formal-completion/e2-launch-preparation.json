@@ -1,0 +1,61 @@
+{
+  "schema": "launch-preparation-v1",
+  "status": "PREPARED_PENDING_CODEX_REVIEW",
+  "is_review_pass": false,
+  "is_launch": false,
+  "prepared_by": "claude-opus-5-5 (sole executor)",
+  "main_study_completion_evidence": {
+    "runner_result": "results/main-formal-v1/report.json status PASS, 2160 rows (runner-reported); independent Codex acceptance pending",
+    "hashes": {
+      "results/main-formal-v1/report.json": "04fab9e081f222cdc63e8b6ca635bbeb7e8a685554a6af0feea8892a210e8b00",
+      "results/main-formal-v1/state.json": "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333",
+      "results/main-formal-v1/accepted_sessions.json": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+      "results/main-formal-v1/raw.jsonl": "616eabb89158a847a5c1a8beae0a1c61c4334b3426252f0bc7d25baf850a3fd1",
+      "evidence/launches/main-formal-v1-session3-attempt2-keepawake/release.json": "c490ce9a19518061d71610017e3c4601018d226ccb2a6e90c7a664e179f5dca2"
+    },
+    "session_3_attempt_2_bounds": "2026-12-05T12:16:05.352360Z to 2026-12-05T16:16:20.936408Z (report); keep-awake RELEASED, reason runner_exited, at 16:16:24.70Z on the acquiring thread after 14422.4 s",
+    "power_events": {
+      "file": "evidence/verification/main-formal-completion/power-events-session3-attempt2.json",
+      "sha256": "0ba296226bb590d8ede9e8bdfe9dbe1779091791b49d6d8d0c81dd668b3ba1d8",
+      "script": "evidence/verification/main-formal-completion/power_events_attempt2.ps1 (41f16bce...)",
+      "result": "query succeeded; System log covers the window (oldest event 2026-06-01T06:55:50Z); 8 events, all Kernel-General 16; no Kernel-Power, Power-Troubleshooter, Kernel-Boot, EventLog start/stop or time-change events. The positive control (attempt-1 window) found 9 power events and 5 time changes."
+    },
+    "read_only_validation": {
+      "file": "evidence/verification/main-formal-completion/main-report-validation.json",
+      "sha256": "3f672733cc193622ac683e98b7212d8d750918bd433ca1269d49f1b6f8b24275",
+      "script": "evidence/verification/main-formal-completion/validate_main_reports.py (39becd67...)",
+      "result": "formal_gate.load_freeze PASS (caa70444...). validate_session PASS (min 600 s) for session-1 attempt-1, session-2 attempt-1 (cooldown 600.016 s) and session-3 attempt-2 (cooldown 1905.065 s from the attempt-1 invalidation end). analyze_formal.validate_accepted PASS (2160 rows, schedule order). Top raw hash equals the concatenation of the accepted attempt raws. No statistics were computed."
+    }
+  },
+  "wrapper_update": {
+    "file": "tools/run_with_keep_awake.ps1",
+    "previous_sha256": "aa3041c5a7e1c2eb636600a508fe229a461cce3a9e6abaac6f3f7184b235485a",
+    "previous_copy": "evidence/tool-snapshots/run_with_keep_awake-aa3041c5/run_with_keep_awake.ps1 (with manifest.json)",
+    "new_sha256": "4044692eeb7fe0af9c638f7a662ba50d88ea1e4f3e2664720120759505286b5e",
+    "change": "Optional -CooldownAfterState <state.json> and -CooldownSeconds (default 600, accepted range 600..86400), validated before acquire and passed unchanged to the original launcher, which enforces the cooling (refuses without waiting if not yet satisfied). CooldownSeconds without CooldownAfterState, or cooldown parameters in selftest mode, are refused. Nothing else changed; the original launcher and all frozen files are byte-identical.",
+    "tests": {
+      "report": "evidence/verification/keep-awake-wrapper-v3-cooldown/report.json",
+      "sha256": "6b3eec4e4ff88c9d0e3862644540d931d8bb656079fefaf64e04d3fb656038ad",
+      "status": "PASS",
+      "cases": ["refuse-cooldown-599", "refuse-cooldown-seconds-without-state", "refuse-cooldown-state-missing", "refuse-selftest-with-cooldown", "selftest-sanity", "dryrun-e2-valid-cooldown", "dryrun-e2-cooldown-not-satisfied (synthetic just-ended state; launcher refused: 'cross-study cooldown not satisfied: 1.2 s elapsed, 598.8 s remaining')"],
+      "e2_dry_run": {
+        "exact_command": ".venv/Scripts/python.exe -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/mechanism-v1/freeze.json --acceptance docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-formal-v1",
+        "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+        "authorization_sha256": "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+        "expected_rows": 72, "timeout_seconds": 1200,
+        "cross_study_cooldown": {"previous_state_sha256": "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333", "anchor_utc": "2026-12-05T16:16:20.9364080Z", "checked_utc": "2026-12-05T16:45:03.8232012Z", "elapsed_seconds": 1722.9, "required_seconds": 600},
+        "created_nothing": "no results/mechanism-formal-v1, no evidence/launches/mechanism-formal-v1, no lock"
+      }
+    },
+    "limitation": "Cannot block explicit user or application sleep requests."
+  },
+  "prospective_e2_launch_not_executed": {
+    "precondition": "Codex independent acceptance of the main-study data and review of this wrapper version, then an exact launch approval",
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/run_with_keep_awake.ps1 -Mode run -Detach -LogDir evidence/launches/mechanism-formal-v1-keepawake -MaxSeconds 21600 -StopFile evidence/launches/mechanism-formal-v1-keepawake.stop -Freeze evidence/freezes/mechanism-v1/freeze.json -ExpectedFreezeSha256 3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da -Authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json -ExpectedAuthorizationSha256 e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0 -Out results/mechanism-formal-v1 -LauncherLogDir evidence/launches/mechanism-formal-v1 -CooldownAfterState results/main-formal-v1/state.json -CooldownSeconds 600",
+    "invocation_note": "Redirect the console output of this command to a file (not a captured pipe), as for main session-3 attempt-2.",
+    "expected_detach_observation": "HELD_RUNNER_IDENTIFIED",
+    "then": "separate tools/check_launch_survival.ps1 -LaunchJson evidence/launches/mechanism-formal-v1/launch.json; heartbeat monitoring; release.json on runner exit; power-event review over each E2 session's bounds before any acceptance",
+    "expiry_choice": "21600 s (6 h). The E2 budget is 12569.4 s (3.49 h, including allowance and 1200 s of inter-session cooling).",
+    "memory_probe_note": "The fresh-process memory probe (scripts/measure_memory.py via tools/launch_frozen_study.ps1 -Mode memory) is not covered by this wrapper, whose launcher call is fixed to -Mode formal. It needs its own reviewed command after E2 acceptance."
+  }
+}

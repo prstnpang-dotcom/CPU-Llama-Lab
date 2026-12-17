@@ -1,0 +1,73 @@
+{
+  "checked_at_utc": "2026-12-05T11:42:24.8474644Z",
+  "attempts": [
+    {
+      "session_id": "session-1",
+      "attempt_id": "session-1-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-2",
+      "attempt_id": "session-2-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-3",
+      "attempt_id": "session-3-attempt-1",
+      "status": "RUNNING"
+    }
+  ],
+  "runner_alive": true,
+  "lock_creation_matches": true,
+  "files": [
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-1-attempt-1\\raw.jsonl",
+      "bytes": 2168995,
+      "lines": 720,
+      "last_write_utc": "2026-12-05T00:02:16.5720893Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-1-attempt-1\\warmups.jsonl",
+      "bytes": 35672,
+      "lines": 48,
+      "last_write_utc": "2026-12-04T19:58:32.9853944Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-2-attempt-1\\raw.jsonl",
+      "bytes": 2169534,
+      "lines": 720,
+      "last_write_utc": "2026-12-05T04:03:36.5158904Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-2-attempt-1\\warmups.jsonl",
+      "bytes": 35671,
+      "lines": 48,
+      "last_write_utc": "2026-12-05T00:29:06.2111344Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-3-attempt-1\\raw.jsonl",
+      "bytes": 653816,
+      "lines": 217,
+      "last_write_utc": "2026-12-05T05:37:04.6198538Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-3-attempt-1\\warmups.jsonl",
+      "bytes": 35672,
+      "lines": 48,
+      "last_write_utc": "2026-12-05T04:28:05.7290840Z"
+    }
+  ],
+  "processes": [
+    {
+      "Id": 29244,
+      "CPU": 5025.734375,
+      "StartTime": "2026-12-05T12:13:38.68625+08:00"
+    },
+    {
+      "Id": 27216,
+      "CPU": 6.015625,
+      "StartTime": "2026-12-05T03:44:11.0330243+08:00"
+    }
+  ],
+  "stderr_bytes": 0
+}

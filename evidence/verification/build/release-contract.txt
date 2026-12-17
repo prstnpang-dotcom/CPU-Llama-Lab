@@ -1,0 +1,37 @@
+Preset CMake variables:
+
+  CPULAB_ASAN="OFF"
+
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/release
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  sampler.cpp
+  cpulab.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\cpulab.lib
+  cpu_llama.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\cpu_llama.exe
+  infer.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\infer.exe
+  ops_probe.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\ops_probe.exe
+  test_model.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\test_model.exe
+  test_ops.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\test_ops.exe
+  test_sampler.cpp
+  test_sampler.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\test_sampler.exe
+  test_tensor.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\test_tensor.exe
+  server.cpp
+  token_server.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\token_server.exe
+  trace.cpp
+  trace.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\release\Release\trace.exe
+Test project D:/AI-Projects/CPU-Llama-Lab/build/release
+    Start 1: tensor
+1/4 Test #1: tensor ...........................   Passed    0.01 sec
+    Start 2: cli_invalid
+2/4 Test #2: cli_invalid ......................   Passed    0.01 sec
+    Start 3: ops
+3/4 Test #3: ops ..............................   Passed    0.01 sec
+    Start 4: sampler
+4/4 Test #4: sampler ..........................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   0.04 sec

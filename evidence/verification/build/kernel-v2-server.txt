@@ -1,0 +1,67 @@
+BUILDING
+Preset CMake variables:
+
+  CPULAB_ASAN="OFF"
+  CPULAB_DOUBLE_ACCUM="ON"
+
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring done (0.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/kernel-v2
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  model.cpp
+D:\AI-Projects\CPU-Llama-Lab\src\model.cpp(132,12): warning C4456: “v”的声明隐藏了上一个本地声明 [D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\cpulab.vcxproj]
+      D:\AI-Projects\CPU-Llama-Lab\src\model.cpp(113,86):
+      参见“v”的声明
+  
+D:\AI-Projects\CPU-Llama-Lab\src\model.cpp(159,12): warning C4456: “v”的声明隐藏了上一个本地声明 [D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\cpulab.vcxproj]
+      D:\AI-Projects\CPU-Llama-Lab\src\model.cpp(140,86):
+      参见“v”的声明
+  
+  cpulab.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\cpulab.lib
+  allocation_probe.cpp
+  allocation_probe.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\allocation_probe.exe
+  batch_trace.cpp
+  batch_trace.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\batch_trace.exe
+  benchmark.cpp
+  benchmark.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\benchmark.exe
+  Building Custom Rule D:/AI-Projects/CPU-Llama-Lab/CMakeLists.txt
+  benchmark_server.cpp
+  benchmark_server.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\benchmark_server.exe
+  cpu_llama.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\cpu_llama.exe
+  infer.cpp
+  infer.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\infer.exe
+  kernel_microbench.cpp
+  kernel_microbench.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\kernel_microbench.exe
+  ops_probe.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\ops_probe.exe
+  test_kernel.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_kernel.exe
+  test_model.cpp
+  test_model.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_model.exe
+  test_ops.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_ops.exe
+  test_sampler.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_sampler.exe
+  test_session.cpp
+  test_session.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_session.exe
+  test_tensor.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_tensor.exe
+  test_variants.cpp
+  test_variants.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\test_variants.exe
+  server.cpp
+  token_server.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\token_server.exe
+  trace.cpp
+  trace.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\kernel-v2\Release\trace.exe
+Test project D:/AI-Projects/CPU-Llama-Lab/build/kernel-v2
+    Start 1: tensor
+1/5 Test #1: tensor ...........................   Passed    0.01 sec
+    Start 2: cli_invalid
+2/5 Test #2: cli_invalid ......................   Passed    0.01 sec
+    Start 3: ops
+3/5 Test #3: ops ..............................   Passed    0.01 sec
+    Start 4: sampler
+4/5 Test #4: sampler ..........................   Passed    0.01 sec
+    Start 5: kernel
+5/5 Test #5: kernel ...........................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   0.05 sec
+PASS

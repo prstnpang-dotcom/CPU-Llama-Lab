@@ -1,0 +1,17 @@
+{
+  "executed": [
+    ".venv/Scripts/python.exe scripts/analyze_formal.py --freeze evidence/freezes/main-v1/freeze.json --authorization docs/reviews/2026-12-04/main-formal-authorization.json --accepted-sessions results/main-formal-v1/accepted_sessions.json --out results/derived/main-formal",
+    ".venv/Scripts/python.exe scripts/analyze_formal.py --freeze evidence/freezes/mechanism-v1/freeze.json --authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json --accepted-sessions results/mechanism-formal-v1/accepted_sessions.json --out results/derived/mechanism-formal",
+    ".venv/Scripts/python.exe -m unittest discover -s tests -p test_*.py",
+    "python presentation/plot_study.py --report results/derived/main-formal/report.json --out docs/figures/main-formal",
+    "python presentation/plot_supporting_evidence.py mechanism --mechanism-report results/derived/mechanism-formal/report.json --memory-dir results/mechanism-memory-v1 --out docs/figures/mechanism-v2",
+    "python presentation/plot_supporting_evidence.py margins --out docs/figures/margins",
+    "python presentation/plot_supporting_evidence.py development --out docs/figures/development"
+  ],
+  "report_python": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+  "pdf_commands": [
+    "scripts/render_report.py --source docs/report-en.md --out docs/pdf/report-en.pdf",
+    "scripts/render_report.py --source docs/summary-en.md --out docs/pdf/summary-en.pdf"
+  ],
+  "result": "All commands exit0. Memory exact command in dedicated launch acceptance; independent recomputation and deterministic final reproduction have separate evidence."
+}

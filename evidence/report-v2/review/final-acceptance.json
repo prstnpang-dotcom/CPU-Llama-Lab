@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-12-05T21:56:07.536956+00:00",
+  "scope": "Versioned documentation-only deepening: mathematical derivations, existing-data worked examples, source support boundaries, Chinese application interpretation and native LaTeX PDFs. No new performance experiment, inference, formal CI or original test execution.",
+  "manifest": "evidence/report-v2/manifest.json",
+  "manifest_sha256": "515769f36abe98f3d28bb0676d5028bded3ec7728d5927b9d7ac48190f59e840",
+  "new_files_verified": 53,
+  "previous_manifest_sha256": "b189c47aaefdfb3535a6e964f37df775b1dbee54e0b8fedeefb23a60b4ab88d5",
+  "old_files_verified_unchanged": 100,
+  "previous_acceptance_sha256": "37ebb4805fedad6bf93a60708bafef22bc8d8222aac615888ae2b6c69585bebe",
+  "content_review_sha256": "6e8dabedd6d1612f4ccdb8b5e9d8e911cc241f74a8d4e002aee707a98f80f743",
+  "examples_review_sha256": "0036d4adc1288e5f361e8e9604c7bfe17d92ef1f4ae11b62842f68ed9edda1bd",
+  "checks": [
+    "Every53 new artifact hash matches",
+    "All100 original signed artifact hashes preserved and previous acceptance intact",
+    "Content review bindings unchanged",
+    "13report pages plus1summary; structural check finds no text beyond page; independent visual sampling documented",
+    "Math/statistics/source-scope review passed with observed/hypothetical/posthoc categories explicit",
+    "18phase ratios and other arithmetic independently verified; no formal estimates replaced"
+  ],
+  "unchanged_primary_result": {
+    "speed_ratio": 0.9942916653447905,
+    "ci95": [
+      0.987587543560621,
+      1.0008510794576406
+    ],
+    "interpretation": "No demonstrated primary speed gain or equivalence;1.05 target unsupported"
+  },
+  "limitations": [
+    "User personal mastery,unaided implementation and oral defense remain unverified",
+    "Original single-device/model/session and selected-corpus inference limitations remain",
+    "Agent review is not external peer review; no novel-architecture or publication claim",
+    "GitHub/publication remains unauthorized",
+    "Rebuilt PDF bytes or altered content need a new manifest/review"
+  ],
+  "pending_required_document_work": []
+}

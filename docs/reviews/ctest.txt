@@ -1,0 +1,10 @@
+Internal ctest changing into directory: D:/AI-Projects/CPU-Llama-Lab/build/review-clean
+Test project D:/AI-Projects/CPU-Llama-Lab/build/review-clean
+    Start 1: tensor
+1/2 Test #1: tensor ...........................   Passed    0.01 sec
+    Start 2: cli_invalid
+2/2 Test #2: cli_invalid ......................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.03 sec

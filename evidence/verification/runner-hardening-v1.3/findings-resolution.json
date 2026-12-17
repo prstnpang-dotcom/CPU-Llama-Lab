@@ -1,0 +1,65 @@
+{
+  "schema": "findings-resolution-v1",
+  "status": "READY_FOR_INDEPENDENT_REVIEW",
+  "is_review_pass": false,
+  "is_execution_permit": false,
+  "review_addressed": "docs/reviews/2026-12-04/operational-v1.3-partial-review.json",
+  "executor": "claude-opus-5-5, Claude Code session a3dfe2d8-6c1b-4bf2-9f5d-8e1db3185d42",
+  "journey_report": "evidence/verification/runner-hardening-v1.3/report.json",
+  "journey_report_sha256": "81b61228e47b34fd01502d3429029b435e7d4802f9a5ad246b5cc8896249b909",
+  "findings": [
+    {
+      "priority": 1,
+      "issue": "explicit null or older cooldown anchor accepted",
+      "fix": "scripts/run_policy.py validate_report_cooldown: an anchor may not be null while prev_session_end_utc or prev_attempt_end_utc is known, and may not precede the latest known end. A retry attempt (attempt N>1) must carry an anchor. Source must be last_process_end_utc (equal to prev_attempt_end_utc) or orphan_observed_absent:<attempt>; the orphan source requires cooldown_anchor_provenance, whose record path and sha256 are re-read and checked (schema, status, attempt, observed time, null actual end, out directory). Legacy reports may not omit or predate a known end. session_validation uses it; the runner writes cooldown_anchor_provenance; analyze_formal parses prev_session_end_utc fail-closed.",
+      "counterexamples": "Codex adversarial-cooldown.json cases replayed verbatim: both ACCEPTED before, now REJECTED ('cooldown anchor is null although a preceding end is known'; 'cooldown anchor precedes a known preceding end').",
+      "tests": [
+        "tests/test_runner_policy.py SessionCooldown (codex counterexamples, known-end bounds, legacy gaps, 12 provenance mutations plus insufficient cooldown, first-session orphan restart, invalid values)",
+        "CooldownAnchor.test_anchor_provenance_from_state"
+      ]
+    },
+    {
+      "priority": 1,
+      "issue": "run_policy hash not in pilot acceptance or identity",
+      "fix": "run_policy.helper_hashes() hashes the actually imported run_policy and session_validation modules into the runner identity. run_policy.check_pilot_acceptance enforces exact PILOT_SCOPE_KEYS, including run_policy_hash, session_validation_hash, timeout_seconds and operational_amendment_sha256, plus an int allowed_tile. Formal: freeze identity binds run_policy_hash and session_validation_hash; formal_gate cross-checks both against the bound roles and run_policy against the imported module; freeze_study writes them.",
+      "tests": [
+        "tests/test_runner_policy.py PilotAcceptanceScope (each missing key, mutated run_policy/session_validation copies rejected by key, runner AST binding)",
+        "tests/test_formal_gate.py test_timeout_and_amendment_binding (13 cases) and test_post_freeze_run_policy_mutation_rejected_before_execution"
+      ]
+    },
+    {
+      "priority": 2,
+      "issue": "SKILL integration and lost original feature links",
+      "fix": "features/README.md restores the original numerical-verification, real-model, chat and runtime-variants links, adds the five runner journeys, and updates the old NOT_IMPLEMENTED items truthfully (benchmark-and-resume implemented, but v1.3 real orchestrator recovery integration PENDING; reproduce-report still NOT_IMPLEMENTED). SKILL.md gains an 'Experiment runner journeys' section (launch, doctor, drive, evidence, cleanup). The documented journey was executed once with evidence retained.",
+      "tests": [
+        "evidence/verification/runner-hardening-v1.3/report.json status PASS"
+      ]
+    },
+    {
+      "priority": 2,
+      "issue": "doctor ready_for_timing implied permission",
+      "fix": "runner-doctor.ps1 now reports execution_slot_idle plus authorization NOT_CHECKED, with an explicit note that an idle slot is never experiment permission.",
+      "tests": [
+        "doctor-before.json and doctor-after.json in the journey evidence"
+      ]
+    },
+    {
+      "priority": 2,
+      "issue": "E2 implementation confound",
+      "fix": "Disclosed in docs/report-en.md section 6, docs/claims.csv E201 and docs/operational-amendment-v1.3.md section 2. A uses per-token forward_full projections over each full prefix; B00 uses batched prefill plus cached decode. E2 is an end-to-end comparison, not an isolated causal KV-cache speedup. All 72 conditions and both kernels are unchanged.",
+      "tests": []
+    }
+  ],
+  "invariants_kept": [
+    "warm() and the measured-request loop are AST-identical to evidence/harness-snapshots/pre-v1.3 (tests/test_measurement_path_invariance.py)",
+    "scripts/persistent_benchmark.py eff9eed5... unchanged",
+    "benchmark_server.exe 0debf506... and build manifest 099f61fc... unchanged; no rebuild; every non-Python build input matches the manifest",
+    "Accepted long-pilot attempt-2 and tile-selection reports still pass the patched session_validation (read-only revalidation)",
+    "No prior pilot data, permits, protocols v1.1/v1.2 or recovery hashes modified"
+  ],
+  "unresolved_or_pending": [
+    "Real resident-benchmark v1.3 orchestrator recovery integration: NOT_RUN (needs Codex authorization)",
+    "Amendment v1.3 remains PROPOSED; no mechanism-v2 acceptance or formal freeze authorization exists",
+    "The main formal study will run under harness v1.3 while its budget pilot used the pre-v1.3 harness; the measured path is invariant, and the deviation is disclosed in the amendment"
+  ]
+}

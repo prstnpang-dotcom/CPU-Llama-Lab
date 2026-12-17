@@ -1,0 +1,31 @@
+{
+  "schema": "script-run-record-v1",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "started_utc": "2026-12-03T22:20:48.634554700Z",
+  "ended_utc": "2026-12-03T22:20:48.868526000Z",
+  "working_directory": "D:/AI-Projects/CPU-Llama-Lab",
+  "command": ".venv/Scripts/python.exe -X utf8 scripts/estimate_budget.py --raw results/long-pilot-v1/raw.jsonl --schedule evidence/schedules/long-pilot-v1/schedule.jsonl --out results/derived/long-pilot-v1/budget.json",
+  "stdout": "evidence/budget-runs/long-pilot-v1/stdout.txt",
+  "stdout_sha256": "c32175478cfa172033ae8c3eed99205ebef8bb8c1cae50141039a278ac93e870",
+  "stderr": "evidence/budget-runs/long-pilot-v1/stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_bytes": 0,
+  "inputs": {
+    "results/long-pilot-v1/raw.jsonl": "58b41c02267fb85853a0a66497d8c0ac237c5db0a291b9e6238e6baf1aa8e779",
+    "results/long-pilot-v1/report.json": "0ea0aaadf5515047761ff2edf79da7dae0ab08b58d9f3975594b46c6df3e6756",
+    "evidence/schedules/long-pilot-v1/schedule.jsonl": "ea58f05558e92ec7a3df677258a6d8a085375f40dd1dedcfe9194a0f88e718eb",
+    "scripts/estimate_budget.py": "619144ba686afb02f77c9ee4ec50a2a6c0e9375f421a34335c1a7a99cf700bcd",
+    "scripts/analyze.py": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+    "docs/reviews/2026-12-04/long-pilot-attempt-2-result-review.json": "55ad42c315afb417dc4af3d1c1e4d2f5216c21b819b08d597c87f0d41a31b18f"
+  },
+  "output": "results/derived/long-pilot-v1/budget.json",
+  "output_sha256": "7c62105c0b3b4e3441ab98d6629f411da83c58d3687cd2002710abbdf16470c5",
+  "selected_design": "full",
+  "full_total_seconds": 51043.89037655985,
+  "reduced_total_seconds": 12822.328895159852,
+  "threshold_seconds": 86400,
+  "preconditions": "Process scan 2026-12-03T22:20:40.7288278Z: no execution-type process outside the executor shell chain, no project command-line matches, no lock. Formula and scope unchanged (scripts/estimate_budget.py at commit 989a21c, unmodified).",
+  "executed_by": "claude-opus-5-5 (sole executor); independent budget review pending (Codex)",
+  "scope": "development budget decision before any formal performance output; not formal evidence"
+}

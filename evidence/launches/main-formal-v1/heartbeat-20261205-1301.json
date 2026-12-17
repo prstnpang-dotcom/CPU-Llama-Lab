@@ -1,0 +1,75 @@
+{
+  "checked_at_utc": "2026-12-05T05:01:24.8068076Z",
+  "top_status": "COOLDOWN",
+  "attempts": [
+    {
+      "session_id": "session-1",
+      "attempt_id": "session-1-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-2",
+      "attempt_id": "session-2-attempt-1",
+      "status": "PASS"
+    },
+    {
+      "session_id": "session-3",
+      "attempt_id": "session-3-attempt-1",
+      "status": "RUNNING"
+    }
+  ],
+  "accepted_sessions": {
+    "session-1": "results\\main-formal-v1\\session-1-attempt-1\\report.json",
+    "session-2": "results\\main-formal-v1\\session-2-attempt-1\\report.json"
+  },
+  "runner_pid": 27216,
+  "runner_alive": true,
+  "lock_creation_matches": true,
+  "children": [
+    {
+      "ProcessId": 29244,
+      "Name": "benchmark_server.exe",
+      "CreationDate": "2026-12-05T12:13:38.68625+08:00"
+    }
+  ],
+  "files": [
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-1-attempt-1\\raw.jsonl",
+      "bytes": 2168995,
+      "lines": 720,
+      "last_write_utc": "2026-12-05T00:02:16.5720893Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-1-attempt-1\\warmups.jsonl",
+      "bytes": 35672,
+      "lines": 48,
+      "last_write_utc": "2026-12-04T19:58:32.9853944Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-2-attempt-1\\raw.jsonl",
+      "bytes": 2169534,
+      "lines": 720,
+      "last_write_utc": "2026-12-05T04:03:36.5158904Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-2-attempt-1\\warmups.jsonl",
+      "bytes": 35671,
+      "lines": 48,
+      "last_write_utc": "2026-12-05T00:29:06.2111344Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-3-attempt-1\\raw.jsonl",
+      "bytes": 340343,
+      "lines": 113,
+      "last_write_utc": "2026-12-05T05:01:03.4509428Z"
+    },
+    {
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\results\\main-formal-v1\\session-3-attempt-1\\warmups.jsonl",
+      "bytes": 35672,
+      "lines": 48,
+      "last_write_utc": "2026-12-05T04:28:05.7290840Z"
+    }
+  ],
+  "stderr_bytes": 0,
+  "action": "Lightweight monitoring; not independent result acceptance"
+}

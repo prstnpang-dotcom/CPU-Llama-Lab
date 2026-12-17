@@ -1,0 +1,17 @@
+{
+  "phase": "pilot",
+  "scope": "pilot-smoke for runtime budget and integration only; two articles, one shape, no general performance claim",
+  "articles": [
+    "development-00",
+    "development-01"
+  ],
+  "L": 32,
+  "O": 32,
+  "measurement_rows": 8,
+  "same_instance_warmup_requests_per_measurement": 2,
+  "formal_execution_enabled": false,
+  "parent_schedule_sha256": "998b8ac517e1df5dc814fd99bf6e2f68029c670aa3373cfe2116053f95d5774a",
+  "schedule_sha256": "e37a7b5deb5834cab296fb6b47c95f4637bce85062660ffd95172469fccea348",
+  "manifest_sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+  "ordering": "filter original randomized schedule, retain relative order, renumber order_index 0..7; parent_order_index retained"
+}

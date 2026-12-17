@@ -1,0 +1,40 @@
+{
+  "schema": "script-run-record-v1",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "timing_note": "Shell start/end variables were lost when the first run-record helper failed on a heredoc backslash literal (the budget script itself had already exited 0). Times below are last-write times of the outputs.",
+  "stdout_last_write_utc": "2026-12-04T14:12:34.599670+00:00",
+  "stderr_last_write_utc": "2026-12-04T14:12:34.443704+00:00",
+  "output_last_write_utc": "2026-12-04T14:12:34.599670+00:00",
+  "working_directory": "D:/AI-Projects/CPU-Llama-Lab",
+  "command": ".venv/Scripts/python.exe -X utf8 scripts/estimate_mechanism_budget.py --raw results/mechanism-pilot-v2/raw.jsonl --schedule evidence/schedules/mechanism-pilot-v1/schedule.jsonl --out results/derived/mechanism-pilot-v2/budget.json",
+  "stdout": "evidence/budget-runs/mechanism-pilot-v2/stdout.txt",
+  "stdout_sha256": "041b0f0c70276fa9e5743ef70df7cd6acf5614d9d2679cf8402bd68f3ded3c6d",
+  "stderr": "evidence/budget-runs/mechanism-pilot-v2/stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_bytes": 0,
+  "inputs": {
+    "results/mechanism-pilot-v2/raw.jsonl": "43497bb2b0e7d13c6bbddc0c036dc05c435cfb3438a5c0dc6d468f994323f7a2",
+    "results/mechanism-pilot-v2/report.json": "508d46872b1017efb389c797906ff819c284b5a245b0fc0e9f3950c7c4ded04c",
+    "evidence/schedules/mechanism-pilot-v1/schedule.jsonl": "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+    "scripts/estimate_mechanism_budget.py": "159db7327b1769317a3b2c9ab2e17a71c17e66f04966ec64767f3b0446fb6dd8",
+    "scripts/analyze.py": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+    "scripts/formal_gate.py": "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8",
+    "docs/reviews/2026-12-04/mechanism-pilot-v2-result-review.json": "a4ce981632fcd4932f96e78d47e935dbcd05572c4357b65ac265b45288b0d77c"
+  },
+  "output": "results/derived/mechanism-pilot-v2/budget.json",
+  "output_sha256": "22110461cfe0f157431bf2fd5befa966c6d284a8f1ec97f915dbfbcc857707f9",
+  "summary": {
+    "selected_design": "mechanism",
+    "expected_rows": 72,
+    "request_seconds": 7109.5464468,
+    "initialization_and_warmup_seconds": 2364.986757599486,
+    "operational_allowance_seconds": 1894.9066408798972,
+    "cooldown_seconds": 1200,
+    "total_seconds": 12569.439845279383,
+    "total_hours": 3.491511068133162
+  },
+  "preconditions": "runner-doctor: execution_slot_idle true, no lock; output absent; script unchanged (159db732...)",
+  "executed_by": "claude-opus-5-5 (sole executor); independent review pending (Codex)",
+  "scope": "E2 development feasibility estimate (max of two development articles, not a statistical bound); never changes the 72-request design"
+}

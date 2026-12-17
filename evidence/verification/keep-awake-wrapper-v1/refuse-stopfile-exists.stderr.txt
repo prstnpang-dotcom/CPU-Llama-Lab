@@ -1,0 +1,7 @@
+Stop-Refused : stop file already exists before acquire
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:98 ×Ö·û: 73
++ ... topFile))) { Stop-Refused 'stop file already exists before acquire' }
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Stop-Refused
+ 

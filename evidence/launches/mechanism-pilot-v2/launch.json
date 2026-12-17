@@ -1,0 +1,46 @@
+{
+    "status":  "LAUNCHED_PENDING_SURVIVAL_CHECK",
+    "stage":  "mechanism-pilot v2 (development; formal not authorized); harness v1.3; timeout 1200 s from acceptance",
+    "launch_requested_utc":  "2026-12-04T13:44:43.6422236Z",
+    "start_process_returned_utc":  "2026-12-04T13:44:43.6522300Z",
+    "working_directory":  "D:\\AI-Projects\\CPU-Llama-Lab",
+    "executable":  "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe",
+    "argv":  [
+                 "-X",
+                 "utf8",
+                 "scripts/run_experiments.py",
+                 "--stage",
+                 "mechanism-pilot",
+                 "--schedule",
+                 "evidence/schedules/mechanism-pilot-v1/schedule.jsonl",
+                 "--acceptance",
+                 "docs/reviews/2026-12-04/mechanism-pilot-v2-acceptance.json",
+                 "--tile",
+                 "32",
+                 "--out",
+                 "results/mechanism-pilot-v2"
+             ],
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --stage mechanism-pilot --schedule evidence/schedules/mechanism-pilot-v1/schedule.jsonl --acceptance docs/reviews/2026-12-04/mechanism-pilot-v2-acceptance.json --tile 32 --out results/mechanism-pilot-v2",
+    "start_process":  "Start-Process -FilePath \u003cexecutable\u003e -ArgumentList \u003cargv\u003e -WorkingDirectory \u003cworking_directory\u003e -WindowStyle Hidden -RedirectStandardOutput \u003cstdout\u003e -RedirectStandardError \u003cstderr\u003e -PassThru",
+    "stdout":  "evidence/launches/mechanism-pilot-v2/stdout.txt",
+    "stderr":  "evidence/launches/mechanism-pilot-v2/stderr.txt",
+    "launcher":  {
+                     "pid":  43616,
+                     "has_exited_at_record":  false,
+                     "creation_utc":  "2026-12-04T13:44:43.6492830Z",
+                     "parent_pid":  31984,
+                     "command_line":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --stage mechanism-pilot --schedule evidence/schedules/mechanism-pilot-v1/schedule.jsonl --acceptance docs/reviews/2026-12-04/mechanism-pilot-v2-acceptance.json --tile 32 --out results/mechanism-pilot-v2 ",
+                     "name":  "python.exe"
+                 },
+    "launching_powershell":  {
+                                 "pid":  31984,
+                                 "creation_utc":  "2026-12-04T13:44:42.8867620Z",
+                                 "parent_pid":  49440,
+                                 "command_line":  "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:\\AI_Temp\\Temp\\cpullama-p1\\launch-mech-v2.ps1"
+                             },
+    "acceptance":  "docs/reviews/2026-12-04/mechanism-pilot-v2-acceptance.json",
+    "acceptance_sha256":  "df14c90a2da251bd3a36334dba17bc678e998542ce14ff9e607bd9cd730a8cd4",
+    "preflight":  "evidence/launches/mechanism-pilot-v2/preflight.json",
+    "process_identity_note":  ".venv\\Scripts\\python.exe is a venv redirector; the runner interpreter is its child and writes its own pid into the JSON lock evidence/PILOT_RUNNING.lock. Interpreter and benchmark_server PIDs are recorded by the separate survival check.",
+    "required_scope":  "complete single fresh session: 8 warmups and 8 measurements (A/B00, L32/128, O32, two development articles, tile32); no resume, no stitching, no retry"
+}

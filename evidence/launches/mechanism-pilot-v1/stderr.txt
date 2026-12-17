@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\run_experiments.py", line 153, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\run_experiments.py", line 121, in main
+    for i in range(2):warm(variant,a.tile,O,warm_ids[:L],f'session-shape-path-{i}')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\run_experiments.py", line 113, in warm
+    try:value=client.request(variant,tile,count,ids,True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\persistent_benchmark.py", line 26, in request
+    self.process.stdin.write(command+'\n');self.process.stdin.flush();result=self.receive()
+                                                                             ^^^^^^^^^^^^^^
+  File "D:\AI-Projects\CPU-Llama-Lab\scripts\persistent_benchmark.py", line 19, in receive
+    except queue.Empty:self.close(force=True);raise TimeoutError('resident request timeout') from None
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: resident request timeout

@@ -1,0 +1,14 @@
+{
+  "status": "RELEASED",
+  "reason": "safety_expiry",
+  "detail": null,
+  "acquired_utc": "2026-12-05T12:03:38.114608+00:00",
+  "released_utc": "2026-12-05T12:03:41.122357+00:00",
+  "clear_call_returned_hex": "0x80000001",
+  "system_state_after_release": {
+    "ntstatus": 0,
+    "flags_hex": "0x0",
+    "system_required_bit": false,
+    "display_required_bit": false
+  }
+}

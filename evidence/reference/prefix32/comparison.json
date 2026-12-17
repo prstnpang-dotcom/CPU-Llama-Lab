@@ -1,0 +1,10 @@
+{
+  "scope": "synthetic repeated token IDs exploratory smoke",
+  "max_abs": 0.00018310546875,
+  "relative_l2": 2.407110741842189e-06,
+  "top1_matches": 32,
+  "positions": 32,
+  "finite": true,
+  "acceptance_status": "PROVISIONAL_UNBOUND_BINARY_NOT_CURRENT_SOURCE_ACCEPTANCE",
+  "limitation": "Executable digest was not captured before execution; subsequent build changed executable. Repeat after verified clean build."
+}

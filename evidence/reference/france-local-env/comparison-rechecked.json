@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "exploratory smoke; requires successful build before invocation",
+  "command": [
+    "D:\\AI-Projects\\CPU-Llama-Lab\\build\\release\\Release\\infer.exe",
+    "models/smollm2-fp32",
+    "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\reference\\france-local-env\\cpp-rechecked.bin",
+    "504",
+    "3575",
+    "282",
+    "4649",
+    "314"
+  ],
+  "exit_code": 0,
+  "exe_sha256": "fa20912b95f1880ac38325822cbd996d75e31b245e12a776c40cd33d0a03e0df",
+  "reference_sha256": "3fb32d4d14edb7768ed0e22b2f86525a70fa01a92288d5d33134a483be8522c6",
+  "source_sha256": {
+    "src\\cli.cpp": "44f50a9649d1f1bd4e567a254e956159df3f2a9c3b17f2ae13f421ce3a4a2e74",
+    "src\\infer.cpp": "54a91ace9dc74d3b409a008882a7f38707aefab909904ed3a6fbdedec7865561",
+    "src\\model.cpp": "408c7a50c52698b00efdce790a5309f8cf0fbbcc03f1a427d88027e8cb9be817",
+    "src\\ops.cpp": "6641c7cbd2d6b609d647f4f5959512fbfdd775a02abf4cae8a39dd2e4b152341",
+    "src\\sampler.cpp": "2a7c1012d94046fe7bfca04e9f51fdfd67e6b819cca9645700c420ffde9e9ca3",
+    "src\\server.cpp": "c2cbb7f682b8dad8b39f473a2a01b42abc592be8b40de02740174cabc2364986",
+    "src\\tensor.cpp": "abd17631fab81b08e99c01a78ebb5bd204f71a1d9dc05c1ce138068d0441ae77",
+    "include\\cpulab\\model.hpp": "c67767386cd443826dc03f2a15d564a95f9cd9b88773bb55e8077c606b3aa9e1",
+    "include\\cpulab\\ops.hpp": "c9082ed96fe1b13c12420a3313937c8b18943bbdd381401de588d1a0869cef72",
+    "include\\cpulab\\sampler.hpp": "e9c2db0a7051403961fd88cc8eba475fa6c412a1bef06cb029e408549993c90a",
+    "include\\cpulab\\tensor.hpp": "95826663e5add8ec1e5596ea98cee5b15e163142914027b9890681269a25fd85",
+    "tests\\test_model.cpp": "284688fe5d6f33c1a797ef307dea634b7b33407c8af36ff06e2e1f16630b2fba",
+    "tests\\test_ops.cpp": "39dbd512b3015d19519261ab9ca7dd72d017858e4c0e2e9e219cf53887bc1d78",
+    "tests\\test_sampler.cpp": "cbabbc9660d666680a67302a9cb6eee04ef4e7728d389602f8c855135025c0c1",
+    "tests\\test_tensor.cpp": "e82e386ebe4744b156ac57894c72db55518abdedac6a4e390c2934f92c9bd353"
+  },
+  "max_abs": 8.392333984375e-05,
+  "relative_l2": 2.359204245294677e-06,
+  "top1_matches": 5,
+  "positions": 5,
+  "thresholds": {
+    "max_abs": 0.001,
+    "relative_l2": 0.0001,
+    "top1": "all"
+  }
+}

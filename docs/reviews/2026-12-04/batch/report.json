@@ -1,0 +1,46 @@
+{
+  "exe_sha256": "d93242bec187069710281726e596948cccefe35bf64f23a3e8e21f44bf1fdb4a",
+  "rows": [
+    {
+      "chunk": 1,
+      "exit": 0,
+      "stdout": "mode=fp32-storage-fp64-linear-v1 tokens=32 chunk=1\n",
+      "finite": true,
+      "elementwise_pass": true,
+      "maxabs": 8.392333984375e-05,
+      "top1_matches": 32,
+      "hash": "9d3b1ccae0cceb65fa60db0a8c62ce53918d34bf7e3f8988d381514a0557e7ae"
+    },
+    {
+      "chunk": 5,
+      "exit": 0,
+      "stdout": "mode=fp32-storage-fp64-linear-v1 tokens=32 chunk=5\n",
+      "finite": true,
+      "elementwise_pass": true,
+      "maxabs": 8.392333984375e-05,
+      "top1_matches": 32,
+      "hash": "9d3b1ccae0cceb65fa60db0a8c62ce53918d34bf7e3f8988d381514a0557e7ae"
+    },
+    {
+      "chunk": 17,
+      "exit": 0,
+      "stdout": "mode=fp32-storage-fp64-linear-v1 tokens=32 chunk=17\n",
+      "finite": true,
+      "elementwise_pass": true,
+      "maxabs": 8.392333984375e-05,
+      "top1_matches": 32,
+      "hash": "9d3b1ccae0cceb65fa60db0a8c62ce53918d34bf7e3f8988d381514a0557e7ae"
+    },
+    {
+      "chunk": 32,
+      "exit": 0,
+      "stdout": "mode=fp32-storage-fp64-linear-v1 tokens=32 chunk=32\n",
+      "finite": true,
+      "elementwise_pass": true,
+      "maxabs": 8.392333984375e-05,
+      "top1_matches": 32,
+      "hash": "9d3b1ccae0cceb65fa60db0a8c62ce53918d34bf7e3f8988d381514a0557e7ae"
+    }
+  ],
+  "all_chunks_bitwise_equal": true
+}

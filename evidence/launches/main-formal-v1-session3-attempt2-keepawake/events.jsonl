@@ -1,0 +1,12 @@
+{"utc":"2026-12-05T12:16:02.2715201Z","event":"acquired","thread_id":56652}
+{"utc":"2026-12-05T12:16:02.2860301Z","event":"launcher_start","arguments":"-NoProfile -ExecutionPolicy Bypass -File \"D:\\AI-Projects\\CPU-Llama-Lab\\tools\\launch_frozen_study.ps1\" \"-Mode\" \"formal\" \"-Freeze\" \"evidence/freezes/main-v1/freeze.json\" \"-ExpectedFreezeSha256\" \"caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef\" \"-Authorization\" \"docs/reviews/2026-12-04/main-formal-authorization.json\" \"-ExpectedAuthorizationSha256\" \"6b6fe73ac2e47e29d19e200d07fa3b245cc7aa215b6b10dd20d64f95c39692d6\" \"-Out\" \"results/main-formal-v1\" \"-LogDir\" \"evidence/launches/main-formal-v1-session3-attempt2\" \"-ResumePermit\" \"docs/reviews/2026-12-05/main-session3-resume-permit.json\""}
+{"utc":"2026-12-05T12:16:04.3447139Z","event":"launcher_exit","exit_code":0}
+{"utc":"2026-12-05T12:16:05.7699457Z","event":"watching","method":"lock pid+creation matched, parent is launcher","pid":17876}
+{"utc":"2026-12-05T12:46:09.4010396Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":1807}
+{"utc":"2026-12-05T13:16:12.9688383Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":3611}
+{"utc":"2026-12-05T13:46:16.4458903Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":5414}
+{"utc":"2026-12-05T14:16:20.0038508Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":7218}
+{"utc":"2026-12-05T14:46:23.8330646Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":9022}
+{"utc":"2026-12-05T15:16:27.8785459Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":10826}
+{"utc":"2026-12-05T15:46:31.4496205Z","event":"heartbeat","watched_pid":17876,"elapsed_seconds":12629}
+{"utc":"2026-12-05T16:16:24.7059625Z","event":"released","status":"RELEASED","reason":"runner_exited"}

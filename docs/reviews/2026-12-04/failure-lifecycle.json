@@ -1,0 +1,7 @@
+{
+  "previous_status": "PASS",
+  "exit": 1,
+  "new_status": "FAIL",
+  "prior_attempt_retained": true,
+  "stderr": "command failed; subsequent steps prohibited\n"
+}

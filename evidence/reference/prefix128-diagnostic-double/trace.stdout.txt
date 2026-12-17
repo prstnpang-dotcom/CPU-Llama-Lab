@@ -1,0 +1,1 @@
+trace layers=31 tokens=128 hidden=576

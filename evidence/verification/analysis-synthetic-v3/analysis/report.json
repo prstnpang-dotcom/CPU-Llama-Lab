@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "phase": "synthetic",
+  "evidence_kind": "synthetic validation only",
+  "articles": 30,
+  "sessions": 3,
+  "measurement_rows": 360,
+  "bootstrap_draws": 10000,
+  "seed": 20261203,
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "git_commit": "synthetic",
+    "exe_hash": "synthetic",
+    "protocol_hash": "synthetic",
+    "source_hash": "synthetic",
+    "model_hash": "synthetic",
+    "dirty_diff_hash": "synthetic",
+    "dataset_revision": "synthetic",
+    "manifest_hash": "synthetic",
+    "tokenizer_hash": "synthetic",
+    "threads": 1,
+    "tile": 32
+  },
+  "results": [
+    {
+      "L": 128,
+      "O": 128,
+      "primary_endpoint": true,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 1.1111111111111116,
+          "ci95": [
+            1.1111111111111116,
+            1.1111111111111116
+          ],
+          "per_session": {
+            "0": 1.1111111111111116,
+            "1": 1.1111111111111116,
+            "2": 1.1111111111111116
+          },
+          "leave_one_session_out": {
+            "0": 1.1111111111111116,
+            "1": 1.1111111111111116,
+            "2": 1.1111111111111116
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 1.1111111111111116,
+          "ci95": [
+            1.1111111111111116,
+            1.1111111111111116
+          ],
+          "per_session": {
+            "0": 1.1111111111111116,
+            "1": 1.1111111111111116,
+            "2": 1.1111111111111116
+          },
+          "leave_one_session_out": {
+            "0": 1.1111111111111116,
+            "1": 1.1111111111111116,
+            "2": 1.1111111111111116
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 1.250000000000001,
+          "ci95": [
+            1.250000000000001,
+            1.250000000000001
+          ],
+          "per_session": {
+            "0": 1.250000000000001,
+            "1": 1.250000000000001,
+            "2": 1.250000000000001
+          },
+          "leave_one_session_out": {
+            "0": 1.250000000000001,
+            "1": 1.250000000000001,
+            "2": 1.250000000000001
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": -0.012422519998557036,
+        "ci95": [
+          -0.012422519998557036,
+          -0.012422519998557036
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    }
+  ],
+  "raw_sha256": "a99ffdf5eb3396838040026232ac5b8afe7de8df25af2b2d6d2fb264ea99eb40",
+  "analysis_sha256": "e088b5371074c1a315953edfbcc490e76434189bdcf418e4c1455ec4fda67244"
+}

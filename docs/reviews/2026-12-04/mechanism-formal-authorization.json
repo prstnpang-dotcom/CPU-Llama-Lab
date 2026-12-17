@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "formal_allowed": true,
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "reviewer": "Codex independent coordinator",
+  "reviewed_at_utc": "2026-12-04T14:16:42.684159+00:00",
+  "study_kind": "mechanism",
+  "expected_rows": 72,
+  "timeout_seconds": 1200,
+  "allowed_out": "results/mechanism-formal-v1",
+  "checks": [
+    "formal_gate.load_freeze full file and structural validation passed using temporary reviewer candidate before final authorization",
+    "Independent exact sessioncounts and perfectly balanced variant positions",
+    "Budget decisions fixed before formal observations",
+    "Both helper hashes and amendment bound",
+    "All bound files match",
+    "Source/binary/ASan/numerical prerequisites reused by verified provenance",
+    "No model/workload/tolerance change"
+  ],
+  "prerequisite_review_sha256": {
+    "docs/reviews/2026-12-04/formal-prerequisites.json": "fad4ce20b710c1d2eeee12c820a433200578d4031c8a80af63cf6c5ff47f136d",
+    "docs/reviews/2026-12-04/operational-v1.3-acceptance.json": "3851e4d9a963982af04e990e28351255979a41eb3c979fe9f1a6c78c69b082ef",
+    "docs/reviews/2026-12-04/long-pilot-budget-review.json": "4498c09e700fa2031c24749010b0759afefc0a31c2e789ea9585f72c6818e81f",
+    "docs/reviews/2026-12-04/mechanism-budget-review.json": "8420d73af01aa191a4ecce9d6046caae355ba576622583419622636fdb45db91"
+  },
+  "position_counts": {
+    "session-1": {
+      "A": {
+        "0": 6,
+        "1": 6
+      },
+      "B00": {
+        "1": 6,
+        "0": 6
+      }
+    },
+    "session-2": {
+      "A": {
+        "0": 6,
+        "1": 6
+      },
+      "B00": {
+        "1": 6,
+        "0": 6
+      }
+    },
+    "session-3": {
+      "A": {
+        "0": 6,
+        "1": 6
+      },
+      "B00": {
+        "1": 6,
+        "0": 6
+      }
+    }
+  },
+  "limits": [
+    "No automatic retries",
+    "Any code/config change requires new freeze/study; never mix versions",
+    "One benchmark process; three600s-separated sessions; main-to-E2>=600s and Codex main-result acceptance required before E2",
+    "Formal authorization is permission for measured work, not a PASS result",
+    "Real resident orphan-recovery integration remains unexecuted; any orphan requires independent case review"
+  ]
+}

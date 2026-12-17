@@ -1,0 +1,1 @@
+{"variant":"B00","prefill_new_calls":5599,"decode_new_calls":12660,"decode_calls":15,"scope":"operator new/new[] calls; not OS allocation count; not timed benchmark"}

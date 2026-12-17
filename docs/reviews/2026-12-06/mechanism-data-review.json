@@ -1,0 +1,20 @@
+{
+  "status": "DATA_PASS_POWER_EVENTS_PENDING",
+  "checked_at_utc": "2026-12-05T20:19:22.841909+00:00",
+  "rows": 72,
+  "warmups": 24,
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "accepted_sessions_sha256": "cdb57e0f6fca0cd34c13f5a80177e3a8c7ab0791178999111f600c8e846e735e",
+  "max_request_ms": 304749.8646,
+  "report_hashes": {
+    "results\\mechanism-formal-v1\\session-1-attempt-1\\report.json": "ff730743cd117dbd084ff578e60f9d6b7aef970008a710fb6a2da1c3ce33cd19",
+    "results\\mechanism-formal-v1\\session-2-attempt-1\\report.json": "9c438e958cdbfb12c05db8315656412ae2fcceaa30916cb115ef081f5e48c392",
+    "results\\mechanism-formal-v1\\session-3-attempt-1\\report.json": "b0159f80cdeadb855038071ce0a1dc05bca3c3d6b86f5924d5eb94bb8fe0d946"
+  },
+  "checks": [
+    "Frozen files and all three session validators passed",
+    "Exact schedule order, paired outputs, generation accounting, distinct processes and cooling passed",
+    "Wrapper released same thread on runner exit"
+  ],
+  "limits": "Power event review pending; no performance conclusion"
+}

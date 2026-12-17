@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "evidence/numerical-margin-kernel-v2/report.json": "197ff3b28de80597d3c6b4179eccf73b461918d384640b63ea39ecdce8d69d80"
+  },
+  "script_sha256": "4b734b93e5ab6b8b556621341e619e7c327d70ccc9547617cbc2eae5a5922bb4",
+  "python_executable": "D:\\tools\\python\\python.exe",
+  "python_version": "3.12.0",
+  "matplotlib_version": "3.11.2",
+  "scope": "B00, four128-token original AI-assisted development texts; correlated positions, no independence claim; full32/128 x4paths remain in the source diagnostic.",
+  "outputs": {
+    "epsilon-margin.png": "15cd60479e637ee084d53953a90516d3941b6ee67d463150438ff0f0d0006096",
+    "plotted-values.json": "8d9f8f42e3dd70482c5b95c8047d9a4490871baee8d69b21a3f85533cb097e6a"
+  }
+}

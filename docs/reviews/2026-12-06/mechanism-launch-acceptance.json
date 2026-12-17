@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "launch_allowed": true,
+  "scope": "ONE fresh mechanism-formal-v1 study72rows via keep-awake wrapper; no retry",
+  "reviewed_at_utc": "2026-12-05T16:46:35.877901+00:00",
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "wrapper_sha256": "4044692eeb7fe0af9c638f7a662ba50d88ea1e4f3e2664720120759505286b5e",
+  "wrapper_verification_sha256": "6b3eec4e4ff88c9d0e3862644540d931d8bb656079fefaf64e04d3fb656038ad",
+  "main_result_acceptance_sha256": "15a3190b80e09cdb396fe37a934dc0f1892828628497cadd8d95a8275da38bca",
+  "checks": [
+    "Source diff limited to cooldown validation and pass-through",
+    "7 focused tests passed including insufficient-cooling refusal and real-scope dryrun",
+    "Full mechanism frozen file gate passed",
+    "Main independently accepted; >=600s verified by unchanged launcher"
+  ],
+  "conditions": [
+    "Pass CooldownAfterState results/main-formal-v1/state.json to real launch",
+    "Fresh output/log paths; no duplicate run; one benchmark",
+    "Keepawake finite8h with stopfile; confirm lock-matched actual runner and server",
+    "After completion require full data and power-event review",
+    "E2 measures differing end-to-end implementations, not isolated causal KV-cache gain"
+  ]
+}

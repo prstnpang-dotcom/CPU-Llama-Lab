@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "accepted_sessions": {
+    "session-1": {
+      "raw": "results\\mechanism-formal-v1\\session-1-attempt-1\\raw.jsonl",
+      "report": "results\\mechanism-formal-v1\\session-1-attempt-1\\report.json"
+    },
+    "session-2": {
+      "raw": "results\\mechanism-formal-v1\\session-2-attempt-1\\raw.jsonl",
+      "report": "results\\mechanism-formal-v1\\session-2-attempt-1\\report.json"
+    },
+    "session-3": {
+      "raw": "results\\mechanism-formal-v1\\session-3-attempt-1\\raw.jsonl",
+      "report": "results\\mechanism-formal-v1\\session-3-attempt-1\\report.json"
+    }
+  }
+}

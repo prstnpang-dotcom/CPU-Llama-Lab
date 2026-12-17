@@ -1,0 +1,22 @@
+Preset CMake variables:
+
+  CPULAB_ASAN="ON"
+
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/AI-Projects/CPU-Llama-Lab/build/asan
+适用于 .NET Framework MSBuild 版本 17.14.60+43b635718
+
+  cpulab.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\asan\Release\cpulab.lib
+  cpu_llama.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\asan\Release\cpu_llama.exe
+  test_tensor.vcxproj -> D:\AI-Projects\CPU-Llama-Lab\build\asan\Release\test_tensor.exe
+Test project D:/AI-Projects/CPU-Llama-Lab/build/asan
+    Start 1: tensor
+1/2 Test #1: tensor ...........................   Passed    0.03 sec
+    Start 2: cli_invalid
+2/2 Test #2: cli_invalid ......................   Passed    0.03 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.06 sec

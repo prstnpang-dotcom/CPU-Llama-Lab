@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "launch_allowed": true,
+  "memory_allowed": true,
+  "reviewed_at_utc": "2026-12-05T20:49:18.613540+00:00",
+  "scope": "ONE fresh four-row memory observation only; no resume or automatic retry; not timing performance evidence",
+  "expected_rows": 4,
+  "doc_id": "formal-24",
+  "lengths": [
+    32,
+    128
+  ],
+  "variants": [
+    "A",
+    "B00"
+  ],
+  "O": 32,
+  "timeout_seconds": 1200,
+  "wrapper_max_seconds": 7200,
+  "freeze_sha256": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+  "hashes": {
+    "tools/run_with_keep_awake.ps1": "bb750e766b601f6dcb96812883b68a87c512d8915ba4d687c0d097f3ee02eab4",
+    "tools/launch_frozen_study.ps1": "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6",
+    "tools/check_launch_survival.ps1": "6831b6449e1ec4140020c068650f8a432a5249d5cc39eb4b779984ef54e3ce71",
+    "scripts/measure_memory.py": "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+    "evidence/freezes/mechanism-v1/freeze.json": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+    "docs/reviews/2026-12-04/mechanism-formal-authorization.json": "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+    "results/mechanism-formal-v1/state.json": "285fdf140fe7cf4f8e3b3cc1bd228f633199a3d817deb0e29fa2f8ec43e4378b"
+  },
+  "wrapper_review_sha256": "8b14fc4a10eb5668ea6877e0504301f77f7beef56821118000f2401a60fae546",
+  "mechanism_result_acceptance_sha256": "74956fd425d30d5539aa550f6701ba2cf1284df996b59cd1715ca9a2a12c23ff",
+  "prechecks": {
+    "execution_slot_idle": true,
+    "absent_paths": [
+      "results/mechanism-memory-v1",
+      "evidence/launches/mechanism-memory-v1",
+      "evidence/launches/mechanism-memory-v1-keepawake",
+      "evidence/launches/mechanism-memory-v1-keepawake-detach",
+      "evidence/launches/mechanism-memory-v1-keepawake.stop",
+      "evidence/launches/mechanism-memory-v1-keepawake-invoke.txt",
+      "evidence/PILOT_RUNNING.lock"
+    ],
+    "cooldown_anchor_utc": "2026-12-05T19:49:40.865256+00:00",
+    "cooldown_elapsed_seconds": 3577.748284
+  },
+  "exact_command": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/run_with_keep_awake.ps1 -Mode run -Detach -LauncherMode memory -LogDir evidence/launches/mechanism-memory-v1-keepawake -MaxSeconds 7200 -StopFile evidence/launches/mechanism-memory-v1-keepawake.stop -Freeze evidence/freezes/mechanism-v1/freeze.json -ExpectedFreezeSha256 3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da -Authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json -ExpectedAuthorizationSha256 e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0 -Out results/mechanism-memory-v1 -LauncherLogDir evidence/launches/mechanism-memory-v1 -CooldownAfterState results/mechanism-formal-v1/state.json -CooldownSeconds 600 > evidence/launches/mechanism-memory-v1-keepawake-invoke.txt 2>&1",
+  "conditions": [
+    "Executor must recheck bound hashes, absent paths, idle execution slot and >=600s cooling immediately before launch",
+    "Parent coordinates one launch; no parallel tests, inference, analysis or build",
+    "Separate survival check must identify actual lock-matched memory runner",
+    "Completion requires four fresh server processes, exact conditions/KV formula, A/B token equality and unchanged hashes",
+    "Require wrapper runner_exited release and power-event review for full run window",
+    "Preserve any failure and stop for independent review; never silently rerun"
+  ],
+  "allowed_out": "results/mechanism-memory-v1",
+  "authorization_relationship": "This dedicated operational acceptance authorizes the new four-row memory output. The original 72-row mechanism authorization is supplied only to the unchanged frozen gate; it alone does not authorize this new output."
+}

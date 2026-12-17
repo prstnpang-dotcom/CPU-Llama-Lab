@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "decomposition": [
+    {
+      "L": 32,
+      "O": 32,
+      "request_ms_ratio": 0.9625511386060409,
+      "prefill_ms_ratio": 0.8909282970966599,
+      "decode_ms_ratio": 1.0017361683549202
+    },
+    {
+      "L": 32,
+      "O": 128,
+      "request_ms_ratio": 0.9900527890358617,
+      "prefill_ms_ratio": 0.8994463221555993,
+      "decode_ms_ratio": 1.0017522938529408
+    },
+    {
+      "L": 128,
+      "O": 32,
+      "request_ms_ratio": 0.9862081699893962,
+      "prefill_ms_ratio": 0.9799972754718799,
+      "decode_ms_ratio": 1.0004444670075423
+    },
+    {
+      "L": 128,
+      "O": 128,
+      "request_ms_ratio": 0.9942916653447905,
+      "prefill_ms_ratio": 0.987429251375897,
+      "decode_ms_ratio": 0.997630144841338
+    },
+    {
+      "L": 512,
+      "O": 32,
+      "request_ms_ratio": 1.2859450304098532,
+      "prefill_ms_ratio": 1.3212060596824866,
+      "decode_ms_ratio": 1.0025924842218077
+    },
+    {
+      "L": 512,
+      "O": 128,
+      "request_ms_ratio": 1.2095641911365942,
+      "prefill_ms_ratio": 1.316482900495283,
+      "decode_ms_ratio": 1.0032491780444928
+    }
+  ],
+  "primary_latency_increase_percent": 0.5741106814196151,
+  "primary_latency_increase_CI_percent": [
+    -0.08503557373409354,
+    1.2568461925539731
+  ],
+  "actual_first_article": [
+    {
+      "doc_id": "formal-00",
+      "session": "session-1",
+      "baseline_ms": 17146.3181,
+      "variant_ms": 17335.7569,
+      "ratio": 0.9890723663758806,
+      "log_ratio": -0.010987778776573283,
+      "run_ids": [
+        "6a2860e24bb2425f76032670",
+        "4b50e41a06ba8eb0bbafab76"
+      ]
+    },
+    {
+      "doc_id": "formal-00",
+      "session": "session-2",
+      "baseline_ms": 16025.291,
+      "variant_ms": 15765.9471,
+      "ratio": 1.0164496238859002,
+      "log_ratio": 0.016315794457714493,
+      "run_ids": [
+        "824214c97753075c1d969ee7",
+        "6bf94c418075cd90a7a91718"
+      ]
+    },
+    {
+      "doc_id": "formal-00",
+      "session": "session-3",
+      "baseline_ms": 17896.9659,
+      "variant_ms": 18256.306,
+      "ratio": 0.9803169326806858,
+      "log_ratio": -0.019879358905674892,
+      "run_ids": [
+        "3430f0644ee7e35327c76fb2",
+        "ef49cd9db7d810d41a9951b1"
+      ]
+    }
+  ],
+  "observed_margin": {
+    "fixture": "library-32",
+    "variant": "B00",
+    "position": 0,
+    "reference_top1": 198,
+    "actual_top1": 198,
+    "top2_margin": 0.2495555877685547,
+    "epsilon": 6.198883056640625e-05,
+    "unique_reference_max": true,
+    "sufficient_argmax_bound": true,
+    "top1_equal": true
+  }
+}

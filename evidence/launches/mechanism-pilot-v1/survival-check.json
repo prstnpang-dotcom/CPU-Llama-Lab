@@ -1,0 +1,28 @@
+{
+  "schema": "detached-launch-survival-v1",
+  "status": "RUNNING_SURVIVED_LAUNCHING_CALL",
+  "checked_at_utc": "2026-12-03T22:23:22.7126040Z",
+  "method": "Separate tool call after the launching PowerShell script (PID 53084) returned exit 0; Win32_Process scan after a 20 s wait, then file reads only.",
+  "process_tree": {
+    "launching_powershell": {"pid": 53084, "note": "launch script returned exit 0 before this check"},
+    "launcher_venv_redirector": {"pid": 26268, "name": "python.exe", "image": "D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe", "creation_utc": "2026-12-03T22:22:52.9947220Z", "parent_pid": 53084, "alive": true},
+    "hidden_console_host": {"pid": 20516, "name": "conhost.exe", "creation_utc": "2026-12-03T22:22:52.9992840Z", "parent_pid": 26268},
+    "runner_interpreter": {"pid": 65680, "name": "python.exe", "image": "D:\\tools\\python\\python.exe", "creation_utc": "2026-12-03T22:22:53.0254030Z", "parent_pid": 26268, "alive": true, "command_line": "\"D:\\tools\\python\\python.exe\" -X utf8 scripts/run_experiments.py --stage mechanism-pilot --schedule evidence/schedules/mechanism-pilot-v1/schedule.jsonl --acceptance docs/reviews/2026-12-04/mechanism-pilot-acceptance-v2.json --tile 32 --out results/mechanism-pilot-v1"},
+    "benchmark_server": {"pid": 8348, "name": "benchmark_server.exe", "creation_utc": "2026-12-03T22:22:56.1011990Z", "parent_pid": 65680, "alive": true, "command_line": "D:\\AI-Projects\\CPU-Llama-Lab\\build\\kernel-v2\\Release\\benchmark_server.exe D:\\AI-Projects\\CPU-Llama-Lab\\models\\smollm2-fp32"},
+    "other_python_or_benchmark_processes": []
+  },
+  "lock": {"path": "evidence/PILOT_RUNNING.lock", "content": "65680", "matches_runner_interpreter_pid": true},
+  "output": {
+    "path": "results/mechanism-pilot-v1",
+    "preexisted": false,
+    "state_identity_schedule_hash": "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+    "state_identity_acceptance_hash": "a5f436cab9cc478731adab48cbb902d83bc0ec363a0883995c5d93222ad5bb6b",
+    "state_identity_tile": 32,
+    "state_attempts": [["mechanism-pilot-session-attempt-1", "RUNNING"]],
+    "accepted_sessions": {},
+    "attempt_files_at_check": ["environment.json", "report.json"],
+    "warmups_jsonl_present_at_check": false,
+    "stdout_stderr_at_check": "both empty"
+  },
+  "next": "Codex monitors and reviews. Acceptance requires the complete session: 8 warmups + 8 measurements, PASS report, then independent validation before estimate_mechanism_budget. Executor makes only lightweight reads during timing."
+}

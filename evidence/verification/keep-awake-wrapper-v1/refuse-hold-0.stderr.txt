@@ -1,0 +1,7 @@
+Stop-Refused : SelfTestHoldSeconds must be within 1..120
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:100 ×Ö·û: 70
++ ...  -gt 120) { Stop-Refused 'SelfTestHoldSeconds must be within 1..120'  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Stop-Refused
+ 

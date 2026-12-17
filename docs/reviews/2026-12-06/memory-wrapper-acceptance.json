@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "reviewed_at_utc": "2026-12-05T20:49:18.613540+00:00",
+  "scope": "Only non-frozen wrapper LauncherMode extension; no experiment executed",
+  "test_report": "docs/reviews/2026-12-06/memory-wrapper-checks/report.json",
+  "test_report_sha256": "a962734dca5266d4ec0343a71f238c9195bb72d6890db2e16dab2256260209d8",
+  "checks": [
+    "Snapshot diff contains only enum/default, memory resume refusal, mode pass-through and comment",
+    "Independent eight focused tests pass including detached memory dryrun and default formal regression",
+    "Frozen files and accepted results unchanged across focused rerun",
+    "Complete mechanism freeze gate passes"
+  ],
+  "hashes": {
+    "tools/run_with_keep_awake.ps1": "bb750e766b601f6dcb96812883b68a87c512d8915ba4d687c0d097f3ee02eab4",
+    "tools/launch_frozen_study.ps1": "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6",
+    "tools/check_launch_survival.ps1": "6831b6449e1ec4140020c068650f8a432a5249d5cc39eb4b779984ef54e3ce71",
+    "scripts/measure_memory.py": "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+    "evidence/freezes/mechanism-v1/freeze.json": "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+    "docs/reviews/2026-12-04/mechanism-formal-authorization.json": "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+    "results/mechanism-formal-v1/state.json": "285fdf140fe7cf4f8e3b3cc1bd228f633199a3d817deb0e29fa2f8ec43e4378b"
+  },
+  "limitations": [
+    "Unknown orphan options remain rejected at PowerShell parameter binding",
+    "Existing launcher plan.expected_rows=72 describes timing freeze; memory probe scope is four rows",
+    "ExecutionState does not prevent explicit user/application sleep"
+  ]
+}

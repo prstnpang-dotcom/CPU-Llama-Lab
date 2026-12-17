@@ -1,0 +1,21 @@
+{
+    "status":  "HELD",
+    "acquired_utc":  "2026-12-05T12:12:40.4544160Z",
+    "pid":  45924,
+    "thread_id":  57604,
+    "previous_thread_state_hex":  "0x80000000",
+    "system_state_before":  {
+                                "ntstatus":  0,
+                                "flags_hex":  "0x0",
+                                "system_required_bit":  false,
+                                "display_required_bit":  false
+                            },
+    "system_state_after_acquire":  {
+                                       "ntstatus":  0,
+                                       "flags_hex":  "0x1",
+                                       "system_required_bit":  true,
+                                       "display_required_bit":  false
+                                   },
+    "max_seconds":  120,
+    "stop_file":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\detached.stop"
+}

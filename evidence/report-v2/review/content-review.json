@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-12-05T21:55:23.832787+00:00",
+  "scope": "Document-only expanded mathematical/statistical report and application-facing interpretation; no new experiment, inference or original test execution",
+  "bound_sha256": {
+    "docs/report-v2/report.tex": "db02cc51a628bee849b51ed89417189091fb6c482f4e4bf434faf2f4e626238c",
+    "docs/report-v2/report.pdf": "d3cc2f6e368e4e5847a79bdf402044a6d02b308362e06ba13db3f3a85e0fa6fb",
+    "docs/report-v2/summary.tex": "bc3ad724ab1c88a74f148fa9f21b2b346b2e1f9e2b2e4bad9a25a974fb1b6d5f",
+    "docs/report-v2/summary.pdf": "e9517c002694b72fe0f30f6030911cf9283dc6c5a737eb137365135a58e36d6b",
+    "docs/report-v2/sources.md": "b49cb875710d0a1865d8ec0e1f6a3534826d253604c007da2f3b2e96237c176d",
+    "docs/report-v2/README.md": "5de4ce058d312556b74a60fa4c45bc2b28fd59ffaa607d0994c61284f824e4a1",
+    "docs/report-v2/\u9879\u76ee\u89e3\u8bfb\u4e0e\u7533\u8bf7\u8868\u8ff0.md": "b4f27c5ef22de465297dbf783aadafd441d1891c758c9860088a92fa405a4d4e",
+    "evidence/report-v2/examples.json": "793497b810469c6cb6c999bf09b455b2c21035e82cd5a35bbec799c9fab9057f",
+    "evidence/report-v2/input-provenance.json": "0680c73ac8014ae39ddb82aaad3a8e4bdcf152f8ef03aaa83088d3135f0f1fc1",
+    "evidence/report-v2/review/examples-review.json": "0036d4adc1288e5f361e8e9604c7bfe17d92ef1f4ae11b62842f68ed9edda1bd",
+    "evidence/report-v2/document-checks.json": "0aaf72dd32d928d7eeed8b803b2341c1b725852683f1219464eff53cfd0568a7"
+  },
+  "checks": [
+    "Speed direction and latency percentage/CI inversion mathematically correct",
+    "Amdahl and phase equations state assumptions; f=.01 explicitly hypothetical",
+    "KV46080 bytes/token and L+O-1 indexing agree with frozen measured path",
+    "Article-first log estimand, paired cluster bootstrap/quantile interpolation and conditional uncertainty match code",
+    "Factorial identity/negative-interaction counterexample and LOSO interpretation valid",
+    "Argmax margin proof uses unique reference maximizer and strict inequality; converse/equality caveats retained",
+    "Actual worked pairs,18phase ratios,30article logs and fixed first draw independently verified",
+    "Source register distinguishes consulted depth from support; general literature never validates empirical effect or selected-cluster coverage",
+    "Chinese application wording retains negative primary outcome,AI assistance and unverified personal mastery",
+    "README no longer presents exclusive-create arithmetic script as repeatable in-place command",
+    "All input provenance hashes valid and all100 original delivery files unchanged"
+  ],
+  "visual_review": {
+    "independently_inspected_report_pages": [
+      5,
+      9,
+      11,
+      7,
+      8
+    ],
+    "summary_pages": [
+      1
+    ],
+    "observed": "Equations,paired table,margin proof and scientific exponents readable; no clipping in inspected pages",
+    "complete_page_review": "Root reports all13report pages plus one summary reviewed; reviewer sampling is distinct"
+  },
+  "fixes_closed": [
+    "Missing direct-input hashes supplied in input-provenance.json",
+    "In-place arithmetic reproduction command removed and exclusive-create behavior disclosed"
+  ],
+  "limitations": [
+    "No new scientific generalization or performance evidence",
+    "Original single-device/model/session limits and AI/personal mastery boundaries remain",
+    "Future regenerated document bytes need new artifact review"
+  ],
+  "final_manifest_gate": "PENDING until new version manifest supplied"
+}

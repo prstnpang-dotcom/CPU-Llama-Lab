@@ -1,0 +1,36 @@
+{
+  "schema": "detached-launch-survival-v1",
+  "status": "RUNNING_SURVIVED_LAUNCHING_CALL",
+  "checked_at_utc": "2026-12-04T13:45:08.9717138Z",
+  "method": "Separate tool call after the launching PowerShell (PID 31984) returned exit 0; Win32_Process scan after a 20 s wait, then file reads only.",
+  "process_tree": {
+    "launching_powershell": {"pid": 31984, "note": "launch script returned exit 0 before this check"},
+    "launcher_venv_redirector": {"pid": 43616, "name": "python.exe", "creation_utc": "2026-12-04T13:44:43.6492830Z", "parent_pid": 31984, "alive": true},
+    "hidden_console_host": {"pid": 62980, "name": "conhost.exe", "creation_utc": "2026-12-04T13:44:43.6546070Z", "parent_pid": 43616},
+    "runner_interpreter": {"pid": 58924, "name": "python.exe", "image": "D:\\tools\\python\\python.exe", "creation_utc": "2026-12-04T13:44:43.6797470Z", "parent_pid": 43616, "alive": true, "command_line": "\"D:\\tools\\python\\python.exe\" -X utf8 scripts/run_experiments.py --stage mechanism-pilot --schedule evidence/schedules/mechanism-pilot-v1/schedule.jsonl --acceptance docs/reviews/2026-12-04/mechanism-pilot-v2-acceptance.json --tile 32 --out results/mechanism-pilot-v2"},
+    "benchmark_server": {"pid": 66728, "name": "benchmark_server.exe", "creation_utc": "2026-12-04T13:44:46.6581890Z", "parent_pid": 58924, "alive": true},
+    "other_python_or_benchmark_processes": []
+  },
+  "lock": {
+    "path": "evidence/PILOT_RUNNING.lock",
+    "schema": "cpulab-run-lock-v1",
+    "pid": 58924,
+    "process_creation_utc": "2026-12-04T13:44:43.679747+00:00",
+    "pid_and_creation_match_runner_interpreter": true,
+    "acquired_utc": "2026-12-04T13:44:44.639158+00:00",
+    "identity_hash": "2bca9dc1efe3bcf2f629e368f2bc0068eb8d6b1ea2dacee46f60f514c82cc6a1",
+    "runner_hash": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f"
+  },
+  "state_identity_binding": {
+    "acceptance_hash": "df14c90a2da251bd3a36334dba17bc678e998542ce14ff9e607bd9cd730a8cd4",
+    "timeout_seconds": 1200,
+    "amendment_hash": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+    "run_policy_hash": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "session_validation_hash": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+    "runner_hash": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "attempt": "mechanism-pilot-session-attempt-1",
+    "attempt_status_at_check": "RUNNING"
+  },
+  "output_at_check": {"preexisted": false, "attempt_files": ["environment.json", "report.json"], "warmups_jsonl_present": false, "stdout_stderr": "both empty"},
+  "next": "Codex monitors and reviews. Acceptance requires 8 warmups + 8 measurements, a PASS report and independent validation before estimate_mechanism_budget. No retry on failure. Executor makes only lightweight reads during timing."
+}

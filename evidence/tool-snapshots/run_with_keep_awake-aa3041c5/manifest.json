@@ -1,0 +1,7 @@
+{
+  "schema": "tool-snapshot-v1",
+  "file": "tools/run_with_keep_awake.ps1",
+  "sha256": "aa3041c5a7e1c2eb636600a508fe229a461cce3a9e6abaac6f3f7184b235485a",
+  "captured_utc": "2026-12-05T16:43:56.170045+00:00",
+  "role": "wrapper version reviewed in docs/reviews/2026-12-05/awake-wrapper-launch-acceptance.json and used for main session-3 attempt-2; preserved before adding cross-study cooldown pass-through"
+}

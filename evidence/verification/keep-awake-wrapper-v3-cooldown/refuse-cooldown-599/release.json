@@ -1,0 +1,5 @@
+{
+    "status":  "REFUSED_NOT_ACQUIRED",
+    "reason":  "CooldownSeconds must be within 600..86400",
+    "utc":  "2026-12-05T16:44:59.0153771Z"
+}

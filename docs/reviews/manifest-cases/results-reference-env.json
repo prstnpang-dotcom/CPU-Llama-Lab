@@ -1,0 +1,32 @@
+[
+  {
+    "case": "changed-config",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 61, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 38, in main\n    verify_export(pathlib.Path(a.out)); return\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 16, in verify_export\n    if any(m['config'].get(k)!=v for k,v in required.items()): raise ValueError('incompatible model config')\n                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: incompatible model config\n"
+  },
+  {
+    "case": "changed-revision",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 61, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 38, in main\n    verify_export(pathlib.Path(a.out)); return\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 13, in verify_export\n    if m.get('source_revision')!='5a33ba103645800d7b3790c4448546c1b73efc71': raise ValueError('unrecognized revision')\n                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: unrecognized revision\n"
+  },
+  {
+    "case": "duplicate",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 61, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 38, in main\n    verify_export(pathlib.Path(a.out)); return\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 21, in verify_export\n    if name in names or not shape or any(type(x)!=int or x<=0 for x in shape): raise ValueError('duplicate/invalid tensor')\n                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: duplicate/invalid tensor\n"
+  },
+  {
+    "case": "overlap",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 61, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 38, in main\n    verify_export(pathlib.Path(a.out)); return\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 25, in verify_export\n    if t['offset']!=offset or t['nbytes']!=count*4: raise ValueError('invalid tensor range')\n                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: invalid tensor range\n"
+  },
+  {
+    "case": "wrong-schema",
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 61, in <module>\n    if __name__=='__main__': main()\n                             ^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 38, in main\n    verify_export(pathlib.Path(a.out)); return\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\export_weights.py\", line 11, in verify_export\n    raise ValueError('unsupported manifest schema/type')\nValueError: unsupported manifest schema/type\n"
+  }
+]

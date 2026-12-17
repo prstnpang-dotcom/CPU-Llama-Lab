@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "stdout": "{\"status\": \"EXPORT_VERIFIED\", \"tensors\": 272, \"bytes\": 538060032}\nCPU chat (greedy). /reset clears history; /quit exits.\nYou: Assistant: 2 + 2 is a simple arithmetic\nYou: Session reset.\nYou: Assistant: The capital of France is Paris.\nYou: ",
+  "stderr": ""
+}

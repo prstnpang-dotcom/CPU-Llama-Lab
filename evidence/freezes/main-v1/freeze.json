@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN",
+  "study_id": "main-v1",
+  "study_kind": "main",
+  "numerical_mode": "fp32-storage-fp64-linear-v1",
+  "kernel_id": "decode-fallback-v2",
+  "tile": 32,
+  "design": "full",
+  "expected_rows": 2160,
+  "identity": {
+    "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+    "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+    "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "model_revision": "5a33ba103645800d7b3790c4448546c1b73efc71",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+    "runner_hash": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "analysis_hash": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+    "amendment_hash": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+    "run_policy_hash": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "session_validation_hash": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56"
+  },
+  "schedule": {
+    "path": "evidence\\freezes\\main-v1\\schedule.jsonl",
+    "sha256": "cf8aa330ff459a1298db4a4be275c94a2738c8103f337cf4b34921020780da1c"
+  },
+  "dataset_manifest": "data/manifests/wikitext-v1/manifest.json",
+  "articles": [
+    {
+      "id": "formal-00",
+      "doc_hash": "5bd76aeab7660f5422ccb7fa9d4e93a72c9b4463fe4e633227b685d3259153a3"
+    },
+    {
+      "id": "formal-01",
+      "doc_hash": "386d95b79036569c119dfb39e4fb8dfcdb53d5b7b6fe81c161fafe32b8fb37c3"
+    },
+    {
+      "id": "formal-02",
+      "doc_hash": "880a8451fa2b4ae92795466f51fa36c960123c2fc21b46c4533c1efa861f6ff5"
+    },
+    {
+      "id": "formal-03",
+      "doc_hash": "b28a863732becd7e8c7ef8fba83a9e5d9afd878885f297c0900a4c90c0777ae4"
+    },
+    {
+      "id": "formal-04",
+      "doc_hash": "bcfcf360ae0568ba681dc0543a8d82144f59bc8b10476b48aea924c84c1c09ff"
+    },
+    {
+      "id": "formal-05",
+      "doc_hash": "4c6b261cc5f8948d109b2e2ba0275819212eefbddaec0ce410e0e312afb9c03f"
+    },
+    {
+      "id": "formal-06",
+      "doc_hash": "d19d7b59e7d4f83da7660c5e7383ab7ede3436d4148626ef48aee9370d2c4036"
+    },
+    {
+      "id": "formal-07",
+      "doc_hash": "14ac2bcc0e2dff3241423573c9052d61b7b386f89d0306451a314ea2db7a2520"
+    },
+    {
+      "id": "formal-08",
+      "doc_hash": "b8945d0d6c475adfe484674c14b1c88a95ad2165286011a07d4c453af6da2016"
+    },
+    {
+      "id": "formal-09",
+      "doc_hash": "49d83266d9dd1af1153bada8a183514f01f586eef750184f601a77a7dd12ec1d"
+    },
+    {
+      "id": "formal-10",
+      "doc_hash": "9a9562bdd68ff0c6575fa12b0133aacc415cbe911b6b05347020ec042268785d"
+    },
+    {
+      "id": "formal-11",
+      "doc_hash": "fddf1f4dc7136e3f59f0cf239e753e6945d4338f9e897ab13ea3b59ac3810a84"
+    },
+    {
+      "id": "formal-12",
+      "doc_hash": "967fc35f24610d3f21366ab1bd97f3d0fa1db7ae7501ac7f933c094a351944b8"
+    },
+    {
+      "id": "formal-13",
+      "doc_hash": "404830a65fd6103787baa186bcf3b106d72e453aa40fcc1f83a2e59b9d2ccd2d"
+    },
+    {
+      "id": "formal-14",
+      "doc_hash": "97958d43c5d46b12f293452738ddca664c266bdd39fb59843e65239bb372fce7"
+    },
+    {
+      "id": "formal-15",
+      "doc_hash": "5e646ae9bcdcdcc2057dcf4e56969bf92f822d0617944a81c97eeb3d53b5014b"
+    },
+    {
+      "id": "formal-16",
+      "doc_hash": "eabb3a8425e01d1bf5ba22dce5e90ce8ec62f0e3ea6766c8ac5880755e1e868f"
+    },
+    {
+      "id": "formal-17",
+      "doc_hash": "a7c2fecad6f0f1bfa81fb952eca7d1fc8568686b9f65f6c5ae7191fe06851b27"
+    },
+    {
+      "id": "formal-18",
+      "doc_hash": "c080830efaadf6f1e2b030c1eab9b8c991babe7c12fac06b11bba48b65b4eeb3"
+    },
+    {
+      "id": "formal-19",
+      "doc_hash": "59942a6e660ae2a0ccf3d5f7c9df23a13dfe07a5fffa0b07e18ff42f1684af83"
+    },
+    {
+      "id": "formal-20",
+      "doc_hash": "f7a9399859a9325b1dd72c6150d29c95b3a5bed996b24044385fab11d71a54dd"
+    },
+    {
+      "id": "formal-21",
+      "doc_hash": "d986edfa1a679e258a7b47eb69450185e3287e99cc20263c953bb2699d4d3ba4"
+    },
+    {
+      "id": "formal-22",
+      "doc_hash": "fb2caa91a20aea5279ca091f0b9e17fbe25a8d2aa403ad7be3e3505f7335d05b"
+    },
+    {
+      "id": "formal-23",
+      "doc_hash": "448663a0dd6e51ab0ff5c53338673720ef0159366fa2e7b0ce4eb885c8a99e39"
+    },
+    {
+      "id": "formal-24",
+      "doc_hash": "11ea45e1bfd04356262c9ef7d2bcfbaeff5c69b96d65762c16ca7d2601215129"
+    },
+    {
+      "id": "formal-25",
+      "doc_hash": "4a60d1ed921a87e73fce7315b48b9bb63031248d0fa4a5b39fdde835f6959bce"
+    },
+    {
+      "id": "formal-26",
+      "doc_hash": "77728a5b6640a5c4ba270fbfd1cf060e3b4668ea785d565ece1bc37cf1c07a7c"
+    },
+    {
+      "id": "formal-27",
+      "doc_hash": "5ed18ed43cf00cfdd7c9f73a495c0b04a8cd5357b711da33dd8836e65816d59e"
+    },
+    {
+      "id": "formal-28",
+      "doc_hash": "a6fafb91a7e131d2645c6ba4fee062939ea734ad9ec5397403d56493840d6ae5"
+    },
+    {
+      "id": "formal-29",
+      "doc_hash": "5408ed8995162f5eac5fb70570ab42d2c9c879e8941f35426d59398691c1dbea"
+    }
+  ],
+  "shapes": [
+    [
+      32,
+      32
+    ],
+    [
+      32,
+      128
+    ],
+    [
+      128,
+      32
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      512,
+      32
+    ],
+    [
+      512,
+      128
+    ]
+  ],
+  "sessions": [
+    "session-1",
+    "session-2",
+    "session-3"
+  ],
+  "session_policy": {
+    "min_cooldown_seconds": 600,
+    "warmups_per_shape_path": 2,
+    "restart_policy": "whole_session_attempt"
+  },
+  "primary_endpoint": {
+    "L": 128,
+    "O": 128,
+    "comparison": "B11/B00",
+    "metric": "request_ms"
+  },
+  "numerical_tolerances": {
+    "operator_atol": 1e-05,
+    "operator_rtol": 0.0001,
+    "logit_atol": 0.0001,
+    "logit_rtol": 0.001
+  },
+  "bound_files": [
+    {
+      "role": "exe",
+      "path": "build\\kernel-v2\\Release\\benchmark_server.exe",
+      "sha256": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7"
+    },
+    {
+      "role": "build_manifest",
+      "path": "build/kernel-v2/build-manifest.json",
+      "sha256": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c"
+    },
+    {
+      "role": "model_manifest",
+      "path": "models\\smollm2-fp32\\manifest.json",
+      "sha256": "af34c7bb21143b688b0c7f16c8d89d0c44e6f0b7a82dd1cbd1ffd515f37811bb"
+    },
+    {
+      "role": "dataset_manifest",
+      "path": "data/manifests/wikitext-v1/manifest.json",
+      "sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc"
+    },
+    {
+      "role": "protocol",
+      "path": "docs/protocol-v1.1.md",
+      "sha256": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae"
+    },
+    {
+      "role": "selection_protocol",
+      "path": "docs/development-selection-v1.2.md",
+      "sha256": "f1e708aa27048b628826891f988863a8b01131c8c5a17f6c4e39045661ebb7fe"
+    },
+    {
+      "role": "runner",
+      "path": "scripts/run_experiments.py",
+      "sha256": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f"
+    },
+    {
+      "role": "client",
+      "path": "scripts/persistent_benchmark.py",
+      "sha256": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880"
+    },
+    {
+      "role": "formal_gate",
+      "path": "scripts/formal_gate.py",
+      "sha256": "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8"
+    },
+    {
+      "role": "analysis",
+      "path": "scripts/analyze.py",
+      "sha256": "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b"
+    },
+    {
+      "role": "formal_analysis",
+      "path": "scripts/analyze_formal.py",
+      "sha256": "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55"
+    },
+    {
+      "role": "session_validation",
+      "path": "scripts/session_validation.py",
+      "sha256": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56"
+    },
+    {
+      "role": "schedule",
+      "path": "evidence\\freezes\\main-v1\\schedule.jsonl",
+      "sha256": "cf8aa330ff459a1298db4a4be275c94a2738c8103f337cf4b34921020780da1c"
+    },
+    {
+      "role": "selection",
+      "path": "results/derived/tile-selection-v1/report.json",
+      "sha256": "7a3377af906d50dd77f9790f0a66971c852e845ee50454aa9644d18b7e07705b"
+    },
+    {
+      "role": "budget",
+      "path": "results/derived/long-pilot-v1/budget.json",
+      "sha256": "7c62105c0b3b4e3441ab98d6629f411da83c58d3687cd2002710abbdf16470c5"
+    },
+    {
+      "role": "correctness_acceptance",
+      "path": "docs/reviews/2026-12-04/formal-prerequisites.json",
+      "sha256": "fad4ce20b710c1d2eeee12c820a433200578d4031c8a80af63cf6c5ff47f136d"
+    },
+    {
+      "role": "tokenizer",
+      "path": "models/smollm2-135m/tokenizer.json",
+      "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+    },
+    {
+      "role": "tokenizer_config",
+      "path": "models/smollm2-135m/tokenizer_config.json",
+      "sha256": "a27f638bd2831f5c3dea654a75838930f2b11fbe550c4d4e1d5d7bd07157b2ee"
+    },
+    {
+      "role": "freeze_generator",
+      "path": "D:\\AI-Projects\\CPU-Llama-Lab\\scripts\\freeze_study.py",
+      "sha256": "82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d"
+    },
+    {
+      "role": "doctor",
+      "path": "scripts/doctor.py",
+      "sha256": "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e"
+    },
+    {
+      "role": "operational_amendment",
+      "path": "docs/operational-amendment-v1.3.md",
+      "sha256": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0"
+    },
+    {
+      "role": "run_policy",
+      "path": "scripts/run_policy.py",
+      "sha256": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8"
+    }
+  ],
+  "timeout_seconds": 300,
+  "operational_amendment_sha256": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+  "authorization": "separate independent review required; this file does not authorize execution"
+}

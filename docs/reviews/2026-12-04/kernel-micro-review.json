@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "raw_sha256": "460b67b191207f213ec2454f8b5136097848e3e0295fb55734627cf67ade4841",
+  "rows": 550,
+  "conditions": 110,
+  "repetitions": 5,
+  "scope": "read-only integrity and static kernel review; no independent timing rerun",
+  "caveat": "Correction after inspecting git15cb888: B00 already had direct M1 dot before extraction; branch arithmetic unchanged. Extracting shared function can still alter compilation/layout; use same-version controls, not cross-version attribution."
+}

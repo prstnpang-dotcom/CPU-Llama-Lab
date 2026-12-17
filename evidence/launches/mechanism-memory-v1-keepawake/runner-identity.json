@@ -1,0 +1,10 @@
+{
+    "status":  "HELD",
+    "identified_utc":  "2026-12-05T20:49:53.0375744Z",
+    "watched_pid":  81056,
+    "watched_creation_utc":  "2026-12-05T20:49:51.3854960Z",
+    "method":  "lock pid+creation matched, parent is launcher",
+    "launcher_pid":  43660,
+    "launch_json":  "evidence\\launches\\mechanism-memory-v1\\launch.json",
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/measure_memory.py --freeze evidence/freezes/mechanism-v1/freeze.json --authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-memory-v1"
+}

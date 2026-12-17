@@ -1,0 +1,51 @@
+{
+    "status":  "PREFLIGHT_PASSED",
+    "recorded_at_utc":  "2026-12-05T16:47:20.9239269Z",
+    "plan":  {
+                 "mode":  "formal",
+                 "study_kind":  "mechanism",
+                 "design":  "mechanism",
+                 "expected_rows":  72,
+                 "timeout_seconds":  1200,
+                 "freeze":  "evidence/freezes/mechanism-v1/freeze.json",
+                 "freeze_sha256":  "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da",
+                 "authorization":  "docs/reviews/2026-12-04/mechanism-formal-authorization.json",
+                 "authorization_sha256":  "e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0",
+                 "out":  "results/mechanism-formal-v1",
+                 "log_dir":  "evidence/launches/mechanism-formal-v1",
+                 "working_directory":  "D:\\AI-Projects\\CPU-Llama-Lab",
+                 "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/run_experiments.py --phase formal --freeze evidence/freezes/mechanism-v1/freeze.json --acceptance docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-formal-v1",
+                 "process_scan_utc":  "2026-12-05T16:47:20.8981805Z",
+                 "text_match_only_processes":  [
+
+                                               ],
+                 "cross_study_cooldown":  {
+                                              "previous_state":  "results/main-formal-v1/state.json",
+                                              "previous_state_sha256":  "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333",
+                                              "anchor_utc":  "2026-12-05T16:16:20.9364080Z",
+                                              "checked_utc":  "2026-12-05T16:47:20.8981805Z",
+                                              "elapsed_seconds":  1859.9712831,
+                                              "required_seconds":  600,
+                                              "no_execution_type_process_at_check":  true,
+                                              "lock_absent_at_check":  true
+                                          },
+                 "launcher_sha256":  "1fa6d0d07cac638fb6453dcc62ec9ae32cab43ece72b454f4f1634dd10fe06d6"
+             },
+    "excluded_own_chain":  [
+                               "79516:powershell.exe",
+                               "70236:powershell.exe",
+                               "60136:powershell.exe",
+                               "76672:bash.exe",
+                               "29528:bash.exe",
+                               "17240:bash.exe",
+                               "18552:claude.exe",
+                               "75360:pwsh.exe",
+                               "10256:codex.exe",
+                               "13716:ChatGPT.exe",
+                               "60324:ChatGPT.exe",
+                               "11708:sihost.exe",
+                               "3416:svchost.exe",
+                               "1876:services.exe",
+                               "1744:wininit.exe"
+                           ]
+}

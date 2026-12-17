@@ -1,0 +1,60 @@
+{
+    "schema":  "monitoring-heartbeat-v1",
+    "recorded_by":  "claude-opus-5-5 (sole executor), lightweight read-only check",
+    "checked_at_utc":  "2026-12-05T02:33:52.5589799Z",
+    "runner":  {
+                   "pid":  27216,
+                   "alive":  true,
+                   "creation_utc":  "2026-12-04T19:44:11.0330240Z"
+               },
+    "servers":  [
+                    {
+                        "pid":  51820,
+                        "name":  "benchmark_server.exe",
+                        "creation_utc":  "2026-12-05T00:12:19.0833280Z"
+                    }
+                ],
+    "lock":  {
+                 "schema":  "cpulab-run-lock-v1",
+                 "token":  "fcc4a427dceb4b5a8965031573ebbefb",
+                 "pid":  27216,
+                 "process_creation_utc":  "2026-12-04T19:44:11.033024+00:00",
+                 "acquired_utc":  "2026-12-04T19:44:13.251829+00:00",
+                 "stage":  "formal",
+                 "out":  "results\\main-formal-v1",
+                 "identity_hash":  "24b2dfefa4c668f14aef6ec0586213648a07d9f3a1dd26c91a606155a1135c3d",
+                 "runner_hash":  "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f"
+             },
+    "lock_matches_runner":  true,
+    "other_execution_type_processes":  [
+
+                                       ],
+    "top_level_report_status":  "COOLDOWN",
+    "top_level_status_note":  "Known stale display label: top report keeps COOLDOWN after the wait loop; per-attempt state, live PID and raw growth are authoritative. Correct only after all frozen studies (harness unchanged now).",
+    "state_last_process_end_utc":  "2026-12-05T00:02:16.613421+00:00",
+    "accepted_sessions":  {
+                              "session-1":  "results\\main-formal-v1\\session-1-attempt-1\\report.json"
+                          },
+    "attempts":  [
+                     {
+                         "attempt_id":  "session-1-attempt-1",
+                         "state_status":  "PASS",
+                         "report_status":  "PASS",
+                         "raw_rows":  720,
+                         "warmup_rows":  48,
+                         "raw_last_write_utc":  "2026-12-05T00:02:16.5720893Z",
+                         "session_end_utc":  "2026-12-05T00:02:16.613421+00:00"
+                     },
+                     {
+                         "attempt_id":  "session-2-attempt-1",
+                         "state_status":  "RUNNING",
+                         "report_status":  "RUNNING",
+                         "raw_rows":  383,
+                         "warmup_rows":  48,
+                         "raw_last_write_utc":  "2026-12-05T02:33:40.8806591Z",
+                         "session_end_utc":  null
+                     }
+                 ],
+    "stderr_bytes":  0,
+    "limitation":  "Runner-reported session PASS is not independent acceptance; Codex final review pending."
+}

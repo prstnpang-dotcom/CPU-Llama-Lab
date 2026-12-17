@@ -1,0 +1,5 @@
+{
+  "status": "REFUSED_NOT_ACQUIRED",
+  "reason": "--max-seconds must be within 1..43200",
+  "utc": "2026-12-05T12:03:37.403360+00:00"
+}

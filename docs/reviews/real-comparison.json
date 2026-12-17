@@ -1,0 +1,6 @@
+{
+  "finite": true,
+  "allclose": true,
+  "max_abs": 8.392333984375e-05,
+  "top1_equal": true
+}

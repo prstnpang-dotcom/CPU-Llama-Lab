@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "command": "build/session/Release/test_session.exe models/smollm2-fp32",
+  "mode": "fp32-storage-fp64-linear-v1",
+  "exit_code": 0,
+  "stdout": "PASS capacity1024/reject1025/reset/invalid-prefill mode=fp32-storage-fp64-linear-v1\n",
+  "exe_sha256": "f253cfb3b02cfcff38cc7cd3a973a5ae6da955e355cc04e350c2c36750d5cc2a",
+  "test_source_sha256": "2d066b32b597e1e99be8ca062d9ed157f5c909a6c4dfd79a825dc367f7e6ce39",
+  "scope": "actual capacity1024, rejection1025, reset and invalid prefill no mutation; no performance claim"
+}

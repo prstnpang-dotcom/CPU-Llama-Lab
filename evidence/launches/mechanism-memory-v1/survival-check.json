@@ -1,0 +1,35 @@
+{
+    "schema":  "detached-launch-survival-v1",
+    "status":  "RUNNING_SURVIVED_LAUNCHING_CALL",
+    "checked_at_utc":  "2026-12-05T20:50:35.3602851Z",
+    "launch_json":  "evidence/launches/mechanism-memory-v1/launch.json",
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 scripts/measure_memory.py --freeze evidence/freezes/mechanism-v1/freeze.json --authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-memory-v1",
+    "launcher":  {
+                     "pid":  43660,
+                     "creation_utc":  "2026-12-05T20:49:51.3494710Z"
+                 },
+    "runner_interpreter":  {
+                               "pid":  81056,
+                               "creation_utc":  "2026-12-05T20:49:51.3854960Z",
+                               "command_line":  "\"D:\\tools\\python\\python.exe\" -X utf8 scripts/measure_memory.py --freeze evidence/freezes/mechanism-v1/freeze.json --authorization docs/reviews/2026-12-04/mechanism-formal-authorization.json --out results/mechanism-memory-v1 "
+                           },
+    "child_processes":  [
+                            {
+                                "pid":  62608,
+                                "name":  "benchmark_server.exe",
+                                "creation_utc":  "2026-12-05T20:49:52.3738000Z"
+                            }
+                        ],
+    "lock":  {
+                 "schema":  "cpulab-run-lock-v1",
+                 "token":  "b397cd502eb24242b4d96e1e4b50e6a0",
+                 "pid":  81056,
+                 "process_creation_utc":  "2026-12-05T20:49:51.385496+00:00",
+                 "acquired_utc":  "2026-12-05T20:49:52.367827+00:00",
+                 "stage":  "memory",
+                 "out":  "results\\mechanism-memory-v1",
+                 "freeze_sha256":  "3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da"
+             },
+    "lock_matches_interpreter":  true,
+    "note":  "A NOT_RUNNING status means stop and review: never relaunch automatically."
+}

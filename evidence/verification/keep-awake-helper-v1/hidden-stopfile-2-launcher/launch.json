@@ -1,0 +1,32 @@
+{
+    "status":  "HELD",
+    "requested_utc":  "2026-12-05T12:06:35.3026471Z",
+    "launcher_pid":  41540,
+    "launcher_exited":  false,
+    "helper_pid":  21336,
+    "helper_creation_utc":  "2026-12-05T12:06:35.341502+00:00",
+    "exact_command":  "\"D:\\AI-Projects\\CPU-Llama-Lab\\.venv\\Scripts\\python.exe\" -X utf8 tools/keep_awake.py --log-dir D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-helper-v1\\hidden-stopfile-2 --max-seconds 120 --stop-file D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-helper-v1\\hidden-stopfile-2.flag",
+    "log_dir":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-helper-v1\\hidden-stopfile-2",
+    "ready":  {
+                  "status":  "HELD",
+                  "acquired_utc":  "2026-12-05T12:06:35.404653+00:00",
+                  "pid":  21336,
+                  "previous_thread_state_hex":  "0x80000000",
+                  "system_state_before":  {
+                                              "ntstatus":  0,
+                                              "flags_hex":  "0x0",
+                                              "system_required_bit":  false,
+                                              "display_required_bit":  false
+                                          },
+                  "system_state_after_acquire":  {
+                                                     "ntstatus":  0,
+                                                     "flags_hex":  "0x1",
+                                                     "system_required_bit":  true,
+                                                     "display_required_bit":  false
+                                                 },
+                  "max_seconds":  120,
+                  "stop_file":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-helper-v1\\hidden-stopfile-2.flag",
+                  "watch":  null
+              },
+    "early_release":  null
+}

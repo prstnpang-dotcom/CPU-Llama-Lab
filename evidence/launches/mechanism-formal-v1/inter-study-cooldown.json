@@ -1,0 +1,10 @@
+{
+    "previous_state":  "results/main-formal-v1/state.json",
+    "previous_state_sha256":  "7a9fcc6ba83349fe9e1861a342544b6de6a037a83abf6667a2d16694cb5b9333",
+    "anchor_utc":  "2026-12-05T16:16:20.9364080Z",
+    "checked_utc":  "2026-12-05T16:47:20.8981805Z",
+    "elapsed_seconds":  1859.9712831,
+    "required_seconds":  600,
+    "no_execution_type_process_at_check":  true,
+    "lock_absent_at_check":  true
+}

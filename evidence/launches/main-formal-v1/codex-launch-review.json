@@ -1,0 +1,15 @@
+{
+  "status": "LAUNCH_VERIFIED_NOT_RESULT_ACCEPTANCE",
+  "checked_at_utc": "2026-12-04T19:45:41.329889+00:00",
+  "survival_status": "RUNNING_SURVIVED_LAUNCHING_CALL",
+  "runner_pid": 27216,
+  "server_pid": 61156,
+  "independent_observation": "Get-Process confirmed launcher, runner and server alive; server CPU76.81s; warmups file created; no formal outcome inferred",
+  "automation": {
+    "id": "cpu-llama",
+    "status": "ACTIVE",
+    "interval": "hourly",
+    "purpose": "Lightweight monitoring and gated serial continuation"
+  },
+  "limitations": "Scheduling is local to this device; future checks and experiment completion have not yet occurred."
+}

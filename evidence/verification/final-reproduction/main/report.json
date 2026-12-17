@@ -1,0 +1,443 @@
+{
+  "status": "PASS",
+  "phase": "formal",
+  "evidence_kind": "frozen formal study; conditional on recorded device/sessions",
+  "articles": 30,
+  "sessions": 3,
+  "measurement_rows": 2160,
+  "bootstrap_draws": 10000,
+  "seed": 20261203,
+  "identity": {
+    "numerical_mode": "fp32-storage-fp64-linear-v1",
+    "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+    "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "protocol_hash": "e710d287aff04a20e0ff16ce3ceda6b36094cd5310b440bbb0acdd5f22da73ae",
+    "source_hash": "3c6e5635f3e4e6e6ce4412d6ebb0c88d1f7c026b32f20db760fecbb1f6b2bc98",
+    "model_hash": "2d9fbf971d7e10ddf4f2be6d2a34db7cfffaaa54fc01c56f19edefa9e1acae25",
+    "dirty_diff_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "manifest_hash": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+    "tokenizer_hash": "2ab0451e9c6eaacae432504fdb34c8366b96b2cab3d800d45e352c325bc0e56b",
+    "threads": 1,
+    "tile": 32
+  },
+  "results": [
+    {
+      "L": 32,
+      "O": 32,
+      "primary_endpoint": false,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 0.9983956320007417,
+          "ci95": [
+            0.9933073131377943,
+            1.0035043156571515
+          ],
+          "per_session": {
+            "session-1": 0.9984089820981701,
+            "session-2": 0.9994309710233513,
+            "session-3": 0.9973480294259706
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9983889570189685,
+            "session-2": 0.9978783647603545,
+            "session-3": 0.998919845861924
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 0.9664436479217279,
+          "ci95": [
+            0.9606267381130836,
+            0.9726746504534226
+          ],
+          "per_session": {
+            "session-1": 0.9652775806801143,
+            "session-2": 0.9724510503196433,
+            "session-3": 0.9616336204634114
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9670272096700928,
+            "session-2": 0.9634538778071221,
+            "session-3": 0.9688576764326025
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 0.962551138606041,
+          "ci95": [
+            0.9563745138861464,
+            0.9689728135082881
+          ],
+          "per_session": {
+            "session-1": 0.9483695505152014,
+            "session-2": 0.9757843132080802,
+            "session-3": 0.9636958806861957
+          },
+          "leave_one_session_out": {
+            "session-1": 0.969721260505737,
+            "session-2": 0.9560020027174204,
+            "session-3": 0.9619792775922626
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": 0.0024301394969398478,
+        "ci95": [
+          -0.0033990295441187024,
+          0.008035712220208888
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    },
+    {
+      "L": 32,
+      "O": 128,
+      "primary_endpoint": false,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 0.9987663114000105,
+          "ci95": [
+            0.9929929115740144,
+            1.0046224242587174
+          ],
+          "per_session": {
+            "session-1": 0.9955673409957627,
+            "session-2": 1.0024424506965304,
+            "session-3": 0.9983011336530567
+          },
+          "leave_one_session_out": {
+            "session-1": 1.000369649155898,
+            "session-2": 0.9969333002483312,
+            "session-3": 0.9989989815516434
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 0.9867753162771591,
+          "ci95": [
+            0.9741723665416949,
+            0.9964353581036738
+          ],
+          "per_session": {
+            "session-1": 0.992978295591981,
+            "session-2": 0.9784914031236852,
+            "session-3": 0.988912944398385
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9836883726727437,
+            "session-2": 0.9909435352317284,
+            "session-3": 0.9857082355977163
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 0.9900527890358618,
+          "ci95": [
+            0.9834259350721949,
+            0.99674872829807
+          ],
+          "per_session": {
+            "session-1": 0.9885124296781906,
+            "session-2": 0.992862177757249,
+            "session-3": 0.9887897439881561
+          },
+          "leave_one_session_out": {
+            "session-1": 0.990823868586195,
+            "session-2": 0.9886510771099217,
+            "session-3": 0.9906849164443748
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": -0.004550343749793859,
+        "ci95": [
+          -0.018308734377113754,
+          0.006767051417922237
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    },
+    {
+      "L": 128,
+      "O": 32,
+      "primary_endpoint": false,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 0.9882211484064166,
+          "ci95": [
+            0.9807126442752298,
+            0.9957678861230764
+          ],
+          "per_session": {
+            "session-1": 0.9990791051055219,
+            "session-2": 0.9869212299537972,
+            "session-3": 0.9787686801578912
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9828365019990256,
+            "session-2": 0.9888717495597994,
+            "session-3": 0.9929815603685099
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 0.9872843831072257,
+          "ci95": [
+            0.9813327456148727,
+            0.9935552056843089
+          ],
+          "per_session": {
+            "session-1": 0.9798622568712159,
+            "session-2": 0.9975147516979684,
+            "session-3": 0.9845605852028718
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9910165022239787,
+            "session-2": 0.9822086117741643,
+            "session-3": 0.9886491065393737
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 0.9862081699893962,
+          "ci95": [
+            0.978295390823177,
+            0.9942388404532787
+          ],
+          "per_session": {
+            "session-1": 0.9786636187685499,
+            "session-2": 0.995353442470288,
+            "session-3": 0.9846797829197136
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9900022281086204,
+            "session-2": 0.9816670920838881,
+            "session-3": 0.9869732529109924
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": -0.01075810321689122,
+        "ci95": [
+          -0.021388369562951263,
+          9.97407121645612e-05
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    },
+    {
+      "L": 128,
+      "O": 128,
+      "primary_endpoint": true,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 0.992526733506964,
+          "ci95": [
+            0.9860768929264672,
+            0.9989738684038635
+          ],
+          "per_session": {
+            "session-1": 0.9950180197010292,
+            "session-2": 0.9971535759343162,
+            "session-3": 0.9854478419978138
+          },
+          "leave_one_session_out": {
+            "session-1": 0.991283430480342,
+            "session-2": 0.9902213693226971,
+            "session-3": 0.9960852255022976
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 0.9924877753072081,
+          "ci95": [
+            0.9873097144520511,
+            0.9974114034903832
+          ],
+          "per_session": {
+            "session-1": 0.9931907651091926,
+            "session-2": 0.994128062317036,
+            "session-3": 0.9901488616066941
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9921364670217913,
+            "session-2": 0.99166864699412,
+            "session-3": 0.9936593031966118
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 0.9942916653447905,
+          "ci95": [
+            0.987587543560621,
+            1.0008510794576406
+          ],
+          "per_session": {
+            "session-1": 0.9957796936865746,
+            "session-2": 1.0008008664667958,
+            "session-3": 0.9863486589501095
+          },
+          "leave_one_session_out": {
+            "session-1": 0.9935484852364436,
+            "session-2": 0.9910529579581021,
+            "session-3": 0.9982871231522343
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": -0.00931722536129591,
+        "ci95": [
+          -0.017005983364813623,
+          -0.0017379788683748749
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    },
+    {
+      "L": 512,
+      "O": 32,
+      "primary_endpoint": false,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 1.0097189066576187,
+          "ci95": [
+            1.002906021058069,
+            1.016732474235301
+          ],
+          "per_session": {
+            "session-1": 1.0049315386197184,
+            "session-2": 1.00899060262309,
+            "session-3": 1.015261382906042
+          },
+          "leave_one_session_out": {
+            "session-1": 1.0121211363064795,
+            "session-2": 1.0100832557888244,
+            "session-3": 1.0069590253564733
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 1.2795375455863032,
+          "ci95": [
+            1.2701252814324557,
+            1.2881947159276992
+          ],
+          "per_session": {
+            "session-1": 1.2478210580703597,
+            "session-2": 1.3053127281785988,
+            "session-3": 1.2861517664375668
+          },
+          "leave_one_session_out": {
+            "session-1": 1.2956968283901695,
+            "session-2": 1.2668414494462938,
+            "session-3": 1.2762432015836664
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 1.2859450304098532,
+          "ci95": [
+            1.2758196404905604,
+            1.296150972662758
+          ],
+          "per_session": {
+            "session-1": 1.247145512555939,
+            "session-2": 1.3154275990586124,
+            "session-3": 1.2962331840032044
+          },
+          "leave_one_session_out": {
+            "session-1": 1.3057951236903267,
+            "session-2": 1.271452475972143,
+            "session-3": 1.2808316154975958
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": 0.0046768217416799955,
+        "ci95": [
+          -0.003883011003605894,
+          0.012863148528503064
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    },
+    {
+      "L": 512,
+      "O": 128,
+      "primary_endpoint": false,
+      "comparisons": {
+        "B10/B00": {
+          "paired_geometric_speedup": 1.0059126481709841,
+          "ci95": [
+            1.0003146650217782,
+            1.0120664143550344
+          ],
+          "per_session": {
+            "session-1": 1.004895002067584,
+            "session-2": 1.0057093328786137,
+            "session-3": 1.0071348871649806
+          },
+          "leave_one_session_out": {
+            "session-1": 1.006421857617108,
+            "session-2": 1.0060143212300654,
+            "session-3": 1.0053020850184502
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B01/B00": {
+          "paired_geometric_speedup": 1.2110550482104903,
+          "ci95": [
+            1.204554967949324,
+            1.2179694375581605
+          ],
+          "per_session": {
+            "session-1": 1.1879738707207157,
+            "session-2": 1.2218161104320697,
+            "session-3": 1.2237111500963236
+          },
+          "leave_one_session_out": {
+            "session-1": 1.2227632631474683,
+            "session-2": 1.2057101109404484,
+            "session-3": 1.2047761676008184
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        },
+        "B11/B00": {
+          "paired_geometric_speedup": 1.2095641911365942,
+          "ci95": [
+            1.2029258530841975,
+            1.216298377771783
+          ],
+          "per_session": {
+            "session-1": 1.1958982179277264,
+            "session-2": 1.222166616300403,
+            "session-3": 1.2107713281974375
+          },
+          "leave_one_session_out": {
+            "session-1": 1.2164556289880066,
+            "session-2": 1.203311794053936,
+            "session-3": 1.2089610739988328
+          },
+          "bootstrap_unit": "article; all sessions and conditions retained"
+        }
+      },
+      "interaction_log_latency": {
+        "estimate": 0.0071270353060884795,
+        "ci95": [
+          -0.0003076499542520171,
+          0.014969128138741837
+        ]
+      },
+      "interval_scope": "conditional on observed sessions/device; secondary workload intervals are exploratory, not simultaneous"
+    }
+  ],
+  "freeze_sha256": "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+  "accepted_sessions_sha256": "4ad95302d01fc4e4b5b521f262d76a16ae5f1ed4f1573fc0fdf8b5ac6e560d13",
+  "formal_analysis_sha256": "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55"
+}

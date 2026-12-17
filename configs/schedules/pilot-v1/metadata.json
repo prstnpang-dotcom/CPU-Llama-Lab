@@ -1,0 +1,11 @@
+{
+  "phase": "pilot",
+  "formal_execution_enabled": false,
+  "design": "full",
+  "seed": 20261203,
+  "rows": 288,
+  "manifest_sha256": "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+  "schedule_sha256": "998b8ac517e1df5dc814fd99bf6e2f68029c670aa3373cfe2116053f95d5774a",
+  "warmup_policy": "two development warmups per shape/path/session before measurement; separate records, not counted here",
+  "note": "draft-formal is planning only; no performance execution; pilot may run only after relevant correctness acceptance"
+}

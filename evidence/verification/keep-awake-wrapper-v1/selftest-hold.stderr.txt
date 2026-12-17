@@ -1,0 +1,7 @@
+D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1 : log directory already exists; refusing
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:89 ×Ö·û: 47
++ ... :logFull) { Write-Error 'log directory already exists; refusing'; exi ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,run_with_keep_awake.ps1
+ 

@@ -1,0 +1,1 @@
+mode=fp32-storage-fp64-linear-v1 tokens=128 chunk=7

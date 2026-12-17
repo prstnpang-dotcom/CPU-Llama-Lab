@@ -1,0 +1,3 @@
+{"utc": "2026-12-05T12:07:10.202920+00:00", "event": "start", "pid": 41236}
+{"utc": "2026-12-05T12:07:10.208924+00:00", "event": "acquired", "previous_thread_state_hex": "0x80000000"}
+{"utc": "2026-12-05T12:07:12.216641+00:00", "event": "released", "reason": "safety_expiry"}

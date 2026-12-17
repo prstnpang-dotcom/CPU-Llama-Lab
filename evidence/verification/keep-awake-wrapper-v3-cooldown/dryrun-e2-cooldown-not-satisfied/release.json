@@ -1,0 +1,19 @@
+{
+    "status":  "RELEASED",
+    "reason":  "dryrun_failed",
+    "detail":  "launcher exit 1",
+    "acquired_utc":  "2026-12-05T16:45:04.3118746Z",
+    "released_utc":  "2026-12-05T16:45:05.1980409Z",
+    "held_seconds":  0.886,
+    "acquire_thread_id":  63708,
+    "release_thread_id":  63708,
+    "clear_call_returned_hex":  "0x80000001",
+    "last_error":  87,
+    "system_state_after_release":  {
+                                       "ntstatus":  0,
+                                       "flags_hex":  "0x0",
+                                       "system_required_bit":  false,
+                                       "display_required_bit":  false
+                                   },
+    "note":  null
+}

@@ -1,0 +1,9 @@
+{
+  "status": "MATCH_CONFIRMED",
+  "pid": 60356,
+  "expected_utc": "2026-12-05T12:16:01.8547727Z",
+  "actual_utc": "2026-12-05T12:16:01.8547720Z",
+  "delta_seconds": 7E-07,
+  "creation_matches": true,
+  "correction": "Initial heartbeat comparison false due PowerShell JSON datetime coercion; raw ISO string recheck confirms identity. Initial observation retained."
+}

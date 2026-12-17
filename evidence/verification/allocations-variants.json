@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "mode": "fp32-storage-fp64-linear-v1",
+  "exe_sha256": "addb509d5a4f8175fa5ddbaaab61f363d10c2a836c95fd54e4bff1219e9e8277",
+  "build_manifest_sha256": "40d1325ad93c96dfa1f823a212ff0d6a5d01ec4b1b34368c2b6bc2034a7cc367",
+  "rows": [
+    {
+      "variant": "B00",
+      "prefill_new_calls": 5599,
+      "decode_new_calls": 12660,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    },
+    {
+      "variant": "B10",
+      "prefill_new_calls": 5599,
+      "decode_new_calls": 12534,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    },
+    {
+      "variant": "B01",
+      "prefill_new_calls": 5600,
+      "decode_new_calls": 15825,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    },
+    {
+      "variant": "B11",
+      "prefill_new_calls": 5600,
+      "decode_new_calls": 15699,
+      "decode_calls": 15,
+      "scope": "operator new/new[] calls; not OS allocation count; not timed benchmark"
+    }
+  ],
+  "timing_claim": false
+}

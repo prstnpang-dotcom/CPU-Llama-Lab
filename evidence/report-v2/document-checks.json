@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "scope": "Document structural/provenance checks only; visual and mathematical review are separate.",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "pymupdf": "1.28.0",
+  "script_sha256": "75954520d16640dd76d548930ecd5b95ab19ad3e07471b77103c0ff7bb1b5b67",
+  "old100unchanged": true,
+  "documents": {
+    "report": {
+      "pages": [
+        {
+          "page": 1,
+          "words": 405,
+          "text_outside_page": 0,
+          "render_sha256": "2495f95beeb48c46b48e5029e2d03b290cbe8d5aa9a8a5c3d09051d3649f0b83"
+        },
+        {
+          "page": 2,
+          "words": 500,
+          "text_outside_page": 0,
+          "render_sha256": "fc57e854d2329f41fc756a4f971595829a935b76bffca92b9a798d8d2aa36ec1"
+        },
+        {
+          "page": 3,
+          "words": 486,
+          "text_outside_page": 0,
+          "render_sha256": "f172ade207279c937c90de715f796cb609d86037b0c6c7bd70beab984f13d6a5"
+        },
+        {
+          "page": 4,
+          "words": 482,
+          "text_outside_page": 0,
+          "render_sha256": "2a85f565fb54aa48c54049e5c25f090986596eaa5b953983400a66c794ceb560"
+        },
+        {
+          "page": 5,
+          "words": 482,
+          "text_outside_page": 0,
+          "render_sha256": "be338246bf47afa0ebbace3afd291f3f3ea62198e8ec8a2e1cad3eec5bcd5329"
+        },
+        {
+          "page": 6,
+          "words": 400,
+          "text_outside_page": 0,
+          "render_sha256": "91553eef049f86cc2701881f38df68e84b27484fdf5e58a43817fe1026e71e4f"
+        },
+        {
+          "page": 7,
+          "words": 224,
+          "text_outside_page": 0,
+          "render_sha256": "a2c681514fd3111c0da12b8b89ee3ef673610fa01cd024ca5abc6efb8f4379ba"
+        },
+        {
+          "page": 8,
+          "words": 408,
+          "text_outside_page": 0,
+          "render_sha256": "5fc437f373916a97207dc96e9cc9eadfeb72b24e720df265c5f96e2f586665e8"
+        },
+        {
+          "page": 9,
+          "words": 526,
+          "text_outside_page": 0,
+          "render_sha256": "32f9482b72f613e76417b5627af4ea769bdfd5929bf77e9ffc62042ef5896723"
+        },
+        {
+          "page": 10,
+          "words": 370,
+          "text_outside_page": 0,
+          "render_sha256": "96baa0a236650afd9987b333d6c6d6673908518ea54ba990d6aab271a0ff5a30"
+        },
+        {
+          "page": 11,
+          "words": 486,
+          "text_outside_page": 0,
+          "render_sha256": "a58e6104d0af15d5fa046cbdeb15b18f635b786b8987163ce77c494bb1576801"
+        },
+        {
+          "page": 12,
+          "words": 373,
+          "text_outside_page": 0,
+          "render_sha256": "a78d779001900fdcaaa8050070cd4f514d82080d33e8f68659fff979228e824d"
+        },
+        {
+          "page": 13,
+          "words": 284,
+          "text_outside_page": 0,
+          "render_sha256": "784e73cafa7a5a5c0bd1e1441161c549c8399dffd07b9524fd657f9fb0608ef5"
+        }
+      ],
+      "pdf_sha256": "d3cc2f6e368e4e5847a79bdf402044a6d02b308362e06ba13db3f3a85e0fa6fb",
+      "tex_sha256": "db02cc51a628bee849b51ed89417189091fb6c482f4e4bf434faf2f4e626238c",
+      "log_sha256": "46860f5cfa65c231feb304909ad41b83e6d7bd5b38336996b2460107fc1d1b9a"
+    },
+    "summary": {
+      "pages": [
+        {
+          "page": 1,
+          "words": 524,
+          "text_outside_page": 0,
+          "render_sha256": "865697f95888e12ae2e459ffb471a0f7203c05a6920555779fa568df896a6d65"
+        }
+      ],
+      "pdf_sha256": "e9517c002694b72fe0f30f6030911cf9283dc6c5a737eb137365135a58e36d6b",
+      "tex_sha256": "bc3ad724ab1c88a74f148fa9f21b2b346b2e1f9e2b2e4bad9a25a974fb1b6d5f",
+      "log_sha256": "f7755474db90daf1a27f03bfaa8c2f664c37c6728cb3ab747b27af925c00cfb2"
+    }
+  }
+}

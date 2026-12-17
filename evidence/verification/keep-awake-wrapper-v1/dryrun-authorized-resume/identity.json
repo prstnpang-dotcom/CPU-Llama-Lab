@@ -1,0 +1,24 @@
+{
+    "pid":  11980,
+    "process_creation_utc":  "2026-12-05T12:12:43.1777980Z",
+    "mode":  "dryrun",
+    "script":  "D:\\AI-Projects\\CPU-Llama-Lab\\tools\\run_with_keep_awake.ps1",
+    "script_sha256":  "4fc9fa342c8d74cd92ead6b3ec496e0740e078025f5876adc461435db19f04dd",
+    "bound_parameters":  {
+                             "LogDir":  "D:\\AI-Projects\\CPU-Llama-Lab\\evidence\\verification\\keep-awake-wrapper-v1\\dryrun-authorized-resume",
+                             "Mode":  "dryrun",
+                             "MaxSeconds":  300,
+                             "Freeze":  "evidence/freezes/main-v1/freeze.json",
+                             "ExpectedFreezeSha256":  "caa7044479a00a77d2c257f46d37047267911fe52ea8e7815a8eae2d7e6317ef",
+                             "Authorization":  "docs/reviews/2026-12-04/main-formal-authorization.json",
+                             "ExpectedAuthorizationSha256":  "6b6fe73ac2e47e29d19e200d07fa3b245cc7aa215b6b10dd20d64f95c39692d6",
+                             "Out":  "results/main-formal-v1",
+                             "LauncherLogDir":  "evidence/launches/main-formal-v1-session3-attempt2",
+                             "ResumePermit":  "docs/reviews/2026-12-05/main-session3-resume-permit.json",
+                             "ExpectedResumePermitSha256":  "9b0368cfdc327e092dcdb3ccd7c9049f571947f83adff1d31a0d65223ccad161"
+                         },
+    "requested_flags":  "ES_CONTINUOUS|ES_SYSTEM_REQUIRED",
+    "display_required":  false,
+    "power_settings_changed":  false,
+    "limitation":  "Cannot block explicit user or application sleep requests."
+}

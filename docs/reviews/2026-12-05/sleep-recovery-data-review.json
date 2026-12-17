@@ -1,0 +1,27 @@
+{
+  "status": "PARTIAL_REVIEW_PASSED_POWER_AND_HELPER_REVIEW_PENDING",
+  "checked_at_utc": "2026-12-05T12:02:10.055040+00:00",
+  "prior_sessions": [
+    {
+      "session": "session-1",
+      "rows": 720,
+      "status": "VALIDATED",
+      "start": "2026-12-04T19:44:13.257829+00:00",
+      "end": "2026-12-05T00:02:16.613421+00:00",
+      "max_request_ms": 55029.34
+    },
+    {
+      "session": "session-2",
+      "rows": 720,
+      "status": "VALIDATED",
+      "start": "2026-12-05T00:12:16.629742+00:00",
+      "end": "2026-12-05T04:03:36.589384+00:00",
+      "max_request_ms": 44935.8682
+    }
+  ],
+  "freeze_all_bound_files_match": true,
+  "diagnostic_current_hashes_match": true,
+  "invalidated_attempt_rows": 223,
+  "sleep_spanning_request_ms": 21925961.1984,
+  "resume_allowed": false
+}

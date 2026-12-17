@@ -1,0 +1,2 @@
+{"utc": "2026-12-05T12:03:37.934866+00:00", "event": "start", "pid": 31240}
+{"utc": "2026-12-05T12:03:37.939864+00:00", "event": "acquire_failed", "last_error": 0, "self_test": true}

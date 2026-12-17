@@ -1,0 +1,216 @@
+{
+  "schema": "verification-journey-v1",
+  "status": "PASS",
+  "scope": "harness v1.3 candidate: synthetic/fake-process journeys, CLI refusal, legacy accepted-report revalidation, Codex counterexample replay. Not a review PASS; not an execution permit.",
+  "started_utc": "2026-12-04T13:41:16.978877+00:00",
+  "ended_utc": "2026-12-04T13:41:21.917554+00:00",
+  "git_head": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+  "dirty_files": [
+    " M .agents/skills/verify-cpu-llama/SKILL.md",
+    " M .agents/skills/verify-cpu-llama/features/README.md",
+    " M docs/WORK_LOG.md",
+    " M docs/numerics.md",
+    " M docs/pilot-runner.md",
+    " M docs/related-work.md",
+    " M docs/report-evidence-map.md",
+    " M docs/research-support.md",
+    " M scripts/analyze_formal.py",
+    " M scripts/formal_gate.py",
+    " M scripts/freeze_study.py",
+    " M scripts/measure_memory.py",
+    " M scripts/run_experiments.py",
+    " M scripts/session_validation.py",
+    " M tests/test_formal_analysis.py",
+    " M tests/test_formal_gate.py",
+    "?? .agents/skills/verify-cpu-llama/features/measurement-path-invariance.md",
+    "?? .agents/skills/verify-cpu-llama/features/runner-lock.md",
+    "?? .agents/skills/verify-cpu-llama/features/runner-orphan-recovery.md",
+    "?? .agents/skills/verify-cpu-llama/features/runner-timeout-policy.md",
+    "?? .agents/skills/verify-cpu-llama/features/session-cooldown-validation.md",
+    "?? .agents/skills/verify-cpu-llama/scripts/",
+    "?? THIRD_PARTY_NOTICES.md",
+    "?? docs/architecture.md",
+    "?? docs/claims.csv",
+    "?? docs/coordination/",
+    "?? docs/cv-project-descriptions.md",
+    "?? docs/formal-runbook.md",
+    "?? docs/operational-amendment-v1.3.md",
+    "?? docs/report-en.md",
+    "?? docs/reproduce.md",
+    "?? docs/reviews/2026-12-04/long-pilot-acceptance-v2.json",
+    "?? docs/reviews/2026-12-04/long-pilot-acceptance.json",
+    "?? docs/reviews/2026-12-04/long-pilot-attempt-2-result-review.json",
+    "?? docs/reviews/2026-12-04/long-pilot-budget-review.json",
+    "?? docs/reviews/2026-12-04/long-pilot-resume-permit-attempt-2.json",
+    "?? docs/reviews/2026-12-04/mechanism-pilot-acceptance-v2.json",
+    "?? docs/reviews/2026-12-04/mechanism-pilot-acceptance.json",
+    "?? docs/reviews/2026-12-04/operational-v1.3-partial-review.json",
+    "?? docs/reviews/2026-12-04/tile-selection-acceptance.json",
+    "?? docs/reviews/2026-12-04/tile-selection-result-review.json",
+    "?? evidence/budget-runs/",
+    "?? evidence/claude/",
+    "?? evidence/harness-snapshots/",
+    "?? evidence/launches/",
+    "?? evidence/recovery/",
+    "?? evidence/schedules/long-pilot-v1/",
+    "?? evidence/schedules/mechanism-pilot-v1/",
+    "?? evidence/verification/allocation-kernel-v2/",
+    "?? evidence/verification/build/kernel-v2-final.txt",
+    "?? evidence/verification/long-pilot-preflight-rejection.json",
+    "?? evidence/verification/operational-v1.3-codex-partial-review/",
+    "?? evidence/verification/runner-hardening-v1.3/",
+    "?? evidence/verification/tile-selection-research/",
+    "?? presentation/",
+    "?? results/derived/long-pilot-v1/",
+    "?? results/derived/tile-selection-v1/",
+    "?? results/long-pilot-v1/",
+    "?? results/mechanism-pilot-v1/",
+    "?? results/tile-selection-v1/",
+    "?? scripts/run_policy.py",
+    "?? tests/test_measurement_path_invariance.py",
+    "?? tests/test_runner_policy.py"
+  ],
+  "doctor_before": {
+    "execution_slot_idle": true,
+    "authorization": "NOT_CHECKED",
+    "lock": null
+  },
+  "doctor_after": {
+    "execution_slot_idle": true,
+    "authorization": "NOT_CHECKED",
+    "lock": null
+  },
+  "tests": [
+    {
+      "file": "tests/test_analysis.py",
+      "exit_code": 0,
+      "ran": 9,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_budget.py",
+      "exit_code": 0,
+      "ran": 3,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_chat_utils.py",
+      "exit_code": 0,
+      "ran": 5,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_development_analysis.py",
+      "exit_code": 0,
+      "ran": 5,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_formal_analysis.py",
+      "exit_code": 0,
+      "ran": 3,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_formal_gate.py",
+      "exit_code": 0,
+      "ran": 5,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_margins.py",
+      "exit_code": 0,
+      "ran": 2,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_measurement_path_invariance.py",
+      "exit_code": 0,
+      "ran": 6,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_mechanism_analysis.py",
+      "exit_code": 0,
+      "ran": 2,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_runner_policy.py",
+      "exit_code": 0,
+      "ran": 27,
+      "result": "OK"
+    },
+    {
+      "file": "tests/test_session_validation.py",
+      "exit_code": 0,
+      "ran": 7,
+      "result": "OK"
+    }
+  ],
+  "total_tests": 74,
+  "cli_timeout_override": {
+    "exit_code": 2,
+    "refused": true
+  },
+  "legacy_accepted_reports": [
+    {
+      "report": "results/long-pilot-v1/long-pilot-session-attempt-2/report.json",
+      "report_sha256": "afad19f93af9094447543577f5f1c6277cfa13aad982b3b35e5c475b569bb58e",
+      "result": "PASS"
+    },
+    {
+      "report": "results/tile-selection-v1/tile-selection-session-attempt-1/report.json",
+      "report_sha256": "f62671a6a0cbe8b68bbe8976d55a8ccbbea6060beccd7546c9e6811e4161192c",
+      "result": "PASS"
+    }
+  ],
+  "codex_counterexamples": [
+    {
+      "name": "explicit_null_anchor_bypasses_known_previous_end",
+      "observed_before": "ACCEPTED",
+      "observed_after": "REJECTED",
+      "message": "session cooldown mismatch: cooldown anchor is null although a preceding end is known"
+    },
+    {
+      "name": "older_explicit_anchor_bypasses_later_known_end",
+      "observed_before": "ACCEPTED",
+      "observed_after": "REJECTED",
+      "message": "session cooldown mismatch: cooldown anchor precedes a known preceding end"
+    }
+  ],
+  "not_run": [
+    "real resident-benchmark orchestrator recovery integration (v1.3): PENDING until Codex authorizes exact hashes",
+    "mechanism pilot v2 and any formal run: not authorized"
+  ],
+  "cleanup": {
+    "leftovers": [],
+    "note": "tests remove only their own temporary directories; evidence retained here"
+  },
+  "file_sha256": {
+    "scripts/run_policy.py": "f04271deb3ad7edf1215001b6ae347dad3a969a5538b322bc9cd276d1e758cc8",
+    "scripts/run_experiments.py": "6c38176e03dbee1ec413db815f65e4b8eca9f778c46ba6461e33d693f630674f",
+    "scripts/session_validation.py": "7fcdc49d7c45cc06c71cb0da582e76ec8354ee12358132e35662b230261d3f56",
+    "scripts/formal_gate.py": "eed051dedcc24ae71d3780b60b89e3f2944510d9ba021077da982b24bad361f8",
+    "scripts/freeze_study.py": "82eec6d2f704726b163ee1674bdade993873d51d6ae88d05d5c5bba5b6335b9d",
+    "scripts/analyze_formal.py": "455cf2eb1b16ba566ae4f50d73b443d15fec47c8fced57d4cebf942f8836fc55",
+    "scripts/measure_memory.py": "43c95929a7b4eecf9df7c1fec5a8c108913093148ebd641dcd6d26188e4a9f07",
+    "scripts/persistent_benchmark.py": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+    "tests/test_runner_policy.py": "573dc095945e69d4d11d0aa6e01dde84b0bf68361df607517d2a92df5b2f2c30",
+    "tests/test_measurement_path_invariance.py": "9b1ede92275ce51c1bd4a7588973407a25bfcac16ea360e95dfcb0c2ab038f02",
+    "tests/test_formal_gate.py": "90df7cb51c7893102cbc2d32efe5689a2282408276064fb530e7de487d25b9e1",
+    "tests/test_formal_analysis.py": "99ef056c06bfe692c1d419d7e0e0469706e74ab54a91186210ded9f75e7633b9",
+    "tests/test_session_validation.py": "56ac979af0de538acb3f0945f775ad6d017dabff6df7eb390fa4a468293e3296",
+    "docs/operational-amendment-v1.3.md": "10ddd0995e332972cc506237e23274a9c1a7e8071901bf84c543abddd6f467c0",
+    "docs/report-en.md": "a7b0cd328612fee0f803c8f7bc01cfb8ecc8baad3bb38ab44240780c1ba6cf83",
+    "docs/claims.csv": "000dc2ee239c047cefe1496a1296a3c94fd1a0acb902079273ed900444847063",
+    "docs/pilot-runner.md": "d1132c5ae54a50bc69d42f7591a563d5e6be4870d0d1f9ff98acecbdd3039fe4",
+    "docs/formal-runbook.md": "8fb5fcfaa8c3beb774a1c20100269e804ace5a1dfa058208e49b1e4fee4b6121",
+    ".agents/skills/verify-cpu-llama/SKILL.md": "266d5e54ae08877426f8516d481d67c5940c0859dd469a434dc4bfe25d8e5f14",
+    ".agents/skills/verify-cpu-llama/features/README.md": "41bc089765efea4dd9e81ecc5d6c285de171f15d65a022bc23d1364a6c37431d",
+    ".agents/skills/verify-cpu-llama/scripts/runner-doctor.ps1": "be311889cb078546f6565a9b894ccb4d1ca68896750044d1a60eb1df36af8df7",
+    "build/kernel-v2/Release/benchmark_server.exe": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+    "build/kernel-v2/build-manifest.json": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+    "evidence/verification/operational-v1.3-codex-partial-review/adversarial-cooldown.json": "7b50a23c079872c123503864cf6e58fab071caa33d2e29e6f00798c93bfa8c4f"
+  }
+}

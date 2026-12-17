@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "reviewer": "Codex root visual inspection of all rendered pages and all eight final figures",
+  "report_pages": 5,
+  "summary_pages": 1,
+  "images_directory": "evidence/final/pdf-pages-v2",
+  "checks": [
+    "No clipped text/tables/figure labels",
+    "Memory legends no longer cover bars in mechanism-v2",
+    "Primary negative result and limitation disclosures readable",
+    "Summary fits one page; table units and error intervals explicit"
+  ],
+  "pdf_sha256": {
+    "docs\\pdf\\report-en.pdf": "f3d4fc50542f674caaf3c42ba813e7e545bfc9846e844b45880ec84a7f4c4edb",
+    "docs\\pdf\\summary-en.pdf": "3438be860daf28f7d3932f14e8937f20343b17e2925e0dfaf62b66327974dcb1"
+  },
+  "not_claimed": "External peer review or personal mastery"
+}

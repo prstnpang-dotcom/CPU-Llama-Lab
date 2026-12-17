@@ -1,0 +1,7 @@
+Stop-Refused : missing parameter Freeze
+ËùÔÚÎ»ÖÃ D:\AI-Projects\CPU-Llama-Lab\tools\run_with_keep_awake.ps1:102 ×Ö·û: 273
++ ...  (-not $pair[1]) { Stop-Refused ('missing parameter ' + $pair[0]) } }
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,Stop-Refused
+ 

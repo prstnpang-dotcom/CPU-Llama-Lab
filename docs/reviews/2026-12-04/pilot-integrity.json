@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "scope": "8-row development smoke integrity only",
+  "rows": 8,
+  "raw_sha256": "f1383bd0939e456288dfcc2443ccee83298d7c40bcfefe79a36edf719a7298a1",
+  "token_equivalence": true,
+  "request_ms_by_variant": {
+    "B00": [
+      3569.968,
+      3499.3366
+    ],
+    "B10": [
+      3508.4289,
+      3562.3491
+    ],
+    "B01": [
+      6326.6505,
+      6254.163
+    ],
+    "B11": [
+      6225.6935,
+      6266.0153
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+    "status":  "PREFLIGHT_RECORDED",
+    "recorded_at_utc":  "2026-12-03T22:22:52.9180214Z",
+    "hash_checks":  [
+                        {
+                            "path":  "docs/reviews/2026-12-04/mechanism-pilot-acceptance-v2.json",
+                            "expected":  "a5f436cab9cc478731adab48cbb902d83bc0ec363a0883995c5d93222ad5bb6b",
+                            "actual":  "a5f436cab9cc478731adab48cbb902d83bc0ec363a0883995c5d93222ad5bb6b",
+                            "match":  true
+                        },
+                        {
+                            "path":  "evidence/launches/mechanism-pilot-v1-gate-verification.json",
+                            "expected":  "90071d25fc415b6a168c8f31c110a7730b4f8c17ae1dd8d2449f0a43a12bb3e7",
+                            "actual":  "90071d25fc415b6a168c8f31c110a7730b4f8c17ae1dd8d2449f0a43a12bb3e7",
+                            "match":  true
+                        },
+                        {
+                            "path":  "evidence/schedules/mechanism-pilot-v1/schedule.jsonl",
+                            "expected":  "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+                            "actual":  "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+                            "match":  true
+                        },
+                        {
+                            "path":  "evidence/schedules/mechanism-pilot-v1/metadata-correction.json",
+                            "expected":  "9762bd40037cb2162b98eb8e2010d7837465504f8111f45406cb3035ed887310",
+                            "actual":  "9762bd40037cb2162b98eb8e2010d7837465504f8111f45406cb3035ed887310",
+                            "match":  true
+                        },
+                        {
+                            "path":  "build/kernel-v2/Release/benchmark_server.exe",
+                            "expected":  "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+                            "actual":  "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+                            "match":  true
+                        },
+                        {
+                            "path":  "build/kernel-v2/build-manifest.json",
+                            "expected":  "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+                            "actual":  "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+                            "match":  true
+                        },
+                        {
+                            "path":  "scripts/run_experiments.py",
+                            "expected":  "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+                            "actual":  "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+                            "match":  true
+                        },
+                        {
+                            "path":  "scripts/persistent_benchmark.py",
+                            "expected":  "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+                            "actual":  "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+                            "match":  true
+                        },
+                        {
+                            "path":  "scripts/session_validation.py",
+                            "expected":  "8acc265acde5bf953148a4dd44a7b4036b13c0e69127d17406f4523bd05c957e",
+                            "actual":  "8acc265acde5bf953148a4dd44a7b4036b13c0e69127d17406f4523bd05c957e",
+                            "match":  true
+                        },
+                        {
+                            "path":  "scripts/analyze.py",
+                            "expected":  "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+                            "actual":  "21e4c537fdfade0b4847a8d006b88eada8f5477efd4075f729e52d0f6ec3584b",
+                            "match":  true
+                        },
+                        {
+                            "path":  "scripts/doctor.py",
+                            "expected":  "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e",
+                            "actual":  "463fbd5dd55d2c14b6f8a5d42ad137605742194dc1053774542ebf54b45f848e",
+                            "match":  true
+                        },
+                        {
+                            "path":  "docs/development-selection-v1.2.md",
+                            "expected":  "f1e708aa27048b628826891f988863a8b01131c8c5a17f6c4e39045661ebb7fe",
+                            "actual":  "f1e708aa27048b628826891f988863a8b01131c8c5a17f6c4e39045661ebb7fe",
+                            "match":  true
+                        },
+                        {
+                            "path":  "data/manifests/wikitext-v1/manifest.json",
+                            "expected":  "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+                            "actual":  "3c0248f2db455fdd88646cff29f2f87873644e3cdb9b5da444b022b3b49593dc",
+                            "match":  true
+                        },
+                        {
+                            "path":  "results/derived/long-pilot-v1/budget.json",
+                            "expected":  "7c62105c0b3b4e3441ab98d6629f411da83c58d3687cd2002710abbdf16470c5",
+                            "actual":  "7c62105c0b3b4e3441ab98d6629f411da83c58d3687cd2002710abbdf16470c5",
+                            "match":  true
+                        },
+                        {
+                            "path":  "results/long-pilot-v1/raw.jsonl",
+                            "expected":  "58b41c02267fb85853a0a66497d8c0ac237c5db0a291b9e6238e6baf1aa8e779",
+                            "actual":  "58b41c02267fb85853a0a66497d8c0ac237c5db0a291b9e6238e6baf1aa8e779",
+                            "match":  true
+                        }
+                    ],
+    "lock_exists":  false,
+    "output_exists":  false,
+    "process_scan":  {
+                         "observed_at_utc":  "2026-12-03T22:22:52.3821754Z",
+                         "excluded_own_chain":  [
+                                                    {
+                                                        "pid":  53084,
+                                                        "parent_pid":  77728,
+                                                        "name":  "powershell.exe"
+                                                    },
+                                                    {
+                                                        "pid":  77728,
+                                                        "parent_pid":  47480,
+                                                        "name":  "bash.exe"
+                                                    },
+                                                    {
+                                                        "pid":  47480,
+                                                        "parent_pid":  63060,
+                                                        "name":  "bash.exe"
+                                                    },
+                                                    {
+                                                        "pid":  63060,
+                                                        "parent_pid":  64420,
+                                                        "name":  "bash.exe"
+                                                    },
+                                                    {
+                                                        "pid":  64420,
+                                                        "parent_pid":  51816,
+                                                        "name":  "claude.exe"
+                                                    },
+                                                    {
+                                                        "pid":  51816,
+                                                        "parent_pid":  45164,
+                                                        "name":  "pwsh.exe"
+                                                    },
+                                                    {
+                                                        "pid":  45164,
+                                                        "parent_pid":  20272,
+                                                        "name":  "codex.exe"
+                                                    },
+                                                    {
+                                                        "pid":  20272,
+                                                        "parent_pid":  79324,
+                                                        "name":  "ChatGPT.exe"
+                                                    },
+                                                    {
+                                                        "pid":  79324,
+                                                        "parent_pid":  11708,
+                                                        "name":  "ChatGPT.exe"
+                                                    },
+                                                    {
+                                                        "pid":  11708,
+                                                        "parent_pid":  3416,
+                                                        "name":  "sihost.exe"
+                                                    },
+                                                    {
+                                                        "pid":  3416,
+                                                        "parent_pid":  1876,
+                                                        "name":  "svchost.exe"
+                                                    },
+                                                    {
+                                                        "pid":  1876,
+                                                        "parent_pid":  1744,
+                                                        "name":  "services.exe"
+                                                    },
+                                                    {
+                                                        "pid":  1744,
+                                                        "parent_pid":  1212,
+                                                        "name":  "wininit.exe"
+                                                    }
+                                                ],
+                         "execution_type_processes_outside_own_chain":  [
+
+                                                                        ],
+                         "text_match_only_processes_outside_own_chain":  [
+
+                                                                         ],
+                         "execution_type_pattern":  "^(python|pythonw|py|benchmark_server|token_server|cpu_llama|batch_trace|allocation_probe|test_.*|cmake|ctest|cl|link|msbuild|ninja)\\.exe$",
+                         "command_line_pattern":  "run_experiments|benchmark_server|persistent_benchmark|CPU-Llama-Lab[\\\\/](build|scripts|[.]venv)",
+                         "rule":  "Abort if any execution-type process (python/benchmark/compiler/test) exists outside this script\u0027s own ancestor chain. Text-only command-line matches are recorded for review (same rule as the accepted long-pilot attempt-2 launcher)."
+                     }
+}

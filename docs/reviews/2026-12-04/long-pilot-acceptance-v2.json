@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "pilot_allowed": true,
+  "formal_allowed": false,
+  "stage": "long-pilot",
+  "schedule_hash": "ea58f05558e92ec7a3df677258a6d8a085375f40dd1dedcfe9194a0f88e718eb",
+  "expected_rows": 48,
+  "allowed_tiles": [
+    32
+  ],
+  "build_manifest_hash": "099f61fc5dce92e4e6459a834bb7d982a6e15244677894dccc1759654407ee6c",
+  "exe_hash": "0debf506d5a509b38092472b8dda39b04b3797f3c8effeef9ec36379d2c784e7",
+  "runner_hash": "8fca612da9a252ca8429f48970984d49244606ef1fd901e1b0027e548fff1885",
+  "client_hash": "eff9eed52315f97b4ca107f6dbfc2fbfe4ee264c2f5efa8215e0a615a7ad0880",
+  "kernel_id": "decode-fallback-v2",
+  "mode": "fp32-storage-fp64-linear-v1",
+  "scope": "Only first two frozen development articles, 48 measured requests; same-instance two warmups per shape/path; serial execution; formal not authorized",
+  "evidence": [
+    "docs/reviews/2026-12-04/kernel-v2-asan.json",
+    "evidence/verification/natural-fourpath-kernel-v2/report.json",
+    "docs/reviews/2026-12-04/tile-schedule-review.json",
+    "docs/reviews/2026-12-04/tile-selection-result-review.json"
+  ],
+  "git_commit": "989a21c0a6730ba92efbf709486f2cf3e2219fbd",
+  "selection_review_sha256": "29bc1113eeb3ea69bedf5fa27cca6fc307ab207baa7a7cc2f1136eb86b97c8f9",
+  "position_counts": {
+    "B00": {
+      "3": 1,
+      "0": 4,
+      "1": 4,
+      "2": 3
+    },
+    "B01": {
+      "0": 2,
+      "1": 3,
+      "2": 4,
+      "3": 3
+    },
+    "B10": {
+      "2": 2,
+      "0": 4,
+      "1": 2,
+      "3": 4
+    },
+    "B11": {
+      "1": 3,
+      "3": 4,
+      "2": 3,
+      "0": 2
+    }
+  },
+  "limitation": "Filtering the two prespecified articles gives unequal position counts. This is a feasibility/budget pilot, not an inferential effect estimate; formal full/reduced schedules must retain their separate balanced-position gate. Initial reviewer strict-balance assertion failed; scope reviewed, no schedule changed.",
+  "supersedes_sha256": "c2d9a6ad6562948c641892a8099ff5d05bd075ab2daa313e33ca7e5a80d5866e",
+  "allowed_tile": 32,
+  "revision_reason": "Review permit schema correction: frozen runner non-selector gate requires singular allowed_tile; initial long-pilot rejected before output creation or measurement. Prior permit retained unchanged."
+}

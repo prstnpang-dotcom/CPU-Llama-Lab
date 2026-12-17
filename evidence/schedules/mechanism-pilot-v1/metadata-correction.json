@@ -1,0 +1,11 @@
+{
+  "status": "METADATA_CORRECTION",
+  "recorded_seed": 20261203,
+  "actual_generation_seed": 20261204,
+  "reason": "Frozen generator metadata branch labels every non-tile stage20261203; mechanism branch actually uses Random(20261204). Original metadata and generator retained.",
+  "script_sha256": "1937b7bc437fb7fb205c980b3ed9730a1c8d8f5445bd512cf3b18ace4ffc3348",
+  "schedule_sha256": "e40ebf4c14931e0daf53a2f14d24751eec231f61c512a7601e69a76ca30d2bd5",
+  "original_metadata_sha256": "ac0e28865da44f66fc4393181249c532df6ff9d94fef5d117f0ff155981fe675",
+  "review": "Independent review agreed sidecar correction before mechanism timing; permit binds exact schedule bytes.",
+  "created_utc": "2026-12-03T20:13:50.089029+00:00"
+}

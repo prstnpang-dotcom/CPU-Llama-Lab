@@ -1,0 +1,1 @@
+MaxSeconds must be within 1..43200

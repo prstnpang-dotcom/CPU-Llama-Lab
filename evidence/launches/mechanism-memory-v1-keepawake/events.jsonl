@@ -1,0 +1,5 @@
+{"utc":"2026-12-05T20:49:50.4259603Z","event":"acquired","thread_id":77520}
+{"utc":"2026-12-05T20:49:50.4419592Z","event":"launcher_start","arguments":"-NoProfile -ExecutionPolicy Bypass -File \"D:\\AI-Projects\\CPU-Llama-Lab\\tools\\launch_frozen_study.ps1\" \"-Mode\" \"memory\" \"-Freeze\" \"evidence/freezes/mechanism-v1/freeze.json\" \"-ExpectedFreezeSha256\" \"3b8d348a126e6dd6950edcf86729f850e6d0a58a7e9c05230aec5b15213679da\" \"-Authorization\" \"docs/reviews/2026-12-04/mechanism-formal-authorization.json\" \"-ExpectedAuthorizationSha256\" \"e283ea214e432aa691d8f8d8d955de42a5945e0bd08f2fadafbfa2f5fe01edb0\" \"-Out\" \"results/mechanism-memory-v1\" \"-LogDir\" \"evidence/launches/mechanism-memory-v1\" \"-CooldownAfterState\" \"results/mechanism-formal-v1/state.json\" \"-CooldownSeconds\" \"600\""}
+{"utc":"2026-12-05T20:49:52.5827915Z","event":"launcher_exit","exit_code":0}
+{"utc":"2026-12-05T20:49:53.0395738Z","event":"watching","method":"lock pid+creation matched, parent is launcher","pid":81056}
+{"utc":"2026-12-05T20:57:13.9496249Z","event":"released","status":"RELEASED","reason":"runner_exited"}
